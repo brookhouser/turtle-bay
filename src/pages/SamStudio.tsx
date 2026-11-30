@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { useSearchParams } from 'react-router-dom'
+import { Link, useSearchParams } from 'react-router-dom'
 import { isChecked, type CheckTarget } from '../family/board'
 import { FOUNDING_KIDS } from '../family/roster'
 import { useBay } from '../context/useBay'
@@ -57,6 +57,10 @@ export function SamStudio() {
           <NoteIcon />
           Assignments
         </button>
+        <Link to="/study">
+          <StudyIcon />
+          Study
+        </Link>
       </nav>
     </div>
   )
@@ -66,6 +70,11 @@ function Today({ kid, onToggle }: { kid: KidProfile; onToggle: (target: CheckTar
   const reward = kid.rewards.find((item) => item.active)
   return (
     <div className="sleeve-stack">
+      <Link className="liner" to="/study">
+        <BookIcon />
+        <p>History · Dec 4</p>
+        <small>Imperial China, lessons 15 and 16</small>
+      </Link>
       <TrackSection title="Morning routine" items={kid.routines.filter((item) => item.active && item.slot === 'morning')} kid={kid} kind="routine" onToggle={onToggle} />
       <TrackSection title="Evening routine" items={kid.routines.filter((item) => item.active && item.slot === 'evening')} kid={kid} kind="routine" onToggle={onToggle} />
       <TrackSection title="Tasks" items={kid.tasks.filter((item) => item.active)} kid={kid} kind="task" onToggle={onToggle} />
@@ -177,6 +186,15 @@ function GiftIcon() {
     <svg viewBox="0 0 24 24" aria-hidden="true">
       <rect x="4" y="10" width="16" height="9" />
       <path d="M4 10h16M12 10v9M12 10c-2.2 0-3.5-2.8-2-3.6 1.2-.6 2 .8 2 1.6 0-.8.8-2.2 2-1.6 1.5.8.2 3.6-2 3.6Z" />
+    </svg>
+  )
+}
+
+function StudyIcon() {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M6 4.5h9l3 3V19.5H6v-15Z" />
+      <path d="M15 4.8V8h3.2M8.5 12h7M8.5 15.5h5" />
     </svg>
   )
 }

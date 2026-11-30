@@ -25,11 +25,30 @@ service cloud.firestore {
       return signedIn() && request.auth.uid == kidId;
     }
 
+    function isSamOwn(uid) {
+      return signedIn()
+        && request.auth.uid == uid
+        && request.auth.token.firebase.sign_in_provider == 'google.com'
+        && request.auth.token.email_verified == true
+        && request.auth.token.email is string
+        && request.auth.token.email.lower() == 'sambrookhouser@gmail.com';
+    }
+
     match /families/{familyId}/kids/{kidId} {
       allow get: if isOwnKid(kidId) || isParent();
       allow list: if isParent();
       allow create, update: if isOwnKid(kidId) || isParent();
       allow delete: if isParent();
+    }
+
+    // Study progress is separate from the kid bay. Sam writes only his own
+    // document. Parents can read it. Email/Password bays cannot write it.
+    match /families/{familyId}/study/{uid} {
+      allow get: if isParent() || isSamOwn(uid);
+      allow list: if isParent();
+      allow create, update: if isSamOwn(uid)
+        && request.resource.data.email == 'sambrookhouser@gmail.com';
+      allow delete: if false;
     }
   }
 }

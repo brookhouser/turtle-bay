@@ -43,6 +43,7 @@ The real web app config for `turtle-bay-wally` is committed in `.env.production`
 - A signed-in parent (those two emails, lowercased) can list, read, create, update, and delete every kid document in the family.
 - A signed-in kid can get, create, and update only the document whose id is their Auth uid.
 - A kid cannot list other kids and cannot delete.
+- Study progress lives at `families/{familyId}/study/{uid}`. Sam (`sambrookhouser@gmail.com`, Google, verified email) can create and update only the document whose id is his Auth uid. Parents can read and list that collection. Nobody can delete it. Email/Password bays, including Wally, cannot write it.
 - Everything else is denied.
 
 A parent must sign in with Google (`sign_in_provider == 'google.com'`) and Google must mark the email verified. Email/Password is on for kid bays, so a password account that only claims a parent address is not a parent. The app makes the same check before it opens the parent dock. The rules do not use custom claims. Coin totals are still written by the client. That is fine for this family app. Move awards into Cloud Functions before a public launch.

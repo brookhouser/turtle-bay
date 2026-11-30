@@ -1,0 +1,2335 @@
+{
+  "meta": {
+    "created": "2026-11-30",
+    "source_file": "ch 15-16.pdf (Google Drive id 1U0QR8S9kYGxZ09GDo3ZKfEX-ZMmETJvx)",
+    "source_path": "/workspace/sam-study/source/",
+    "notes": [
+      "The first shared file (ch 15-16.pdf) is a 20-page phone scan of History Alive textbook pages for Lessons 15 and 16.",
+      "The second shared file (study guide hist 1516.pdf) is the official one-page teacher study guide, already in the History folder. It includes test format, what to study, six practice questions, a reminder that unlisted items are not on the test (examples: the Art PowerPoint or Mongols), and fill-in practice specifics with handwritten answers.",
+      "The third shared file (4a.pdf) is Realidades 1 Capítulo 4A Core Practice pages 4A-1 through 4A-9 (textbook pages 67 to 75). It was already in the Spanish folder inside Sam 7th Grade. Some student answers on the pages are incorrect; the study guide and JSON use the correct answers, with teacher corrections noted.",
+      "Items with on_test false are kept for review but should not be used as test prep: Mongol / Yuan items (explicitly excluded), unit-introduction geography, and the Lesson 15 Investigating Primary Sources enrichment item.",
+      "Chapters 15 and 16 active reading notes are listed as on the test, so remaining chapter items are tagged on_test true, except the exclusions above.",
+      "The poetry packet, the poem 'Pretty Women', and the Chinese Middle Ages PowerPoint (on Schoology) are listed as on the test but were not in the shared files. Practice question 3 is therefore unanswered. The fill-in about poets wanting a simple life uses the handwritten study-guide answer and is flagged as unchecked.",
+      "Answers stay with the textbook wording plus the official study guide. A few textbook details, such as the caption calling Kaifeng the capital under both Tang and Song, were not turned into quiz items because they may be imprecise."
+    ],
+    "updated": "2026-11-30",
+    "study_guide_file": "study guide hist 1516.pdf (Google Drive id 1ATXBNgMvVxRomZ-YfIavSZCvv0xuqd0d)",
+    "spanish_file": "4a.pdf (Google Drive id 1VChLpMFNc7p_uPtslBMsKVnESXmmq3Fu)",
+    "still_missing": [
+      "History poetry packet, the poem Pretty Women, and the Chinese Middle Ages PowerPoint (on Schoology)",
+      "Algebra and science materials, which Kevin said still need to be figured out"
+    ]
+  },
+  "spanish_4a": {
+    "items": [
+      {
+        "id": "sp4a-v-place-01",
+        "type": "vocab",
+        "prompt": "What does this place mean in English: la biblioteca?",
+        "answer": "library",
+        "accepted_alternates": [
+          "library",
+          "library",
+          "library",
+          "library"
+        ],
+        "explanation": "Chapter 4A place vocabulary from the Core Practice pages.",
+        "source": "4a.pdf, 4A-1, 4A-8, and 4A-9",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-v-place-en-01",
+        "type": "vocab",
+        "prompt": "How do you say this place in Spanish: library?",
+        "answer": "la biblioteca",
+        "accepted_alternates": [
+          "la biblioteca",
+          "biblioteca"
+        ],
+        "explanation": "Include the article. Watch el vs la, and spelling.",
+        "source": "4a.pdf, 4A-1, 4A-8, and 4A-9",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-v-place-02",
+        "type": "vocab",
+        "prompt": "What does this place mean in English: el gimnasio?",
+        "answer": "gym",
+        "accepted_alternates": [
+          "gym",
+          "gym",
+          "gym",
+          "gym"
+        ],
+        "explanation": "Chapter 4A place vocabulary from the Core Practice pages.",
+        "source": "4a.pdf, 4A-1, 4A-8",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-v-place-en-02",
+        "type": "vocab",
+        "prompt": "How do you say this place in Spanish: gym?",
+        "answer": "el gimnasio",
+        "accepted_alternates": [
+          "el gimnasio",
+          "gimnasio"
+        ],
+        "explanation": "Include the article. Watch el vs la, and spelling.",
+        "source": "4a.pdf, 4A-1, 4A-8",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-v-place-03",
+        "type": "vocab",
+        "prompt": "What does this place mean in English: el cine?",
+        "answer": "movie theater",
+        "accepted_alternates": [
+          "movie theater",
+          "movie theater",
+          "movies",
+          "movie theater"
+        ],
+        "explanation": "Chapter 4A place vocabulary from the Core Practice pages.",
+        "source": "4a.pdf, 4A-1, 4A-8",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-v-place-en-03",
+        "type": "vocab",
+        "prompt": "How do you say this place in Spanish: movie theater?",
+        "answer": "el cine",
+        "accepted_alternates": [
+          "el cine",
+          "cine"
+        ],
+        "explanation": "Include the article. Watch el vs la, and spelling.",
+        "source": "4a.pdf, 4A-1, 4A-8",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-v-place-04",
+        "type": "vocab",
+        "prompt": "What does this place mean in English: la playa?",
+        "answer": "beach",
+        "accepted_alternates": [
+          "beach",
+          "beach",
+          "beach",
+          "beach"
+        ],
+        "explanation": "Chapter 4A place vocabulary from the Core Practice pages.",
+        "source": "4a.pdf, 4A-1, 4A-8",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-v-place-en-04",
+        "type": "vocab",
+        "prompt": "How do you say this place in Spanish: beach?",
+        "answer": "la playa",
+        "accepted_alternates": [
+          "la playa",
+          "playa"
+        ],
+        "explanation": "Include the article. Watch el vs la, and spelling.",
+        "source": "4a.pdf, 4A-1, 4A-8",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-v-place-05",
+        "type": "vocab",
+        "prompt": "What does this place mean in English: el parque?",
+        "answer": "park",
+        "accepted_alternates": [
+          "park",
+          "park",
+          "park",
+          "park"
+        ],
+        "explanation": "Chapter 4A place vocabulary from the Core Practice pages.",
+        "source": "4a.pdf, 4A-1, 4A-8",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-v-place-en-05",
+        "type": "vocab",
+        "prompt": "How do you say this place in Spanish: park?",
+        "answer": "el parque",
+        "accepted_alternates": [
+          "el parque",
+          "parque"
+        ],
+        "explanation": "Include the article. Watch el vs la, and spelling.",
+        "source": "4a.pdf, 4A-1, 4A-8",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-v-place-06",
+        "type": "vocab",
+        "prompt": "What does this place mean in English: el restaurante?",
+        "answer": "restaurant",
+        "accepted_alternates": [
+          "restaurant",
+          "restaurant",
+          "restaurant",
+          "restaurant"
+        ],
+        "explanation": "Chapter 4A place vocabulary from the Core Practice pages.",
+        "source": "4a.pdf, 4A-1",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-v-place-en-06",
+        "type": "vocab",
+        "prompt": "How do you say this place in Spanish: restaurant?",
+        "answer": "el restaurante",
+        "accepted_alternates": [
+          "el restaurante",
+          "restaurante"
+        ],
+        "explanation": "Include the article. Watch el vs la, and spelling.",
+        "source": "4a.pdf, 4A-1",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-v-place-07",
+        "type": "vocab",
+        "prompt": "What does this place mean in English: las montañas?",
+        "answer": "mountains",
+        "accepted_alternates": [
+          "mountains",
+          "mountains",
+          "mountains",
+          "mountains"
+        ],
+        "explanation": "Chapter 4A place vocabulary from the Core Practice pages.",
+        "source": "4a.pdf, 4A-1, 4A-8",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-v-place-en-07",
+        "type": "vocab",
+        "prompt": "How do you say this place in Spanish: mountains?",
+        "answer": "las montañas",
+        "accepted_alternates": [
+          "las montañas",
+          "montañas"
+        ],
+        "explanation": "Include the article. Watch el vs la, and spelling.",
+        "source": "4a.pdf, 4A-1, 4A-8",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-v-place-08",
+        "type": "vocab",
+        "prompt": "What does this place mean in English: el campo?",
+        "answer": "countryside",
+        "accepted_alternates": [
+          "countryside",
+          "countryside",
+          "countryside",
+          "countryside"
+        ],
+        "explanation": "Chapter 4A place vocabulary from the Core Practice pages.",
+        "source": "4a.pdf, 4A-8 across 4",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-v-place-en-08",
+        "type": "vocab",
+        "prompt": "How do you say this place in Spanish: countryside?",
+        "answer": "el campo",
+        "accepted_alternates": [
+          "el campo",
+          "campo"
+        ],
+        "explanation": "Include the article. Watch el vs la, and spelling.",
+        "source": "4a.pdf, 4A-8 across 4",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-v-place-09",
+        "type": "vocab",
+        "prompt": "What does this place mean in English: la piscina?",
+        "answer": "swimming pool",
+        "accepted_alternates": [
+          "swimming pool",
+          "swimming pool",
+          "swimming pool",
+          "swimming pool"
+        ],
+        "explanation": "Chapter 4A place vocabulary from the Core Practice pages.",
+        "source": "4a.pdf, 4A-3, 4A-8",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-v-place-en-09",
+        "type": "vocab",
+        "prompt": "How do you say this place in Spanish: swimming pool?",
+        "answer": "la piscina",
+        "accepted_alternates": [
+          "la piscina",
+          "piscina"
+        ],
+        "explanation": "Include the article. Watch el vs la, and spelling.",
+        "source": "4a.pdf, 4A-3, 4A-8",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-v-place-10",
+        "type": "vocab",
+        "prompt": "What does this place mean in English: el centro comercial?",
+        "answer": "mall",
+        "accepted_alternates": [
+          "mall",
+          "mall",
+          "mall",
+          "shopping mall"
+        ],
+        "explanation": "Chapter 4A place vocabulary from the Core Practice pages.",
+        "source": "4a.pdf, 4A-2, 4A-8",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-v-place-en-10",
+        "type": "vocab",
+        "prompt": "How do you say this place in Spanish: mall?",
+        "answer": "el centro comercial",
+        "accepted_alternates": [
+          "el centro comercial",
+          "centro comercial"
+        ],
+        "explanation": "Include the article. Watch el vs la, and spelling.",
+        "source": "4a.pdf, 4A-2, 4A-8",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-v-place-11",
+        "type": "vocab",
+        "prompt": "What does this place mean in English: el trabajo?",
+        "answer": "work or job",
+        "accepted_alternates": [
+          "work or job",
+          "work/job",
+          "work or job",
+          "work or job"
+        ],
+        "explanation": "Chapter 4A place vocabulary from the Core Practice pages.",
+        "source": "4a.pdf, 4A-2, 4A-8 down 20",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-v-place-en-11",
+        "type": "vocab",
+        "prompt": "How do you say this place in Spanish: work or job?",
+        "answer": "el trabajo",
+        "accepted_alternates": [
+          "el trabajo",
+          "trabajo"
+        ],
+        "explanation": "Include the article. Watch el vs la, and spelling.",
+        "source": "4a.pdf, 4A-2, 4A-8 down 20",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-v-place-12",
+        "type": "vocab",
+        "prompt": "What does this place mean in English: la iglesia?",
+        "answer": "church",
+        "accepted_alternates": [
+          "church",
+          "church",
+          "church",
+          "church"
+        ],
+        "explanation": "Chapter 4A place vocabulary from the Core Practice pages.",
+        "source": "4a.pdf, 4A-4, 4A-8",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-v-place-en-12",
+        "type": "vocab",
+        "prompt": "How do you say this place in Spanish: church?",
+        "answer": "la iglesia",
+        "accepted_alternates": [
+          "la iglesia",
+          "iglesia"
+        ],
+        "explanation": "Include the article. Watch el vs la, and spelling.",
+        "source": "4a.pdf, 4A-4, 4A-8",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-v-place-13",
+        "type": "vocab",
+        "prompt": "What does this place mean in English: el templo?",
+        "answer": "temple",
+        "accepted_alternates": [
+          "temple",
+          "temple",
+          "temple",
+          "temple"
+        ],
+        "explanation": "Chapter 4A place vocabulary from the Core Practice pages.",
+        "source": "4a.pdf, 4A-8 across 1",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-v-place-en-13",
+        "type": "vocab",
+        "prompt": "How do you say this place in Spanish: temple?",
+        "answer": "el templo",
+        "accepted_alternates": [
+          "el templo",
+          "templo"
+        ],
+        "explanation": "Include the article. Watch el vs la, and spelling.",
+        "source": "4a.pdf, 4A-8 across 1",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-v-place-14",
+        "type": "vocab",
+        "prompt": "What does this place mean in English: la mezquita?",
+        "answer": "mosque",
+        "accepted_alternates": [
+          "mosque",
+          "mosque",
+          "mosque",
+          "mosque"
+        ],
+        "explanation": "Chapter 4A place vocabulary from the Core Practice pages.",
+        "source": "4a.pdf, 4A-5, 4A-8",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-v-place-en-14",
+        "type": "vocab",
+        "prompt": "How do you say this place in Spanish: mosque?",
+        "answer": "la mezquita",
+        "accepted_alternates": [
+          "la mezquita",
+          "mezquita"
+        ],
+        "explanation": "Include the article. Watch el vs la, and spelling.",
+        "source": "4a.pdf, 4A-5, 4A-8",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-v-place-15",
+        "type": "vocab",
+        "prompt": "What does this place mean in English: la lección de piano?",
+        "answer": "piano lesson",
+        "accepted_alternates": [
+          "piano lesson",
+          "piano lesson",
+          "piano lesson",
+          "piano lesson"
+        ],
+        "explanation": "Chapter 4A place vocabulary from the Core Practice pages.",
+        "source": "4a.pdf, 4A-1 item 3, 4A-8 across 12",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-v-place-en-15",
+        "type": "vocab",
+        "prompt": "How do you say this place in Spanish: piano lesson?",
+        "answer": "la lección de piano",
+        "accepted_alternates": [
+          "la lección de piano",
+          "lección de piano"
+        ],
+        "explanation": "Include the article. Watch el vs la, and spelling.",
+        "source": "4a.pdf, 4A-1 item 3, 4A-8 across 12",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-ord-ir",
+        "type": "ordering",
+        "prompt": "Put the forms of ir in this subject order: yo, tú, él/ella/Ud., nosotros, vosotros, ellos/ellas/Uds.",
+        "answer": "voy, vas, va, vamos, vais, van",
+        "accepted_alternates": [
+          "voy vas va vamos vais van"
+        ],
+        "explanation": "These are the six present-tense forms of ir, as required on 4A-9.",
+        "source": "4a.pdf, Core Practice 4A-9, grammar item 1",
+        "on_test": true,
+        "choices": [
+          "voy",
+          "vas",
+          "va",
+          "vamos",
+          "vais",
+          "van"
+        ]
+      },
+      {
+        "id": "sp4a-fb-ir-voy",
+        "type": "fill_blank",
+        "prompt": "The correct form of ir for yo is ______.",
+        "answer": "voy",
+        "accepted_alternates": [
+          "voy"
+        ],
+        "explanation": "Do not confuse va with veis. Veis is a form of ver, not ir.",
+        "source": "4a.pdf, 4A-5 conversation 1",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-fb-ir-vas",
+        "type": "fill_blank",
+        "prompt": "The correct form of ir for tú is ______.",
+        "answer": "vas",
+        "accepted_alternates": [
+          "vas"
+        ],
+        "explanation": "Do not confuse va with veis. Veis is a form of ver, not ir.",
+        "source": "4a.pdf, 4A-5 conversation 2",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-fb-ir-va",
+        "type": "fill_blank",
+        "prompt": "The correct form of ir for él or ella or Ud. is ______.",
+        "answer": "va",
+        "accepted_alternates": [
+          "va"
+        ],
+        "explanation": "Do not confuse va with veis. Veis is a form of ver, not ir.",
+        "source": "4a.pdf, 4A-5, Pablo / Elena / ella",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-fb-ir-vamos",
+        "type": "fill_blank",
+        "prompt": "The correct form of ir for nosotros is ______.",
+        "answer": "vamos",
+        "accepted_alternates": [
+          "vamos"
+        ],
+        "explanation": "Do not confuse va with veis. Veis is a form of ver, not ir.",
+        "source": "4a.pdf, 4A-5, María y yo / Catrina y yo",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-fb-ir-vais",
+        "type": "fill_blank",
+        "prompt": "The correct form of ir for vosotros is ______.",
+        "answer": "vais",
+        "accepted_alternates": [
+          "vais"
+        ],
+        "explanation": "Do not confuse va with veis. Veis is a form of ver, not ir.",
+        "source": "4a.pdf, 4A-9 organizer",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-fb-ir-van",
+        "type": "fill_blank",
+        "prompt": "The correct form of ir for ellos or Uds. is ______.",
+        "answer": "van",
+        "accepted_alternates": [
+          "van"
+        ],
+        "explanation": "Do not confuse va with veis. Veis is a form of ver, not ir.",
+        "source": "4a.pdf, 4A-5, Uds. / mis padres / ellas",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-fb-tengo-que",
+        "type": "fill_blank",
+        "prompt": "Es muy tarde. Tengo que ______.",
+        "answer": "ir",
+        "accepted_alternates": [],
+        "explanation": "After tener que, use the infinitive ir, not voy.",
+        "source": "4a.pdf, Core Practice 4A-5, last blank of conversation 3",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-mc-al",
+        "type": "multiple_choice",
+        "prompt": "Which is the correct way to say 'I am going to the movie theater'?",
+        "answer": "Voy al cine",
+        "accepted_alternates": [],
+        "explanation": "A + el contracts to al. A la cine is wrong because cine is masculine.",
+        "source": "4a.pdf, 4A-1, 4A-2, and 4A-3 model",
+        "on_test": true,
+        "choices": [
+          "Voy a el cine",
+          "Voy al cine",
+          "Voy a la cine",
+          "Voy el cine"
+        ]
+      },
+      {
+        "id": "sp4a-mc-a-la",
+        "type": "multiple_choice",
+        "prompt": "Which is the correct way to say 'I am going to the library'?",
+        "answer": "Voy a la biblioteca",
+        "accepted_alternates": [],
+        "explanation": "Biblioteca is feminine, so use a la, not al.",
+        "source": "4a.pdf, 4A-2 and 4A-3",
+        "on_test": true,
+        "choices": [
+          "Voy al biblioteca",
+          "Voy a el biblioteca",
+          "Voy a la biblioteca",
+          "Voy la biblioteca"
+        ]
+      },
+      {
+        "id": "sp4a-fb-casa",
+        "type": "fill_blank",
+        "prompt": "Pues, yo voy ______ casa con unos amigos. (fill in the word or words before casa)",
+        "answer": "a",
+        "accepted_alternates": [
+          "a",
+          "Voy a"
+        ],
+        "explanation": "The pages use a casa, without an article: Voy a casa.",
+        "source": "4a.pdf, Core Practice 4A-5, conversation 3, and 4A-7 last answer",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-fb-qw-1",
+        "type": "fill_blank",
+        "prompt": "¿______ es el chico más alto de la clase?",
+        "answer": "Quién",
+        "accepted_alternates": [
+          "Quién",
+          "quién",
+          "quién",
+          "Quién"
+        ],
+        "explanation": "Question-word practice from 4A-6. Dónde is for location. Adónde is for destination. Qué is 'what is this?'; cuál is 'which one.'",
+        "source": "4a.pdf, Core Practice 4A-6 A1",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-fb-qw-2",
+        "type": "fill_blank",
+        "prompt": "¿______ vas al cine? ¿Hoy?",
+        "answer": "Cuándo",
+        "accepted_alternates": [
+          "Cuándo",
+          "cuándo",
+          "cuándo",
+          "Cuándo"
+        ],
+        "explanation": "Question-word practice from 4A-6. Dónde is for location. Adónde is for destination. Qué is 'what is this?'; cuál is 'which one.'",
+        "source": "4a.pdf, Core Practice 4A-6 A2",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-fb-qw-3",
+        "type": "fill_blank",
+        "prompt": "¿______ es tu número de teléfono?",
+        "answer": "Cuál",
+        "accepted_alternates": [
+          "Cuál",
+          "cuál",
+          "cuál",
+          "Cuál"
+        ],
+        "explanation": "Question-word practice from 4A-6. Dónde is for location. Adónde is for destination. Qué is 'what is this?'; cuál is 'which one.'",
+        "source": "4a.pdf, Core Practice 4A-6 A3",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-fb-qw-4",
+        "type": "fill_blank",
+        "prompt": "¿______ te llamas?",
+        "answer": "Cómo",
+        "accepted_alternates": [
+          "Cómo",
+          "cómo",
+          "cómo",
+          "Cómo"
+        ],
+        "explanation": "Question-word practice from 4A-6. Dónde is for location. Adónde is for destination. Qué is 'what is this?'; cuál is 'which one.'",
+        "source": "4a.pdf, Core Practice 4A-6 A4",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-fb-qw-5",
+        "type": "fill_blank",
+        "prompt": "¿______ vas después de las clases hoy?",
+        "answer": "Adónde",
+        "accepted_alternates": [
+          "Adónde",
+          "adónde",
+          "adónde",
+          "Adónde"
+        ],
+        "explanation": "Question-word practice from 4A-6. Dónde is for location. Adónde is for destination. Qué is 'what is this?'; cuál is 'which one.'",
+        "source": "4a.pdf, Core Practice 4A-6 A5",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-fb-qw-6",
+        "type": "fill_blank",
+        "prompt": "¿______ está mi libro de español?",
+        "answer": "Dónde",
+        "accepted_alternates": [
+          "Dónde",
+          "dónde",
+          "dónde",
+          "Dónde"
+        ],
+        "explanation": "Question-word practice from 4A-6. Dónde is for location. Adónde is for destination. Qué is 'what is this?'; cuál is 'which one.'",
+        "source": "4a.pdf, Core Practice 4A-6 A6",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-fb-qw-7",
+        "type": "fill_blank",
+        "prompt": "¿______ es esto?",
+        "answer": "Qué",
+        "accepted_alternates": [
+          "Qué",
+          "qué",
+          "qué",
+          "Qué"
+        ],
+        "explanation": "Question-word practice from 4A-6. Dónde is for location. Adónde is for destination. Qué is 'what is this?'; cuál is 'which one.'",
+        "source": "4a.pdf, Core Practice 4A-6 A7",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-fb-qw-8",
+        "type": "fill_blank",
+        "prompt": "¿______ años tienes?",
+        "answer": "Cuántos",
+        "accepted_alternates": [
+          "Cuántos",
+          "cuántos",
+          "cuántos",
+          "Cuántos"
+        ],
+        "explanation": "Question-word practice from 4A-6. Dónde is for location. Adónde is for destination. Qué is 'what is this?'; cuál is 'which one.'",
+        "source": "4a.pdf, Core Practice 4A-6 A8",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-mc-donde",
+        "type": "multiple_choice",
+        "prompt": "¿______ está mi libro de español?",
+        "answer": "Dónde",
+        "accepted_alternates": [],
+        "explanation": "The book is not going anywhere. Use dónde for location. Adónde is for 'where are you going?' This item was marked wrong on the worksheet when answered with adónde.",
+        "source": "4a.pdf, Core Practice 4A-6, item 6, teacher correction",
+        "on_test": true,
+        "choices": [
+          "Adónde",
+          "Dónde",
+          "Cuándo",
+          "Qué"
+        ]
+      },
+      {
+        "id": "sp4a-mc-que-esto",
+        "type": "multiple_choice",
+        "prompt": "¿______ es esto?",
+        "answer": "Qué",
+        "accepted_alternates": [],
+        "explanation": "Use qué for 'What is this?' Cuál is for which one, such as a phone number. This item was marked wrong on the worksheet when answered with cuál.",
+        "source": "4a.pdf, Core Practice 4A-6, item 7, teacher correction",
+        "on_test": true,
+        "choices": [
+          "Cuál",
+          "Quién",
+          "Qué",
+          "Cómo"
+        ]
+      },
+      {
+        "id": "sp4a-sa-verb-position",
+        "type": "short_answer",
+        "prompt": "When asking a question in Spanish, does the verb come before or after the subject?",
+        "answer": "Before the subject",
+        "accepted_alternates": [
+          "before",
+          "The verb comes before the subject",
+          "before the subject"
+        ],
+        "explanation": "This is grammar item 2B on the 4A-9 organizer.",
+        "source": "4a.pdf, Core Practice 4A-9, grammar 2B",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-fb-qw-set",
+        "type": "fill_blank",
+        "prompt": "Who, what, where, when, why, and how in Spanish are: quién, qué, dónde, cuándo, ______, y cómo.",
+        "answer": "por qué",
+        "accepted_alternates": [
+          "por que",
+          "porqué",
+          "por qué"
+        ],
+        "explanation": "From 4A-9. Also know adónde, cuál, and cuántos from this chapter.",
+        "source": "4a.pdf, Core Practice 4A-9, grammar 2A",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-fb-4a1-3",
+        "type": "fill_blank",
+        "prompt": "Los lunes tengo ______ con el Sr. Casals. (The picture is a piano lesson.)",
+        "answer": "la lección de piano",
+        "accepted_alternates": [
+          "clases de piano",
+          "la clase de piano",
+          "Clases de piano",
+          "una lección de piano",
+          "lección de piano"
+        ],
+        "explanation": "The official workbook answer is la lección de piano. The teacher wrote Clases de piano on this page, which is also acceptable.",
+        "source": "4a.pdf, Core Practice 4A-1, item 3, textbook p. 67",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-sa-adonde-1",
+        "type": "short_answer",
+        "prompt": "¿Adónde vas para trabajar? Write a complete sentence, following the model 'Voy a las montañas para esquiar.'",
+        "answer": "Voy al trabajo para trabajar.",
+        "accepted_alternates": [
+          "Voy a trabajar al trabajo",
+          "Voy al trabajo para trabajar"
+        ],
+        "explanation": "The official key says answers will vary but should use this complete-sentence pattern. Accepted alternates are other logical 4A places.",
+        "source": "4a.pdf, Core Practice 4A-2, item 1, textbook p. 68",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-sa-adonde-2",
+        "type": "short_answer",
+        "prompt": "¿Adónde vas para leer y estudiar? Write a complete sentence, following the model 'Voy a las montañas para esquiar.'",
+        "answer": "Voy a la biblioteca para leer y estudiar.",
+        "accepted_alternates": [
+          "Voy a la biblioteca para leer, estudiar",
+          "Voy a la biblioteca para leer y estudiar"
+        ],
+        "explanation": "The official key says answers will vary but should use this complete-sentence pattern. Accepted alternates are other logical 4A places.",
+        "source": "4a.pdf, Core Practice 4A-2, item 2, textbook p. 68",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-sa-adonde-3",
+        "type": "short_answer",
+        "prompt": "¿Adónde vas para hablar español? Write a complete sentence, following the model 'Voy a las montañas para esquiar.'",
+        "answer": "Voy a la clase de español para hablar español.",
+        "accepted_alternates": [
+          "Voy a la clase de español",
+          "Voy a la clase de español para hablar español"
+        ],
+        "explanation": "The official key says answers will vary but should use this complete-sentence pattern. Accepted alternates are other logical 4A places.",
+        "source": "4a.pdf, Core Practice 4A-2, item 3, textbook p. 68",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-sa-adonde-4",
+        "type": "short_answer",
+        "prompt": "¿Adónde vas para correr y caminar? Write a complete sentence, following the model 'Voy a las montañas para esquiar.'",
+        "answer": "Voy al parque para correr y caminar.",
+        "accepted_alternates": [
+          "Voy al parque para correr, caminar",
+          "Voy al parque para correr y caminar"
+        ],
+        "explanation": "The official key says answers will vary but should use this complete-sentence pattern. Accepted alternates are other logical 4A places.",
+        "source": "4a.pdf, Core Practice 4A-2, item 4, textbook p. 68",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-sa-adonde-5",
+        "type": "short_answer",
+        "prompt": "¿Adónde vas para ir de compras? Write a complete sentence, following the model 'Voy a las montañas para esquiar.'",
+        "answer": "Voy al centro comercial para ir de compras.",
+        "accepted_alternates": [
+          "Voy de compras al centro comercial",
+          "Voy al centro comercial para ir de compras"
+        ],
+        "explanation": "The official key says answers will vary but should use this complete-sentence pattern. Accepted alternates are other logical 4A places.",
+        "source": "4a.pdf, Core Practice 4A-2, item 5, textbook p. 68",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-sa-adonde-6",
+        "type": "short_answer",
+        "prompt": "¿Adónde vas para tocar el piano? Write a complete sentence, following the model 'Voy a las montañas para esquiar.'",
+        "answer": "Voy a la lección de piano para tocar el piano.",
+        "accepted_alternates": [
+          "Voy a la clase de piano para tocar el piano",
+          "Voy a la escuela de música para tocar el piano",
+          "Voy a la lección de piano para tocar el piano"
+        ],
+        "explanation": "The official key says answers will vary but should use this complete-sentence pattern. Accepted alternates are other logical 4A places.",
+        "source": "4a.pdf, Core Practice 4A-2, item 6, textbook p. 68",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-sa-adonde-7",
+        "type": "short_answer",
+        "prompt": "¿Adónde vas para comer y beber? Write a complete sentence, following the model 'Voy a las montañas para esquiar.'",
+        "answer": "Voy al restaurante para comer y beber.",
+        "accepted_alternates": [
+          "Voy al restaurante para comer, beber",
+          "Voy al restaurante para comer y beber"
+        ],
+        "explanation": "The official key says answers will vary but should use this complete-sentence pattern. Accepted alternates are other logical 4A places.",
+        "source": "4a.pdf, Core Practice 4A-2, item 7, textbook p. 68",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-sa-adonde-8",
+        "type": "short_answer",
+        "prompt": "¿Adónde vas para ver una película? Write a complete sentence, following the model 'Voy a las montañas para esquiar.'",
+        "answer": "Voy al cine para ver una película.",
+        "accepted_alternates": [
+          "Voy al cine",
+          "Voy al cine para ver una película"
+        ],
+        "explanation": "The official key says answers will vary but should use this complete-sentence pattern. Accepted alternates are other logical 4A places.",
+        "source": "4a.pdf, Core Practice 4A-2, item 8, textbook p. 68",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-sa-adonde-9",
+        "type": "short_answer",
+        "prompt": "¿Adónde vas para nadar? Write a complete sentence, following the model 'Voy a las montañas para esquiar.'",
+        "answer": "Voy a la piscina para nadar.",
+        "accepted_alternates": [
+          "Voy a la playa para nadar",
+          "Voy a la piscina para nadar"
+        ],
+        "explanation": "The official key says answers will vary but should use this complete-sentence pattern. Accepted alternates are other logical 4A places.",
+        "source": "4a.pdf, Core Practice 4A-2, item 9, textbook p. 68",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-sa-adonde-10",
+        "type": "short_answer",
+        "prompt": "¿Adónde vas para hacer ejercicio? Write a complete sentence, following the model 'Voy a las montañas para esquiar.'",
+        "answer": "Voy al gimnasio para hacer ejercicio.",
+        "accepted_alternates": [
+          "Voy al parque para hacer ejercicio",
+          "Voy al gimnasio para hacer ejercicio"
+        ],
+        "explanation": "The official key says answers will vary but should use this complete-sentence pattern. Accepted alternates are other logical 4A places.",
+        "source": "4a.pdf, Core Practice 4A-2, item 10, textbook p. 68",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-sa-adonde-11",
+        "type": "short_answer",
+        "prompt": "¿Adónde vas para estar con amigos? Write a complete sentence, following the model 'Voy a las montañas para esquiar.'",
+        "answer": "Voy al centro comercial para estar con amigos.",
+        "accepted_alternates": [
+          "Voy al parque para estar con amigos",
+          "Voy al cine para estar con amigos",
+          "Voy al centro comercial para estar con amigos"
+        ],
+        "explanation": "The official key says answers will vary but should use this complete-sentence pattern. Accepted alternates are other logical 4A places.",
+        "source": "4a.pdf, Core Practice 4A-2, item 11, textbook p. 68",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-sa-adonde-12",
+        "type": "short_answer",
+        "prompt": "¿Adónde vas para levantar pesas? Write a complete sentence, following the model 'Voy a las montañas para esquiar.'",
+        "answer": "Voy al gimnasio para levantar pesas.",
+        "accepted_alternates": [
+          "Voy al gimnasio para levantar pesas"
+        ],
+        "explanation": "The official key says answers will vary but should use this complete-sentence pattern. Accepted alternates are other logical 4A places.",
+        "source": "4a.pdf, Core Practice 4A-2, item 12, textbook p. 68",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-fb-4a3-corres",
+        "type": "fill_blank",
+        "prompt": "Cuando ______, ¿adónde vas? Voy al parque. (Use the tú form of correr.)",
+        "answer": "corres",
+        "accepted_alternates": [],
+        "explanation": "The model is Cuando ves, not the infinitive ver. Use the tú form.",
+        "source": "4a.pdf, Core Practice 4A-3, item 2, textbook p. 69",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-fb-4a3-compras",
+        "type": "fill_blank",
+        "prompt": "Cuando ______, ¿adónde vas? Voy al centro comercial.",
+        "answer": "vas de compras",
+        "accepted_alternates": [
+          "vas de compras",
+          "compras"
+        ],
+        "explanation": "Official answer for item 5. The tú form is vas de compras, not the infinitive ir de compras.",
+        "source": "4a.pdf, Core Practice 4A-3, item 5, textbook p. 69",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-fb-4a3-nadas",
+        "type": "fill_blank",
+        "prompt": "Cuando nadas, ¿adónde vas?",
+        "answer": "Voy a la piscina",
+        "accepted_alternates": [
+          "Voy a la piscina.",
+          "voy a la piscina"
+        ],
+        "explanation": "The second picture is a swimming pool.",
+        "source": "4a.pdf, Core Practice 4A-3, item 6, textbook p. 69",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-fb-4a3-caminas",
+        "type": "fill_blank",
+        "prompt": "Cuando caminas, ¿adónde vas? (The second picture is mountains.)",
+        "answer": "Voy a las montañas",
+        "accepted_alternates": [
+          "Voy a las montañas.",
+          "voy a las montañas"
+        ],
+        "explanation": "Official answer for item 4.",
+        "source": "4a.pdf, Core Practice 4A-3, item 4, textbook p. 69",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-sa-tito-1",
+        "type": "short_answer",
+        "prompt": "¿Qué hace Tito los viernes? Answer in a complete sentence.",
+        "answer": "Tito va al cine los viernes.",
+        "accepted_alternates": [
+          "Va al cine los viernes",
+          "Tito va al cine"
+        ],
+        "explanation": "He goes to the movies every Friday (the 12th, 19th, and 26th).",
+        "source": "4a.pdf, Core Practice 4A-4, question 1, textbook p. 70",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-sa-tito-2",
+        "type": "short_answer",
+        "prompt": "¿Cuándo estudia Tito en la biblioteca? Answer in a complete sentence.",
+        "answer": "Tito estudia en la biblioteca los miércoles.",
+        "accepted_alternates": [
+          "Los miércoles",
+          "Tito estudia los miércoles"
+        ],
+        "explanation": "Every Wednesday he studies in the library.",
+        "source": "4a.pdf, Core Practice 4A-4, question 2, textbook p. 70",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-sa-tito-3",
+        "type": "short_answer",
+        "prompt": "¿Cuándo hace ejercicio Tito? Answer in a complete sentence.",
+        "answer": "Tito hace ejercicio los sábados.",
+        "accepted_alternates": [
+          "Los sábados",
+          "Tito hace ejercicio los martes y los sábados"
+        ],
+        "explanation": "He goes to the gym every Saturday. On Tuesdays he also swims, practices karate, or lifts weights, so 'los martes y los sábados' is a reasonable fuller answer.",
+        "source": "4a.pdf, Core Practice 4A-4, question 3, textbook p. 70",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-sa-tito-4",
+        "type": "short_answer",
+        "prompt": "Generalmente, ¿cuándo trabaja Tito? Answer in a complete sentence.",
+        "answer": "Tito trabaja los lunes y los jueves.",
+        "accepted_alternates": [
+          "Los lunes y los jueves",
+          "Trabaja los lunes y los jueves"
+        ],
+        "explanation": "He works every Monday and every Thursday.",
+        "source": "4a.pdf, Core Practice 4A-4, question 4, textbook p. 70",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-sa-tito-5",
+        "type": "short_answer",
+        "prompt": "¿Qué hace Tito los lunes? Answer in a complete sentence.",
+        "answer": "Tito trabaja los lunes.",
+        "accepted_alternates": [
+          "Trabaja los lunes",
+          "Tito trabaja"
+        ],
+        "explanation": "Mondays on the calendar all say trabajar.",
+        "source": "4a.pdf, Core Practice 4A-4, question 5, textbook p. 70",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-sa-tito-6",
+        "type": "short_answer",
+        "prompt": "¿Cuándo va a la iglesia Tito? Answer in a complete sentence.",
+        "answer": "Tito va a la iglesia los domingos.",
+        "accepted_alternates": [
+          "Los domingos",
+          "Va a la iglesia los domingos"
+        ],
+        "explanation": "Every Sunday he goes to church.",
+        "source": "4a.pdf, Core Practice 4A-4, question 6, textbook p. 70",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-sa-tito-7",
+        "type": "short_answer",
+        "prompt": "¿Qué hace Tito los fines de semana? Answer in a complete sentence.",
+        "answer": "Tito va al gimnasio y a la iglesia los fines de semana.",
+        "accepted_alternates": [
+          "Va al gimnasio los sábados y a la iglesia los domingos",
+          "Tito va al gimnasio y a la iglesia"
+        ],
+        "explanation": "Weekend means Saturday and Sunday: gym on Saturday, church on Sunday.",
+        "source": "4a.pdf, Core Practice 4A-4, question 7, textbook p. 70",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-fb-4a5-pablo",
+        "type": "fill_blank",
+        "prompt": "Mi amigo Pablo también ______ al cine hoy. (Pablo is one person.)",
+        "answer": "va",
+        "accepted_alternates": [],
+        "explanation": "Él form. Not veis (that is from ver) and not vamos.",
+        "source": "4a.pdf, Core Practice 4A-5, conversation 1, textbook p. 71",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-fb-4a5-padres",
+        "type": "fill_blank",
+        "prompt": "Pues, mis padres ______ a la playa y yo voy con ellos.",
+        "answer": "van",
+        "accepted_alternates": [],
+        "explanation": "Mis padres is plural, so van.",
+        "source": "4a.pdf, Core Practice 4A-5, conversation 2, textbook p. 71",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-fb-4a5-catrina",
+        "type": "fill_blank",
+        "prompt": "Catrina y yo ______ a la piscina. Ella ______ al gimnasio más tarde.",
+        "answer": "vamos; va",
+        "accepted_alternates": [
+          "vamos, va",
+          "vamos va"
+        ],
+        "explanation": "Catrina y yo = nosotros, so vamos. Ella takes va.",
+        "source": "4a.pdf, Core Practice 4A-5, conversation 3, textbook p. 71",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-sa-4a7-1",
+        "type": "short_answer",
+        "prompt": "Your parents ask a question. You answer: Voy a un restaurante. What is a good question?",
+        "answer": "¿Adónde vas esta noche?",
+        "accepted_alternates": [
+          "¿Adónde vas?",
+          "Adónde vas esta noche",
+          "¿Adónde vas esta noche?"
+        ],
+        "explanation": "The official key says answers may vary. ¿Adónde vas? also fits.",
+        "source": "4a.pdf, Core Practice 4A-7, first question, textbook p. 73",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-sa-4a7-2",
+        "type": "short_answer",
+        "prompt": "You answer: Voy con unos amigos. What is a good question? (More than one friend.)",
+        "answer": "¿Con quiénes vas?",
+        "accepted_alternates": [
+          "¿Con quiénes vas?",
+          "Con quiénes vas"
+        ],
+        "explanation": "Use quiénes, not quién, because unos amigos is plural.",
+        "source": "4a.pdf, Core Practice 4A-7, second question, textbook p. 73",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-sa-4a7-3",
+        "type": "short_answer",
+        "prompt": "You answer: Ellos se llaman Roberto y Ana. What is a good question?",
+        "answer": "¿Cómo se llaman ellos?",
+        "accepted_alternates": [
+          "¿Cómo se llaman?",
+          "¿Cómo se llaman ellos?"
+        ],
+        "explanation": "Cómo se llaman asks what their names are.",
+        "source": "4a.pdf, Core Practice 4A-7, third question, textbook p. 73",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-sa-4a7-4",
+        "type": "short_answer",
+        "prompt": "You answer: Roberto y Ana son de México. What is a good question?",
+        "answer": "¿De dónde son?",
+        "accepted_alternates": [
+          "¿De dónde son ellos?",
+          "¿De dónde son Roberto y Ana?",
+          "De dónde son"
+        ],
+        "explanation": "Use son, not es, because there are two people.",
+        "source": "4a.pdf, Core Practice 4A-7, fourth question, textbook p. 73",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-fb-4a7-como",
+        "type": "fill_blank",
+        "prompt": "You answer: Roberto es inteligente, trabajador y paciente. The question is: ¿______ es Roberto?",
+        "answer": "Cómo",
+        "accepted_alternates": [
+          "Cómo",
+          "cómo",
+          "Y cómo"
+        ],
+        "explanation": "Cómo es asks what a person is like.",
+        "source": "4a.pdf, Core Practice 4A-7, fifth question, textbook p. 73",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-fb-digas",
+        "type": "fill_blank",
+        "prompt": "¡No me ______!",
+        "answer": "digas",
+        "accepted_alternates": [],
+        "explanation": "Crossword across 8. A set phrase meaning roughly 'You don't say!' or 'No way!'",
+        "source": "4a.pdf, Core Practice 4A-8, across 8, textbook p. 74",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-fb-libre",
+        "type": "fill_blank",
+        "prompt": "No tengo tiempo ______.",
+        "answer": "libre",
+        "accepted_alternates": [],
+        "explanation": "Crossword across 14. Tiempo libre means free time.",
+        "source": "4a.pdf, Core Practice 4A-8, across 14, textbook p. 74",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-fb-compras",
+        "type": "fill_blank",
+        "prompt": "Para la Navidad todos van de ______.",
+        "answer": "compras",
+        "accepted_alternates": [],
+        "explanation": "Crossword across 15. Ir de compras means to go shopping.",
+        "source": "4a.pdf, Core Practice 4A-8, across 15, textbook p. 74",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-fb-despues",
+        "type": "fill_blank",
+        "prompt": "The Spanish word for 'after' used in this chapter is ______.",
+        "answer": "después",
+        "accepted_alternates": [
+          "despues",
+          "después"
+        ],
+        "explanation": "Crossword across 16, and many 4A-5 / 4A-7 sentences.",
+        "source": "4a.pdf, Core Practice 4A-8, across 16, textbook p. 74",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-fb-pelicula",
+        "type": "fill_blank",
+        "prompt": "Me gusta la ______ Desperado.",
+        "answer": "película",
+        "accepted_alternates": [
+          "pelicula",
+          "película"
+        ],
+        "explanation": "Crossword across 18. Película means movie.",
+        "source": "4a.pdf, Core Practice 4A-8, across 18, textbook p. 74",
+        "on_test": true
+      },
+      {
+        "id": "sp4a-mc-calor",
+        "type": "multiple_choice",
+        "prompt": "Vamos a la ______ cuando hace calor.",
+        "answer": "playa",
+        "accepted_alternates": [],
+        "explanation": "Crossword down 2. People go to the beach when it is hot.",
+        "source": "4a.pdf, Core Practice 4A-8, down 2, textbook p. 74",
+        "on_test": true,
+        "choices": [
+          "iglesia",
+          "playa",
+          "biblioteca",
+          "mezquita"
+        ]
+      }
+    ],
+    "note": "Built from 4a.pdf (Realidades 1, Capítulo 4A, Core Practice 4A-1 through 4A-9), already in the Spanish folder inside Sam 7th Grade. Answers follow the worksheets and, where checked, the official workbook key. For 4A-2 and 4A-7 the book says answers may vary. No separate teacher 'if it is not listed' sheet was included, so all items are on_test true."
+  },
+  "history_ch15_16": {
+    "items": [
+      {
+        "id": "h15-v-aristocracy",
+        "type": "vocab",
+        "prompt": "Define: aristocracy",
+        "answer": "A ruling class of noble families.",
+        "accepted_alternates": [
+          "ruling class of noble families",
+          "a ruling class of noble families",
+          "the ruling class of noble families"
+        ],
+        "explanation": "People born into wealthy, powerful landowner families. Early emperors, and early Tang rulers, often chose officials from this class.",
+        "source": "Lesson 15 vocabulary box, textbook p. 196 (PDF page 6)",
+        "on_test": true
+      },
+      {
+        "id": "h15-v-bureaucracy",
+        "type": "vocab",
+        "prompt": "Define: bureaucracy",
+        "answer": "A highly complex body of workers with many levels of authority.",
+        "accepted_alternates": [
+          "highly complex body of workers with many levels of authority",
+          "a complex body of government workers with many levels of authority",
+          "a highly complex body of workers with many levels of authority"
+        ],
+        "explanation": "Chinese emperors relied on a bureaucracy of government officials to help them govern. When it was skilled and honest, China prospered.",
+        "source": "Lesson 15 vocabulary box, textbook p. 195 (PDF page 5)",
+        "on_test": true
+      },
+      {
+        "id": "h15-v-civil-service-examination",
+        "type": "vocab",
+        "prompt": "Define: civil service examination",
+        "answer": "A test given to qualify candidates for positions in the government.",
+        "accepted_alternates": [
+          "civil service exam",
+          "a test given to qualify candidates for government positions",
+          "a test to qualify candidates for positions in the government",
+          "exams used to choose government officials"
+        ],
+        "explanation": "Started under the Han and later used by the Tang, Song, and Ming. The tests were based mainly on the works of Confucius.",
+        "source": "Lesson 15 vocabulary box, textbook p. 196 (PDF page 6)",
+        "on_test": true
+      },
+      {
+        "id": "h15-v-dynasty",
+        "type": "vocab",
+        "prompt": "Define: dynasty",
+        "answer": "A line of rulers descended from one family.",
+        "accepted_alternates": [
+          "a line of rulers from one family",
+          "a line of rulers descended from one family",
+          "ruling family",
+          "a ruling family"
+        ],
+        "explanation": "Chinese emperors often named a relative, often a son, to become emperor after their deaths, which established a dynasty.",
+        "source": "Lesson 15 vocabulary box, textbook p. 194 (PDF page 4)",
+        "on_test": true
+      },
+      {
+        "id": "h15-v-emperor",
+        "type": "vocab",
+        "prompt": "Define: emperor",
+        "answer": "The political leader of a territory containing several countries or groups of people.",
+        "accepted_alternates": [
+          "political leader of a territory containing several countries or groups of people",
+          "the political leader of a territory with several countries or groups of people"
+        ],
+        "explanation": "Qin Shi Huangdi was the first Chinese ruler to claim the title of emperor, in 221 B.C.E.",
+        "source": "Lesson 15 vocabulary box, textbook p. 194 (PDF page 4)",
+        "on_test": true
+      },
+      {
+        "id": "h15-v-imperial",
+        "type": "vocab",
+        "prompt": "Define: imperial",
+        "answer": "Belonging or related to an emperor.",
+        "accepted_alternates": [
+          "belonging or related to an emperor",
+          "related to an emperor",
+          "ruled by an emperor"
+        ],
+        "explanation": "The word imperial means belonging or related to an emperor. The unit introduction also says imperial means \"ruled by an emperor.\"",
+        "source": "Lesson 15 vocabulary box, textbook p. 194 (PDF page 4); also unit intro, textbook p. 191 (PDF page 2)",
+        "on_test": true
+      },
+      {
+        "id": "h15-v-meritocracy",
+        "type": "vocab",
+        "prompt": "Define: meritocracy",
+        "answer": "Rule by officials of proven merit.",
+        "accepted_alternates": [
+          "rule by officials of proven merit",
+          "government by officials of proven merit",
+          "rule by officials chosen for their merit",
+          "a system in which officials are chosen for their merit"
+        ],
+        "explanation": "The Song used civil service exams and opened them to far more candidates, creating a meritocracy of scholar-officials.",
+        "source": "Lesson 15 vocabulary box, textbook p. 196 (PDF page 6)",
+        "on_test": true
+      },
+      {
+        "id": "h15-v-warlord",
+        "type": "vocab",
+        "prompt": "Define: warlord",
+        "answer": "A military leader operating outside the control of the government.",
+        "accepted_alternates": [
+          "a military leader operating outside the control of the government",
+          "military leader outside government control",
+          "a military leader who operates outside government control"
+        ],
+        "explanation": "After the Han government weakened, warlords opposed the emperor and fought one another, leaving farmers unprotected.",
+        "source": "Lesson 15 vocabulary box, textbook p. 195 (PDF page 5)",
+        "on_test": true
+      },
+      {
+        "id": "h15-sa-mandate",
+        "type": "short_answer",
+        "prompt": "What was the Mandate of Heaven, and how could an emperor lose it?",
+        "answer": "It was the idea that Heaven had chosen a particular dynasty to rule, and Heaven supported the emperor as long as he ruled well. If he ruled poorly, signs such as floods, famines, plagues, or earthquakes meant Heaven was displeased, and the people could overthrow him.",
+        "accepted_alternates": [
+          "Heaven chose the dynasty to rule as long as the emperor ruled well. Natural disasters showed Heaven was displeased, and the people could overthrow a poor ruler.",
+          "The belief that Heaven chose a dynasty to rule. An emperor who ruled poorly could lose it, and people could overthrow him."
+        ],
+        "explanation": "This was how Chinese rulers explained their right to govern. Farmers later rebelled against the Han because they believed the dynasty had lost the Mandate of Heaven.",
+        "source": "Lesson 15, section 1, textbook p. 194 (PDF page 4)",
+        "on_test": true
+      },
+      {
+        "id": "h15-mc-qin-name",
+        "type": "multiple_choice",
+        "prompt": "Who was the first Chinese ruler to claim the title of emperor, and what name did he take?",
+        "answer": "Prince Zheng of Qin, who took the name Qin Shi Huangdi",
+        "accepted_alternates": [],
+        "explanation": "In 221 B.C.E., Prince Zheng (JUNG), head of the state of Qin (CHIN), became the first Chinese ruler to claim the title of emperor. Qin Shi Huangdi (chin SHEE hwahng-dee) means \"First Emperor of Qin.\"",
+        "source": "Lesson 15, section 1, textbook p. 194 (PDF page 4)",
+        "choices": [
+          "Kublai Khan, who took the name Yuan",
+          "Prince Zheng of Qin, who took the name Qin Shi Huangdi",
+          "Li Yuan, who took the name Tang Taizong",
+          "Zhu Xi, who took the name Song Shi Huangdi"
+        ],
+        "on_test": true
+      },
+      {
+        "id": "h15-fb-qin-year",
+        "type": "fill_blank",
+        "prompt": "In ______ B.C.E., a prince of Qin became the first Chinese emperor under the name Qin Shi Huangdi.",
+        "answer": "221",
+        "accepted_alternates": [
+          "221 B.C.E.",
+          "221 BCE"
+        ],
+        "explanation": "That date begins the imperial period covered in this unit, which lasts until 1644 C.E.",
+        "source": "Lesson 15, section 1 and Lesson Summary, textbook pp. 194 and 199 (PDF pages 4 and 9)",
+        "on_test": true
+      },
+      {
+        "id": "h15-ord-dynasties",
+        "type": "ordering",
+        "prompt": "Put these Chinese dynasties in the order they ruled, from earliest to latest.",
+        "answer": "Qin, Han, Sui, Tang, Song, Yuan, Ming",
+        "accepted_alternates": [
+          "Qin, Han, Sui, Tang, Song, Yuan (Mongols), Ming"
+        ],
+        "explanation": "After the Han came a long period of division (the Six Dynasties), then Sui reunification, then Tang, another split (Five Dynasties and Ten Kingdoms), then Song, then Mongol Yuan rule, then Ming.",
+        "source": "Lesson 15 dynasty table, textbook p. 194 (PDF page 4)",
+        "choices": [
+          "Qin",
+          "Han",
+          "Sui",
+          "Tang",
+          "Song",
+          "Yuan",
+          "Ming"
+        ],
+        "on_test": true
+      },
+      {
+        "id": "h15-mc-han-known",
+        "type": "multiple_choice",
+        "prompt": "What is the Han dynasty (206 B.C.E. to 220 C.E.) known for?",
+        "answer": "A golden age for a united China",
+        "accepted_alternates": [],
+        "explanation": "The table on page 194 lists the Han as a golden age for a united China. The next section also says the Han held power for more than 400 years and ushered in a golden age of expansion and prosperity.",
+        "source": "Lesson 15 dynasty table, textbook p. 194 (PDF page 4)",
+        "choices": [
+          "Control of China by foreigners",
+          "Unification of China under an emperor",
+          "A golden age for a united China",
+          "The first use of champa rice"
+        ],
+        "on_test": true
+      },
+      {
+        "id": "h15-mc-yuan-known",
+        "type": "multiple_choice",
+        "prompt": "What is the Yuan dynasty (1279 to 1368 C.E.) known for?",
+        "answer": "Control of China by foreigners",
+        "accepted_alternates": [],
+        "explanation": "The Yuan were the Mongols. Kublai Khan took the title of emperor, and China was under Mongol rule for nearly 100 years.",
+        "source": "Lesson 15 dynasty table, textbook p. 194 (PDF page 4)",
+        "choices": [
+          "Reunification of China after the Han",
+          "Control of China by foreigners",
+          "The start of civil service exams",
+          "A golden age for a united China"
+        ],
+        "on_test": false
+      },
+      {
+        "id": "h15-mc-ming-known",
+        "type": "multiple_choice",
+        "prompt": "According to the dynasty table, what is the Ming dynasty known for?",
+        "answer": "Opening up of China to foreign influences at the start of the dynasty, and closing down of China by the end of the dynasty",
+        "accepted_alternates": [],
+        "explanation": "The Ming lasted from 1368 to 1644 C.E. The later text also says the civil service system was restored under the Ming, but the table's \"known for\" line is about opening, then later closing, China to foreign influences.",
+        "source": "Lesson 15 dynasty table, textbook p. 194 (PDF page 4)",
+        "choices": [
+          "Control of China by foreigners",
+          "A period of chaos and division",
+          "Opening up of China to foreign influences at the start of the dynasty, and closing down of China by the end of the dynasty",
+          "Unification of China under an emperor"
+        ],
+        "on_test": true
+      },
+      {
+        "id": "h15-sa-han-fall",
+        "type": "short_answer",
+        "prompt": "Why did the Han dynasty fall, and what happened to China afterward?",
+        "answer": "The bureaucracy became corrupt, high taxes and forced labor hurt families, bandits and warlords made the government weak, and farmers lost their land and rebelled because they believed the Han had lost the Mandate of Heaven. No new dynasty took over, so China broke apart into separate kingdoms, with nomadic invaders in the north and short-lived dynasties in the south.",
+        "accepted_alternates": [
+          "Corruption, high taxes, forced labor, bandits, warlords, and farmers losing land led people to believe the Han had lost the Mandate of Heaven. China then broke into separate kingdoms."
+        ],
+        "explanation": "The textbook compares this breakup to Europe after the fall of Rome. The long split ended when the Sui and then the Tang reunified China.",
+        "source": "Lesson 15, China's Breakup and Reunification, textbook p. 195 (PDF page 5)",
+        "on_test": true
+      },
+      {
+        "id": "h15-fb-sui-year",
+        "type": "fill_blank",
+        "prompt": "In ______ C.E., the northern state of Sui conquered the south and reunified China.",
+        "answer": "589",
+        "accepted_alternates": [
+          "589 C.E.",
+          "589 CE"
+        ],
+        "explanation": "The Sui created a new central government and ruled for 29 years, but by 617 heavy taxes led to unrest and a struggle for power.",
+        "source": "Lesson 15, textbook p. 195 (PDF page 5)",
+        "on_test": true
+      },
+      {
+        "id": "h15-mc-tang-founder",
+        "type": "multiple_choice",
+        "prompt": "Who established the Tang dynasty in 618 C.E.?",
+        "answer": "A general named Li Yuan, who declared himself emperor",
+        "accepted_alternates": [],
+        "explanation": "Tang rulers built on the accomplishments of the Sui, strengthened the central government, and increased influence over outlying areas. Unified China then enjoyed nearly 300 years of wealth and power.",
+        "source": "Lesson 15, textbook p. 195 (PDF page 5)",
+        "choices": [
+          "Kublai Khan",
+          "Qin Shi Huangdi",
+          "Zhu Xi",
+          "A general named Li Yuan, who declared himself emperor"
+        ],
+        "on_test": true
+      },
+      {
+        "id": "h15-sa-aristocracy-problem",
+        "type": "short_answer",
+        "prompt": "Why was choosing officials only from the aristocracy a problem?",
+        "answer": "Aristocrats were born into noble families of wealthy and powerful landowners, but simply being wealthy did not guarantee that a person was talented or knowledgeable.",
+        "accepted_alternates": [
+          "Wealth and noble birth did not guarantee talent or knowledge.",
+          "Being rich or from a noble family did not mean someone was talented or knowledgeable."
+        ],
+        "explanation": "That is why Han emperors created civil service examinations, so candidates had to show they were qualified.",
+        "source": "Lesson 15, section 2, textbook p. 196 (PDF page 6)",
+        "on_test": true
+      },
+      {
+        "id": "h15-mc-exam-content",
+        "type": "multiple_choice",
+        "prompt": "What were civil service exams based on mainly?",
+        "answer": "The works of Confucius",
+        "accepted_alternates": [],
+        "explanation": "The tests also had questions on Chinese classics, poetry, and legal and administrative issues, but they were based mainly on the works of Confucius, China's great philosopher and teacher.",
+        "source": "Lesson 15, section 2, textbook p. 196 (PDF page 6)",
+        "choices": [
+          "Science, mathematics, and engineering",
+          "The works of Confucius",
+          "Military skill and horseback riding",
+          "Knowledge of Buddhism only"
+        ],
+        "on_test": true
+      },
+      {
+        "id": "h15-sa-tang-officials",
+        "type": "short_answer",
+        "prompt": "How were most high-level officials chosen in the early Tang dynasty, even though exams existed?",
+        "answer": "Emperors still chose aristocrats for most high-level jobs. Some officials were hired because their fathers or grandfathers had held high rank, some because of personal recommendations, and aristocrats often gained positions by marrying into the imperial family. The exams also favored aristocrats because only the wealthy could afford tutors, books, and time to study.",
+        "accepted_alternates": [
+          "Most high-level jobs still went to aristocrats through family rank, recommendations, or marriage into the imperial family. Only the wealthy could afford to prepare for the exams."
+        ],
+        "explanation": "The tests were supposedly open to all except certain groups such as merchants, actors, and beggars, but in reality aristocrats held almost all offices in the early Tang.",
+        "source": "Lesson 15, section 2, textbook p. 196 (PDF page 6)",
+        "on_test": true
+      },
+      {
+        "id": "h15-fb-tang-end",
+        "type": "fill_blank",
+        "prompt": "After peasant rebellions and battles between generals, the Tang dynasty ended in ______ C.E., and China split apart again.",
+        "answer": "907",
+        "accepted_alternates": [
+          "907 C.E.",
+          "907 CE"
+        ],
+        "explanation": "Five military dynasties followed in the north, and the south broke into independent kingdoms, until the Song dynasty rose in 960.",
+        "source": "Lesson 15, section 2, textbook p. 196 (PDF page 6)",
+        "on_test": true
+      },
+      {
+        "id": "h15-sa-meritocracy",
+        "type": "short_answer",
+        "prompt": "How did the Song dynasty create a meritocracy?",
+        "answer": "Song emperors relied on civil service exams and made them available to far more candidates, including men from lower classes who could attend new state-supported schools and then the university. Officials were chosen for proven merit, not just family wealth.",
+        "accepted_alternates": [
+          "They used civil service exams and opened them to far more candidates, so officials were chosen for merit rather than only aristocratic birth."
+        ],
+        "explanation": "Under the Song, the idea of scholar-officials reached its height.",
+        "source": "Lesson 15, section 3, textbook pp. 196-197 (PDF pages 6-7)",
+        "on_test": true
+      },
+      {
+        "id": "h15-mc-neo-confucianism",
+        "type": "multiple_choice",
+        "prompt": "What was neo-Confucianism?",
+        "answer": "A school of thought that blended the teachings of Confucius with elements of Buddhism and Daoism",
+        "accepted_alternates": [],
+        "explanation": "This new teaching influenced the civil service exams under the Song.",
+        "source": "Lesson 15, section 3, textbook p. 196 (PDF page 6)",
+        "choices": [
+          "A Mongol rule that ended all Chinese exams",
+          "A school of thought that blended the teachings of Confucius with elements of Buddhism and Daoism",
+          "A Ming policy that banned trade and business",
+          "A Tang law that only aristocrats could take exams"
+        ],
+        "on_test": true
+      },
+      {
+        "id": "h15-fb-four-books",
+        "type": "fill_blank",
+        "prompt": "In 1190, the Confucian scholar Zhu Xi published the ______, which became the basis of study for all civil service exams.",
+        "answer": "Four Books",
+        "accepted_alternates": [
+          "the Four Books",
+          "Four Books of Confucius"
+        ],
+        "explanation": "His name is pronounced JU SHEE. Candidates later had to know these texts well, and many memorized classic passages.",
+        "source": "Lesson 15, section 3, textbook p. 197 (PDF page 7)",
+        "on_test": true
+      },
+      {
+        "id": "h15-sa-five-relationships",
+        "type": "short_answer",
+        "prompt": "What were Confucius's five important relationships, and what rule applied to most of them?",
+        "answer": "Ruler and subject, father and son, older sibling and younger sibling, husband and wife, and friend and friend. Except for friends, one person in each relationship is above the other. Those above should be kind to those below, and those below should respect and obey those above. Subjects must be loyal to their rulers.",
+        "accepted_alternates": [
+          "Ruler/subject, father/son, older and younger sibling, husband/wife, and friend/friend. Except for friends, the person above should be kind and the person below should respect and obey."
+        ],
+        "explanation": "Song emperors and scholars believed officials who had studied Confucius would be rational, moral, and able to maintain order.",
+        "source": "Lesson 15, section 3, textbook p. 197 (PDF page 7)",
+        "on_test": true
+      },
+      {
+        "id": "h15-mc-cheating",
+        "type": "multiple_choice",
+        "prompt": "How did the Song organize civil service exams to help prevent cheating?",
+        "answer": "Candidates were locked in a small room for several days, and a second person copied each paper so examiners would not know whose work they were reading",
+        "accepted_alternates": [],
+        "explanation": "Only a small proportion of candidates passed. Those who did had to wait a few years, then take a job far from their hometown so they could not favor family and friends.",
+        "source": "Lesson 15, section 3, textbook p. 197 (PDF page 7)",
+        "choices": [
+          "Candidates took the test orally in front of the emperor",
+          "Candidates were locked in a small room for several days, and a second person copied each paper so examiners would not know whose work they were reading",
+          "Only aristocrats were allowed in the exam room",
+          "Exams were graded by the candidate's father or grandfather"
+        ],
+        "on_test": true
+      },
+      {
+        "id": "h15-fb-official-privilege",
+        "type": "fill_blank",
+        "prompt": "Government officials enjoyed certain privileges, such as being excused from taxes and ______.",
+        "answer": "military service",
+        "accepted_alternates": [
+          "military service.",
+          "being excused from military service"
+        ],
+        "explanation": "People still wanted these respected positions despite how hard the exams were.",
+        "source": "Lesson 15, section 3, textbook p. 197 (PDF page 7)",
+        "on_test": true
+      },
+      {
+        "id": "h15-mc-kublai",
+        "type": "multiple_choice",
+        "prompt": "Who took the title of emperor of China, called his dynasty the Yuan, and ruled as a Mongol emperor?",
+        "answer": "Kublai Khan",
+        "accepted_alternates": [],
+        "explanation": "From 1279 to 1368, nearly 100 years, China was under Mongol rule. The Mongols had captured China's imperial capital in 1276, and the last Song emperor died fleeing three years later.",
+        "source": "Lesson 15, section 4, textbook p. 198 (PDF page 8)",
+        "choices": [
+          "Li Yuan",
+          "Qin Shi Huangdi",
+          "Zhu Xi",
+          "Kublai Khan"
+        ],
+        "on_test": false
+      },
+      {
+        "id": "h15-ord-mongol-classes",
+        "type": "ordering",
+        "prompt": "Put the four classes of society under Mongol rule in order from highest to lowest.",
+        "answer": "Mongols, trusted foreigners, northern Chinese, southern Chinese",
+        "accepted_alternates": [
+          "Mongols, foreigners who were their friends, northern Chinese, southern Chinese",
+          "the Mongols, then trusted foreigners, then northern Chinese, then southern Chinese"
+        ],
+        "explanation": "Trusted foreigners included Tibetans, Persians, Turks, and Central Asians, and many of them were Muslims. Northern Chinese were ranked above southern Chinese because they were more accustomed to the neighboring Mongols.",
+        "source": "Lesson 15, section 4, textbook p. 198 (PDF page 8)",
+        "choices": [
+          "Mongols",
+          "trusted foreigners",
+          "northern Chinese",
+          "southern Chinese"
+        ],
+        "on_test": false
+      },
+      {
+        "id": "h15-sa-kublai-exams",
+        "type": "short_answer",
+        "prompt": "Why did Kublai Khan end the civil service exams, and what problem did that create?",
+        "answer": "He did not believe Confucian learning was needed for government jobs, and he did not want to rely on Chinese people to run his government. He chose Mongols he could trust, including relatives. But there were not enough Mongols, and many were illiterate, so later they appointed trusted foreigners, even some Europeans. Without the exams there was a shortage of capable administrators, and in 1315 the Mongols restored the exams with limits that favored Mongol and other non-Chinese candidates.",
+        "accepted_alternates": [
+          "He did not think Confucian learning was needed and did not want to rely on Chinese people. That caused a shortage of capable administrators, so the exams were later restored with limits favoring non-Chinese candidates."
+        ],
+        "explanation": "Chinese scholars were appointed only as teachers and minor officials at first, though some other Chinese worked as clerks and some rose to important positions.",
+        "source": "Lesson 15, section 4, textbook p. 198 (PDF page 8)",
+        "on_test": false
+      },
+      {
+        "id": "h15-fb-yuan-fall",
+        "type": "fill_blank",
+        "prompt": "In ______ C.E., the Mongol dynasty collapsed, and the Chinese reestablished their own government under the Ming dynasty.",
+        "answer": "1368",
+        "accepted_alternates": [
+          "1368 C.E.",
+          "1368 CE"
+        ],
+        "explanation": "The Yuan fell after fighting among Mongol leaders, greed and corruption, and rebellions by native Chinese in the 1350s and 1360s. The Ming then ruled for nearly 300 years.",
+        "source": "Lesson 15, section 4, textbook p. 198 (PDF page 8)",
+        "on_test": false
+      },
+      {
+        "id": "h15-sa-ming-strengths-weaknesses",
+        "type": "short_answer",
+        "prompt": "What were strengths and weaknesses of the civil service system under the Ming?",
+        "answer": "Strengths: it provided a well-organized government; scholar-officials were taught moral behavior, justice, kindness, loyalty, proper conduct, and the importance of family, which helped unify Chinese culture; and poor men who were ambitious and hardworking could become officials if they were trained and talented, not merely rich or related to the emperor. Weaknesses: the exams did not test science, mathematics, or engineering; Confucian scholars had little respect for merchants, business, and trade; under the Ming this outlook dominated and trade and business were not encouraged; and the bureaucracy became set in its ways, which helped lead to the fall of the Ming in 1644. The exam system lasted into the 20th century.",
+        "accepted_alternates": [
+          "It organized government well, taught shared values, and let talented poor men become officials. But exams ignored science, math, and engineering, looked down on trade, and the bureaucracy became rigid, contributing to the Ming fall in 1644."
+        ],
+        "explanation": "The lesson summary also says that under the Ming, bureaucrats became set in their ways and innovation was not encouraged.",
+        "source": "Lesson 15, section 5 and Lesson Summary, textbook p. 199 (PDF page 9)",
+        "on_test": true
+      },
+      {
+        "id": "h15-mc-best-method",
+        "type": "multiple_choice",
+        "prompt": "According to the lesson, which dynasty used civil service exams to create a meritocracy of scholar-officials?",
+        "answer": "The Song dynasty",
+        "accepted_alternates": [],
+        "explanation": "This is the lesson's main example of selecting officials by proven merit. The essential question asks which method led to the best leaders. The Song system opened exams to far more candidates, including men from lower classes.",
+        "source": "Lesson 15 essential question and Lesson Summary, textbook pp. 193 and 199 (PDF pages 3 and 9)",
+        "choices": [
+          "The Yuan dynasty",
+          "The early Tang dynasty",
+          "The Song dynasty",
+          "The Qin dynasty"
+        ],
+        "on_test": true
+      },
+      {
+        "id": "h15-sa-essential",
+        "type": "short_answer",
+        "prompt": "Which method of selecting officials led to the best leaders for China? Use evidence from the lesson.",
+        "answer": "The Song meritocracy, which used civil service exams open to far more candidates, was the method that most clearly chose leaders for talent and knowledge rather than birth. Aristocracy did not guarantee ability, because wealth and family connections were not the same as talent. The Ming later restored exams, which organized government and let poor talented men serve, but the exams ignored science, math, and engineering and the bureaucracy became rigid.",
+        "accepted_alternates": [
+          "The Song meritocracy of scholar-officials chosen by civil service exams, because officials were selected for proven merit rather than wealth or family.",
+          "Civil service exams under the Song, which created a meritocracy."
+        ],
+        "explanation": "The textbook asks this as Lesson 15's essential question. The official study guide does not list this exact wording, but it does list aristocracy vs. meritocracy and how civil service exams changed China. Mongol / government-by-foreigners details are not on the test. If the teacher's review uses a shorter wording, follow that.",
+        "source": "Lesson 15 essential question, textbook p. 193 (PDF page 3), answered from sections 2-5 and the Lesson Summary (PDF pages 6-9)",
+        "on_test": true
+      },
+      {
+        "id": "h15-enr-exam-hours",
+        "type": "fill_blank",
+        "prompt": "According to the primary-source section, taking the civil service examination could last from 24 to ______ hours.",
+        "answer": "72",
+        "accepted_alternates": [
+          "72 hours"
+        ],
+        "explanation": "ENRICHMENT: this comes from the Investigating Primary Sources pages, which may not be on the test unless listed on the teacher's study guide. Candidates were locked in a small room with a board for a desk and a bucket for a toilet, and had to bring their own food. Some went mad or died from exhaustion.",
+        "source": "Lesson 15 Investigating Primary Sources, textbook p. 203 (PDF page 13)",
+        "on_test": false
+      },
+      {
+        "id": "h16-v-commerce",
+        "type": "vocab",
+        "prompt": "Define: commerce",
+        "answer": "The buying and selling of goods; business.",
+        "accepted_alternates": [
+          "buying and selling of goods",
+          "the buying and selling of goods; business",
+          "business",
+          "the buying and selling of goods"
+        ],
+        "explanation": "Trade and commerce were already underway in the Tang dynasty and blossomed even more under the Song.",
+        "source": "Lesson 16 vocabulary box, textbook p. 208 (PDF page 17)",
+        "on_test": true
+      },
+      {
+        "id": "h16-v-currency",
+        "type": "vocab",
+        "prompt": "Define: currency",
+        "answer": "The form of money used in a country.",
+        "accepted_alternates": [
+          "the form of money used in a country",
+          "money used in a country",
+          "the form of money a country uses"
+        ],
+        "explanation": "China used copper coins and later paper money. The increase in currency helped commerce grow.",
+        "source": "Lesson 16 vocabulary box, textbook p. 208 (PDF page 17)",
+        "on_test": true
+      },
+      {
+        "id": "h16-v-economy",
+        "type": "vocab",
+        "prompt": "Define: economy",
+        "answer": "A system of managing the wealth and resources of a community or region.",
+        "accepted_alternates": [
+          "a system of managing the wealth and resources of a community or region",
+          "a system for managing wealth and resources",
+          "the system of managing the wealth and resources of a community or region"
+        ],
+        "explanation": "Changes in agriculture, trade, and cities helped China develop one of the most advanced economies in the world under the Song.",
+        "source": "Lesson 16 vocabulary box, textbook p. 206 (PDF page 15)",
+        "on_test": true
+      },
+      {
+        "id": "h16-v-urbanization",
+        "type": "vocab",
+        "prompt": "Define: urbanization",
+        "answer": "The growth of cities.",
+        "accepted_alternates": [
+          "the growth of cities",
+          "growth of cities",
+          "the growth of cities and towns"
+        ],
+        "explanation": "Urbanization increased during the Song dynasty as cities sprouted up all over China and became the largest in the world.",
+        "source": "Lesson 16 vocabulary box, textbook p. 210 (PDF page 19)",
+        "on_test": true
+      },
+      {
+        "id": "h16-sa-essential",
+        "type": "short_answer",
+        "prompt": "How did the Chinese improve their economy during the Tang and Song dynasties?",
+        "answer": "They improved agriculture, especially by growing more rice in the south with champa rice and better tools, which fed a larger population and created surplus wealth. Trade and commerce grew because of canals, cheaper water transport, better navigation including the magnetic compass, and the use of paper money. That commercial boom led to urbanization, and China enjoyed the highest living standard in the world at that time.",
+        "accepted_alternates": [
+          "Better rice farming, growing trade and commerce (canals, compass, paper money), and the growth of cities made China very prosperous under the Tang and Song."
+        ],
+        "explanation": "The lesson introduction and summary organize the answer into three parts: changes in agriculture, the growth of trade and commerce, and the growth of urbanization.",
+        "source": "Lesson 16 essential question and Lesson Summary, textbook pp. 205 and 211 (PDF pages 14 and 20)",
+        "on_test": true
+      },
+      {
+        "id": "h16-mc-north-south",
+        "type": "multiple_choice",
+        "prompt": "During the Tang dynasty, which part of China was wealthiest and most populous, and why did many landowners later move?",
+        "answer": "The north was wealthiest and most populous, but wars and attacks from Mongolian tribes drove many landowners south",
+        "accepted_alternates": [],
+        "explanation": "Under the Song, southern China continued to grow. By 1207, about 65 million people lived in the south, compared to 50 million in the north.",
+        "source": "Lesson 16, section 1, textbook p. 206 (PDF page 15)",
+        "choices": [
+          "The south was already wealthiest, and people moved north to grow wheat",
+          "The north was wealthiest and most populous, but wars and attacks from Mongolian tribes drove many landowners south",
+          "The west was wealthiest, and people moved to the Gobi Desert",
+          "The north and south had equal populations, and no one moved"
+        ],
+        "on_test": true
+      },
+      {
+        "id": "h16-mc-crops",
+        "type": "multiple_choice",
+        "prompt": "What crops were typical in northern China, and what crop became most important in the south?",
+        "answer": "Wheat and millet in the north; rice in the south",
+        "accepted_alternates": [],
+        "explanation": "Wheat and millet thrived in the north's cold, dry climate. The south was warm and wet, and wetlands in the Chang Jiang valley were ideal for rice, which needs a lot of water. Rice became China's most important crop in the 13th century.",
+        "source": "Lesson 16, section 1, textbook p. 206 (PDF page 15)",
+        "choices": [
+          "Rice in the north; wheat and millet in the south",
+          "Tea and sugar in the north; wheat in the south",
+          "Wheat and millet in the north; rice in the south",
+          "Jade and porcelain in the north; silk in the south"
+        ],
+        "on_test": true
+      },
+      {
+        "id": "h16-sa-champa",
+        "type": "short_answer",
+        "prompt": "What was champa rice, and why did it change Chinese agriculture?",
+        "answer": "It was a new variety of rice brought to China from Vietnam during the 11th century. It was resistant to drought and matured in two months instead of five, so farmers could plant at least two crops of rice each year. Rice production boomed.",
+        "accepted_alternates": [
+          "A drought-resistant rice from Vietnam in the 11th century that matured in two months instead of five, allowing at least two harvests a year."
+        ],
+        "explanation": "Ordinary rice was often destroyed by drought or typhoons, and even a surviving crop took five months to mature. Champa rice solved much of that problem.",
+        "source": "Lesson 16, section 1, textbook p. 206 (PDF page 15)",
+        "on_test": true
+      },
+      {
+        "id": "h16-fb-champa",
+        "type": "fill_blank",
+        "prompt": "During the 11th century, a new variety called ______ rice was brought to China from Vietnam.",
+        "answer": "champa",
+        "accepted_alternates": [
+          "Champa",
+          "champa rice",
+          "Champa rice"
+        ],
+        "explanation": "It was resistant to drought and matured in two months instead of five.",
+        "source": "Lesson 16, section 1, textbook p. 206 (PDF page 15)",
+        "on_test": true
+      },
+      {
+        "id": "h16-mc-tools",
+        "type": "multiple_choice",
+        "prompt": "Which of these was a chain pump used for in Song agriculture?",
+        "answer": "Moving water with containers on a loop of chain to irrigate land at the edges of lakes, marshes, and rivers",
+        "accepted_alternates": [],
+        "explanation": "Other improvements included an improved plow, a harrow to level plowed ground, fertilizer, and terraces on hillsides so more land could be used to grow rice.",
+        "source": "Lesson 16, section 1, textbook p. 207 (PDF page 16)",
+        "choices": [
+          "Grinding rice into flour in city markets",
+          "Moving water with containers on a loop of chain to irrigate land at the edges of lakes, marshes, and rivers",
+          "Powering junks across the Indian Ocean",
+          "Printing paper money in large quantities"
+        ],
+        "on_test": true
+      },
+      {
+        "id": "h16-fb-harrow",
+        "type": "fill_blank",
+        "prompt": "A ______ is a tool used to level plowed ground and make it easier to prepare fields for planting.",
+        "answer": "harrow",
+        "accepted_alternates": [
+          "a harrow",
+          "harrow tool"
+        ],
+        "explanation": "Early in the growing season, water buffaloes pulled a plow and harrow to level the fields. Farmers also used fertilizer and built terraces on hillsides.",
+        "source": "Lesson 16, section 1, textbook p. 207 (PDF page 16)",
+        "on_test": true
+      },
+      {
+        "id": "h16-fb-population",
+        "type": "fill_blank",
+        "prompt": "Because of increased food production, China's population grew for the first time to more than ______ million people.",
+        "answer": "100",
+        "accepted_alternates": [
+          "100 million",
+          "one hundred",
+          "one hundred million"
+        ],
+        "explanation": "The shift to rice also let peasants weave silk and cotton, let farmers sell surplus rice, and made landowners rich enough to buy luxuries, which encouraged trade.",
+        "source": "Lesson 16, section 1, textbook p. 208 (PDF page 17)",
+        "on_test": true
+      },
+      {
+        "id": "h16-mc-other-crops",
+        "type": "multiple_choice",
+        "prompt": "Besides rice, what else did peasants grow, including the trees whose leaves feed silkworms?",
+        "answer": "Tea, cotton, sugar, and mulberry trees",
+        "accepted_alternates": [],
+        "explanation": "Rice was the main crop, but these other products also supported crafts and trade, including silk making.",
+        "source": "Lesson 16, section 1, textbook p. 208 (PDF page 17)",
+        "choices": [
+          "Wheat, millet, and oats only",
+          "Tea, cotton, sugar, and mulberry trees",
+          "Porcelain, jade, and copper coins",
+          "Indigo, coral, and ivory"
+        ],
+        "on_test": true
+      },
+      {
+        "id": "h16-sa-trade-reasons",
+        "type": "short_answer",
+        "prompt": "Give at least three reasons trade and commerce grew during the Tang and Song dynasties.",
+        "answer": "Wealthy landowners wanted to buy luxuries, which increased trade and the number of artisans. A network of rivers and canals, including the Grand Canal, made shipping cheaper and faster than by road (a barge could travel 45 miles a day, compared with 25 for an oxcart). Better navigation, including charts and the magnetic compass (a Chinese invention), helped overseas trade. Tang emperors also eased restrictions on merchants, and the rise of paper money further spurred commerce.",
+        "accepted_alternates": [
+          "Demand for luxuries, cheaper and faster water transport on rivers and canals, better navigation including the compass, and more currency, including paper money."
+        ],
+        "explanation": "Goods such as rice, silk, tea, porcelain, and jade traveled to India, Arabia, and Europe. Under the Song, business blossomed even more.",
+        "source": "Lesson 16, section 2, textbook p. 208 (PDF page 17)",
+        "on_test": true
+      },
+      {
+        "id": "h16-fb-barge",
+        "type": "fill_blank",
+        "prompt": "A barge could travel ______ miles a day, compared to 25 miles a day for an oxcart.",
+        "answer": "45",
+        "accepted_alternates": [
+          "45 miles",
+          "forty-five",
+          "45 miles a day"
+        ],
+        "explanation": "Moving goods by water was cheaper and faster than by road. Farmers in central China could ship rice north along the Grand Canal.",
+        "source": "Lesson 16, section 2, textbook p. 208 (PDF page 17)",
+        "on_test": true
+      },
+      {
+        "id": "h16-mc-compass",
+        "type": "multiple_choice",
+        "prompt": "Which Chinese invention helped sailors keep to their routes on long voyages?",
+        "answer": "The magnetic compass",
+        "accepted_alternates": [],
+        "explanation": "Navigational charts and diagrams, along with the magnetic compass, helped increase foreign and overseas trade.",
+        "source": "Lesson 16, section 2, textbook p. 208 (PDF page 17)",
+        "choices": [
+          "The chain pump",
+          "The magnetic compass",
+          "The harrow",
+          "Foot binding"
+        ],
+        "on_test": true
+      },
+      {
+        "id": "h16-sa-paper-money",
+        "type": "short_answer",
+        "prompt": "Why did China begin using paper money, and what problem did the government have to watch for?",
+        "answer": "In the 11th century the government minted so many copper coins that there was a copper shortage. Moneylenders began issuing paper money to merchants, and then the government printed it in large quantities. Paper money is easier to carry, but unlike copper it has no value in itself. If too much is in circulation, it loses its value, so the government controls the amount. It also threatens to decapitate counterfeiters.",
+        "accepted_alternates": [
+          "A copper shortage in the 11th century led moneylenders, then the government, to issue paper money. The government had to limit how much was printed, because too much paper money loses its value."
+        ],
+        "explanation": "The increase in currency further spurred the growth of commerce. Merchants could trade long strings of copper coins for paper money at deposit shops.",
+        "source": "Lesson 16, section 2, textbook pp. 208-209 (PDF pages 17-18)",
+        "on_test": true
+      },
+      {
+        "id": "h16-mc-junks",
+        "type": "multiple_choice",
+        "prompt": "What were junks in Song China?",
+        "answer": "Large sailing vessels with bamboo-matting sails, big enough to hold several hundred men, that traded as far as Korea, Japan, Southeast Asia, India, the East Indies, and even Africa",
+        "accepted_alternates": [],
+        "explanation": "They left carrying silk, ceramics, sugar, and rice, and were expected to return with indigo, spices, sugar, ivory, and coral.",
+        "source": "Lesson 16, section 2, textbook p. 209 (PDF page 18)",
+        "choices": [
+          "Small farms on terraced hillsides",
+          "Shops where merchants traded copper coins for paper money",
+          "Large sailing vessels with bamboo-matting sails, big enough to hold several hundred men, that traded as far as Korea, Japan, Southeast Asia, India, the East Indies, and even Africa",
+          "Boats that could travel only 25 miles a day on the Grand Canal"
+        ],
+        "on_test": true
+      },
+      {
+        "id": "h16-sa-commerce-results",
+        "type": "short_answer",
+        "prompt": "What were three results of the growth of trade and commerce?",
+        "answer": "The merchant class grew; business brought increased prosperity, giving China the highest living standard in the world at that time; and many commercial centers grew into big cities.",
+        "accepted_alternates": [
+          "Growth of the merchant class, the highest living standard in the world at that time, and commercial centers growing into big cities."
+        ],
+        "explanation": "These results connect Lesson 16's commerce section to the next section on urbanization.",
+        "source": "Lesson 16, section 2, textbook p. 209 (PDF page 18)",
+        "on_test": true
+      },
+      {
+        "id": "h16-fb-marco-polo",
+        "type": "fill_blank",
+        "prompt": "An Italian traveler named ______ first saw China toward the end of the Song dynasty and marveled at its crowded cities, markets, and Grand Canal traffic.",
+        "answer": "Marco Polo",
+        "accepted_alternates": [
+          "Polo",
+          "Marco Polo of Italy"
+        ],
+        "explanation": "He wrote that it was surprising to see the multitude and size of the vessels continually passing, loaded with merchandise of the greatest value.",
+        "source": "Lesson 16 introduction, textbook p. 205 (PDF page 14)",
+        "on_test": true
+      },
+      {
+        "id": "h16-fb-grand-canal",
+        "type": "fill_blank",
+        "prompt": "The ______ was a great waterway that linked northern China with the Chang Jiang (Yangtze) river valley in the south.",
+        "answer": "Grand Canal",
+        "accepted_alternates": [
+          "the Grand Canal",
+          "Grand Canal of China"
+        ],
+        "explanation": "Farmers and merchants used it to ship crops and goods. Marco Polo was especially impressed by the boat traffic on it.",
+        "source": "Lesson 16 introduction, textbook p. 205 (PDF page 14)",
+        "on_test": true
+      },
+      {
+        "id": "h16-mc-hangzhou",
+        "type": "multiple_choice",
+        "prompt": "About how many people lived in Hangzhou, and how did that compare with European cities of the period?",
+        "answer": "Perhaps 2 million in Hangzhou, compared with no more than 50,000 in European cities",
+        "accepted_alternates": [],
+        "explanation": "Chinese cities became the largest in the world during the Song dynasty, which is one reason Marco Polo was so impressed.",
+        "source": "Lesson 16, section 3, textbook p. 210 (PDF page 19)",
+        "choices": [
+          "About 50,000 in Hangzhou, the same as Europe",
+          "Perhaps 2 million in Hangzhou, compared with no more than 50,000 in European cities",
+          "About 100 million in Hangzhou, compared with 2 million in Europe",
+          "Perhaps 65 million in Hangzhou, compared with 50 million in Europe"
+        ],
+        "on_test": true
+      },
+      {
+        "id": "h16-sa-urban-reasons",
+        "type": "short_answer",
+        "prompt": "Why did cities grow under the Song dynasty?",
+        "answer": "The growth of commerce encouraged people to move to cities and towns to work as merchants, traders, peddlers, and shopkeepers. Landowners also left their farms because they preferred the shops and social life of the cities. More people then created still more opportunities for business and jobs, so cities grew even larger.",
+        "accepted_alternates": [
+          "Commerce created city jobs, and landowners moved to cities for shops and social life. More people then created even more jobs."
+        ],
+        "explanation": "Urbanization increased as cities sprouted up all over China.",
+        "source": "Lesson 16, section 3, textbook p. 210 (PDF page 19)",
+        "on_test": true
+      },
+      {
+        "id": "h16-sa-foot-binding",
+        "type": "short_answer",
+        "prompt": "What was foot binding, when did it become common, and what did it show about the status of women?",
+        "answer": "Wealthy young girls tightly bound their feet with cloth so their toes bent under, which made tiny feet that were considered beautiful but made walking very difficult. The custom first became common during the Song dynasty and marked a decline in the status of women. Some Confucians taught that women were inferior to men, and middle and upper class women in cities did not work. Women in the countryside had greater status because they worked on farms.",
+        "accepted_alternates": [
+          "A Song-dynasty custom of binding wealthy girls' feet to make them small. It marked a decline in the status of women, especially city women who did not work."
+        ],
+        "explanation": "This is highlighted in the urbanization section of Lesson 16.",
+        "source": "Lesson 16, section 3, textbook p. 211 (PDF page 20)",
+        "on_test": true
+      },
+      {
+        "id": "h16-mc-foot-binding-when",
+        "type": "multiple_choice",
+        "prompt": "When did the custom of foot binding first become common, and what did the textbook say it marked?",
+        "answer": "During the Song dynasty; it marked a decline in the status of women",
+        "accepted_alternates": [],
+        "explanation": "Wealthy city girls had their feet bound. Country women who worked on farms enjoyed greater status.",
+        "source": "Lesson 16, section 3, textbook p. 211 (PDF page 20)",
+        "choices": [
+          "During the Han dynasty; it marked a rise in the status of women",
+          "During the Yuan dynasty; it marked Mongol rule",
+          "During the Song dynasty; it marked a decline in the status of women",
+          "During the Ming dynasty; it marked the end of civil service exams"
+        ],
+        "on_test": true
+      },
+      {
+        "id": "h16-sa-urban-results",
+        "type": "short_answer",
+        "prompt": "How did the growth of cities change ordinary Chinese life?",
+        "answer": "Cities became vibrant centers of activity, from buying and selling to hobbies and board games. Public-works projects provided employment. Urbanization also stimulated culture by giving artists an audience of wealthy, leisured people. Song paintings are considered some of the finest in the world.",
+        "accepted_alternates": [
+          "Cities were busy with trade, entertainment, and public-works jobs, and they supported a rich culture, including famous Song paintings."
+        ],
+        "explanation": "The lesson summary adds that merchants, peasants, peddlers, and traders sold all kinds of goods, and China enjoyed the highest living standard in the world at that time.",
+        "source": "Lesson 16, section 3 and Lesson Summary, textbook p. 211 (PDF page 20)",
+        "on_test": true
+      },
+      {
+        "id": "h16-ord-economy-chain",
+        "type": "ordering",
+        "prompt": "Put these economic changes in the order the lesson uses to explain Song prosperity, starting with the change that fed more people.",
+        "answer": "Changes in agriculture, growth of trade and commerce, growth of urbanization",
+        "accepted_alternates": [
+          "agriculture, trade and commerce, urbanization",
+          "Changes in agriculture, the growth of trade and commerce, the growth of urbanization"
+        ],
+        "explanation": "Better rice farming created surplus wealth. Landowners bought luxuries, which stimulated commerce. Increased commercial activity then contributed to the growth of cities.",
+        "source": "Lesson 16 Lesson Summary, textbook p. 211 (PDF page 20)",
+        "choices": [
+          "Changes in agriculture",
+          "growth of trade and commerce",
+          "growth of urbanization"
+        ],
+        "on_test": true
+      },
+      {
+        "id": "h16-enr-rivers",
+        "type": "fill_blank",
+        "prompt": "Chinese civilization began on the North China Plain, along the Huang He (Yellow River) and the ______ (Yangtze River).",
+        "answer": "Chang Jiang",
+        "accepted_alternates": [
+          "Chang Jiang",
+          "Yangtze",
+          "the Chang Jiang",
+          "Yangtze River"
+        ],
+        "explanation": "BACKGROUND from the unit introduction, which may not be on the test unless listed on the teacher's study guide. People could grow food there, and the rivers made transportation easy.",
+        "source": "Unit introduction, textbook p. 191 (PDF page 2)",
+        "on_test": false
+      },
+      {
+        "id": "h15-mc-gobi",
+        "type": "multiple_choice",
+        "prompt": "According to the unit introduction, which physical feature stopped Chinese expansion to the north?",
+        "answer": "The Gobi Desert",
+        "accepted_alternates": [],
+        "explanation": "BACKGROUND from the unit introduction, which may not be on the test unless listed. The high Plateau of Tibet prevented expansion to the southwest. Oceans, mountains, and deserts could also protect China or cut it off from the world.",
+        "source": "Unit introduction, textbook p. 191 (PDF page 2)",
+        "choices": [
+          "The Chang Jiang",
+          "The Gobi Desert",
+          "The Grand Canal",
+          "The North China Plain"
+        ],
+        "on_test": false
+      },
+      {
+        "id": "h-sg-q1",
+        "type": "short_answer",
+        "prompt": "What are the disadvantages of an aristocracy to a meritocracy?",
+        "answer": "In an aristocracy, officials are chosen from noble, wealthy families, but being rich or well-born does not mean a person is talented or knowledgeable. High-level jobs can go to people because of family rank, recommendations, or marriage, not ability. A meritocracy, like the Song system of civil service exams, chooses officials of proven merit and can include men from lower classes who study and pass the tests. The disadvantage of aristocracy, compared with meritocracy, is that government offices may be filled by birth and wealth rather than by the most able people.",
+        "accepted_alternates": [
+          "Aristocracy chooses officials by birth and wealth, which does not guarantee talent. Meritocracy chooses officials by proven ability, such as civil service exams, so more capable people can serve.",
+          "The disadvantage is that aristocratic officials may lack talent or knowledge, and lower-class talent is shut out, unlike a meritocracy based on exams."
+        ],
+        "explanation": "This is official practice question 1. The answer is drawn from Lesson 15 sections on Tang aristocracy and Song meritocracy. The study guide asks for about three sentences on short-answer questions.",
+        "source": "Official study guide, practice question 1 (study guide hist 1516.pdf); textbook pp. 196-197 (PDF pages 6-7)",
+        "on_test": true
+      },
+      {
+        "id": "h-sg-q2",
+        "type": "short_answer",
+        "prompt": "What evidence is there of increased trade between the time periods of the Tang and Song?",
+        "answer": "Trade was already underway in the Tang dynasty, when emperors eased restrictions on merchants and promoted trade in goods such as rice, silk, tea, porcelain, and jade as far as India, Arabia, and Europe. Under the Song, business grew even more: landowners bought luxuries, more artisans made goods, rivers and canals including the Grand Canal made shipping cheaper and faster than by road, and the magnetic compass helped overseas trade. China also began using paper money in the 11th century, and large junks sailed to Korea, Japan, Southeast Asia, India, the East Indies, and even Africa. Results included a growing merchant class, commercial centers that became big cities, and what the textbook calls the highest living standard in the world at that time.",
+        "accepted_alternates": [
+          "Tang emperors already promoted merchant trade, and under the Song it expanded further through canals, faster water transport, the compass, paper money, and long-distance junk voyages. The merchant class grew and China had a very high living standard."
+        ],
+        "explanation": "This is official practice question 2. Evidence comes from Lesson 16 on trade and commerce. Marco Polo's description of heavy traffic on the Grand Canal is also useful evidence from late in the Song period.",
+        "source": "Official study guide, practice question 2 (study guide hist 1516.pdf); textbook pp. 205, 208-209 (PDF pages 14, 17-18)",
+        "on_test": true
+      },
+      {
+        "id": "h-sg-q3",
+        "type": "short_answer",
+        "prompt": "What does the poem 'Pretty Women' tell us about how Tang society viewed poetry?",
+        "answer": "Not yet answered. The poem and the poetry packet were not in the shared files.",
+        "accepted_alternates": [],
+        "explanation": "This is official practice question 3, so it is on the test. Do not guess from general knowledge. Once the poetry packet is shared, this answer can be filled in.",
+        "source": "Official study guide, practice question 3 (study guide hist 1516.pdf). Poem not in ch 15-16.pdf or the study guide sheet.",
+        "on_test": true
+      },
+      {
+        "id": "h-sg-q4",
+        "type": "short_answer",
+        "prompt": "How did the Civil Service exams change China?",
+        "answer": "Civil service exams changed China by creating a class of scholar-officials chosen for learning, especially Confucian learning, rather than only for family wealth. Under the Song, the exams were opened to far more candidates, including men from lower classes who could attend state-supported schools, which created a meritocracy. The exam system also spread shared values such as moral behavior, justice, kindness, loyalty to the emperor, and the importance of family, which helped unify Chinese culture. Officials gained respected positions and privileges, such as being excused from taxes and military service. The textbook also notes later limits of the system, including that the exams did not test science, mathematics, or engineering, and that Confucian official culture had little respect for merchants and trade.",
+        "accepted_alternates": [
+          "The exams created a meritocracy of scholar-officials, let talented men who were not aristocrats serve in government, and helped unify China around Confucian values, though they did not test science or engineering and looked down on trade."
+        ],
+        "explanation": "This is official practice question 4. The answer stays with Lesson 15 textbook points about the exams. Mongol changes to the exam system are not included, because the study guide says Mongols are not on the test.",
+        "source": "Official study guide, practice question 4 (study guide hist 1516.pdf); textbook pp. 196-197, 199 (PDF pages 6-7, 9)",
+        "on_test": true
+      },
+      {
+        "id": "h-sg-q5",
+        "type": "short_answer",
+        "prompt": "Describe Neo-Confucianism.",
+        "answer": "Neo-Confucianism was a new school of thought that blended the teachings of Confucius with elements of Buddhism and Daoism, two traditional religions in China. It influenced the civil service exams under the Song dynasty.",
+        "accepted_alternates": [
+          "A Song-era school of thought that blended Confucius with Buddhism and Daoism and influenced the civil service exams."
+        ],
+        "explanation": "This is official practice question 5. The shared textbook gives only this description. The Chinese Middle Ages PowerPoint, which is also on the test, may have more detail. Do not add claims that are not in the shared files.",
+        "source": "Official study guide, practice question 5 (study guide hist 1516.pdf); textbook p. 196 (PDF page 6)",
+        "on_test": true
+      },
+      {
+        "id": "h-sg-q6",
+        "type": "short_answer",
+        "prompt": "How did urbanization change China?",
+        "answer": "During the Song dynasty, cities sprouted up all over China and became the largest in the world. Hangzhou had perhaps 2 million people, compared with no more than 50,000 in European cities of the period. Commerce drew merchants, traders, peddlers, and shopkeepers to cities, and some landowners left their farms for city shops and social life. Cities became crowded, exciting places with markets, entertainment, restaurants, and teahouses. Urbanization changed ordinary life by creating jobs, including public-works work, and by stimulating culture, including Song paintings. The textbook also says foot binding first became common in the Song dynasty and marked a decline in the status of women, especially wealthy women in cities.",
+        "accepted_alternates": [
+          "Song cities grew into the largest in the world, commerce pulled people off farms, everyday life became more urban and cultural, and foot binding became common, marking a decline in the status of women."
+        ],
+        "explanation": "This is official practice question 6. The answer is drawn from Lesson 16 on the growth of urbanization.",
+        "source": "Official study guide, practice question 6 (study guide hist 1516.pdf); textbook pp. 209-211 (PDF pages 18-20)",
+        "on_test": true
+      },
+      {
+        "id": "h-sg-fb-poetry-art",
+        "type": "fill_blank",
+        "prompt": "During the ______ Dynasty, poetry flourished, while art flourished during the ______ Dynasty.",
+        "answer": "Tang; Song",
+        "accepted_alternates": [
+          "Tang, Song",
+          "Tang and Song",
+          "Tang; Sung",
+          "Tang, Sung",
+          "the Tang; the Song"
+        ],
+        "explanation": "These are the answers written on the study guide. The shared textbook chapters do not discuss Tang poetry flourishing. They do say that paintings produced during the Song period are considered some of the finest in the world. The poetry packet and the Chinese Middle Ages PowerPoint may have more on this contrast.",
+        "source": "Official study guide, practice specifics, handwritten answers (study guide hist 1516.pdf)",
+        "on_test": true
+      },
+      {
+        "id": "h-sg-fb-merit-aristo",
+        "type": "fill_blank",
+        "prompt": "A ______ is a system of government based on ability, as opposed to an ______, which is a government run by the upper classes.",
+        "answer": "meritocracy; aristocracy",
+        "accepted_alternates": [
+          "meritocracy, aristocracy",
+          "a meritocracy; an aristocracy"
+        ],
+        "explanation": "These are the answers written on the study guide. They match the Lesson 15 vocabulary, with slightly simpler wording than the textbook definitions (rule by officials of proven merit; a ruling class of noble families).",
+        "source": "Official study guide, practice specifics, handwritten answers (study guide hist 1516.pdf); textbook p. 196 (PDF page 6)",
+        "on_test": true
+      },
+      {
+        "id": "h-sg-fb-rice-population",
+        "type": "fill_blank",
+        "prompt": "______ was the crop that changed Chinese agriculture. Its main effect was to drastically increase ______.",
+        "answer": "Rice; population",
+        "accepted_alternates": [
+          "rice, population",
+          "Rice; the population",
+          "rice; China's population"
+        ],
+        "explanation": "These are the answers written on the study guide, and they match the textbook: the shift to growing rice increased food production and helped support a larger population, which for the first time grew to more than 100 million. Champa rice from Vietnam, which matured in two months and resisted drought, is the key reason rice production boomed, but the blank on the study guide is answered as rice.",
+        "source": "Official study guide, practice specifics, handwritten answers (study guide hist 1516.pdf); textbook pp. 206, 208 (PDF pages 15, 17)",
+        "on_test": true
+      },
+      {
+        "id": "h-sg-fb-poets-war",
+        "type": "fill_blank",
+        "prompt": "One reason Chinese poets wanted a simple life was because ______.",
+        "answer": "before that they were at war",
+        "accepted_alternates": [
+          "they were at war",
+          "because before that they were at war",
+          "before that, they were at war",
+          "before they were at war"
+        ],
+        "explanation": "This answer is taken from the handwriting on the study guide (the printed sentence already includes the word because). It could not be checked against the poetry packet or the textbook chapters, which do not discuss this. Treat it as a student practice answer until the poetry packet is available.",
+        "source": "Official study guide, practice specifics, handwritten answer (study guide hist 1516.pdf). Not found in the shared textbook pages.",
+        "on_test": true
+      },
+      {
+        "id": "h-sg-fb-four-books",
+        "type": "fill_blank",
+        "prompt": "Zhu Xi created the ______ for exams.",
+        "answer": "Four Books",
+        "accepted_alternates": [
+          "the Four Books",
+          "four books",
+          "the four books"
+        ],
+        "explanation": "This is the answer written on the study guide. The textbook says that in 1190, Zhu Xi's work was published as the Four Books, which became the basis of study for all civil service exams. 'Created' is the study guide's wording; the textbook describes it as published work based on classic writings.",
+        "source": "Official study guide, practice specifics, handwritten answer (study guide hist 1516.pdf); textbook p. 197 (PDF page 7)",
+        "on_test": true
+      }
+    ],
+    "note": "Items tagged on_test true are either listed on the official study guide or come from chapters 15 and 16 notes, which the study guide says to study. Items tagged on_test false are kept but excluded from test prep, including Mongols / Yuan, the Art PowerPoint, unit geography, and the unlisted primary-source investigation pages."
+  }
+}

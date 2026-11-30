@@ -39,9 +39,18 @@ function friendlyAuth(error: unknown, fallback: string): Error {
     return new Error('That bay name and PIN do not match.')
   }
   if (code === 'auth/email-already-in-use') return new Error('That bay name is taken.')
-  if (code === 'auth/popup-closed-by-user') return new Error('Google sign in was closed before it finished.')
+  if (code === 'auth/admin-restricted-operation' || code === 'auth/user-disabled') {
+    return new Error('Google is waiting on a parent to approve this sign-in. Kevin or Beth can approve it in Family Link, then try again.')
+  }
+  if (code === 'auth/popup-closed-by-user' || code === 'auth/cancelled-popup-request') {
+    return new Error('The Google window closed before sign-in finished. If this is Sam’s first time, a parent may still need to approve it in Family Link.')
+  }
   if (code === 'auth/unauthorized-domain') {
-    return new Error('This site is not on the Firebase authorized domains list yet.')
+    return new Error('This site is not on the Firebase authorized domains list yet. Add this preview domain under Authentication, Settings, Authorized domains.')
+  }
+  const raw = error instanceof Error ? error.message : ''
+  if (/family link|access_denied|parent approval|admin-restricted/i.test(raw)) {
+    return new Error('Google is waiting on a parent to approve this sign-in. Kevin or Beth can approve it in Family Link, then try again.')
   }
   if (code === 'auth/network-request-failed') return new Error('The network hiccuped. Check the connection and try again.')
   if (code === 'auth/weak-password') return new Error('Use 6 to 12 letters or numbers for the PIN.')

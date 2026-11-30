@@ -84,6 +84,7 @@ export function ParentPage() {
         <header className="page-head">
           <h1>How the bays are doing</h1>
           <p>Meters, coins, lesson scores, and a place to add the next drill.</p>
+          <p><Link to="/study">Sam's study</Link></p>
         </header>
         {kids.length === 0 ? (
           <p className="empty-card">No kid bays yet. Add one here, or start one from the kid login on this Chromebook.</p>
