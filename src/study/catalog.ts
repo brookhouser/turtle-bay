@@ -12,9 +12,11 @@ export type StudyItem = {
   source: string
   choices?: string[]
   on_test: boolean
+  explain?: string
+  hint?: string
 }
 
-type RawItem = Omit<StudyItem, 'on_test'> & { on_test?: boolean }
+type RawItem = Omit<StudyItem, 'on_test'> & { on_test?: boolean; explain?: string; hint?: string }
 type RawPack = { items?: RawItem[]; note?: string }
 
 export type SubjectPack = {
