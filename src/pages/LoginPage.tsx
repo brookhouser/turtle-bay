@@ -66,7 +66,7 @@ export function LoginPage() {
               </button>
             ))}
           </div>
-          <p className="fine">{mode === 'firebase' ? 'Those buttons use Google. Kevin, Beth, Sam, and Wally are the family accounts.' : 'Demo sign-in stands in for those Google accounts on this computer.'}</p>
+          <p className="fine">{mode === 'firebase' ? 'Those buttons use Google. Kevin, Beth, Sam, and Wally are the family accounts. Sam’s first Google sign-in may wait for a parent to approve it in Family Link.' : 'Demo sign-in stands in for those Google accounts on this computer.'}</p>
           {bootError ? <p className="form-error" role="alert">{bootError}</p> : null}
           <div className="seg" role="tablist" aria-label="Who is signing in">
             <button type="button" role="tab" aria-selected={tab === 'kid'} className={tab === 'kid' ? 'on' : ''} onClick={() => { setTab('kid'); setError(null) }}>
