@@ -41,13 +41,28 @@ service cloud.firestore {
       allow delete: if isParent();
     }
 
-    // Study progress is separate from the kid bay. Sam writes only his own
-    // document. Parents can read it. Email/Password bays cannot write it.
+    function isGoogleOwner(uid) {
+      return signedIn()
+        && request.auth.uid == uid
+        && request.auth.token.firebase.sign_in_provider == 'google.com'
+        && request.auth.token.email_verified == true
+        && request.auth.token.email is string
+        && request.resource.data.email == request.auth.token.email.lower();
+    }
+
+    // Study progress is one document per Google user. Sam writes only his.
+    // A parent writes only their own document, so a parent session cannot
+    // change Sam's progress. Parents may read every study document.
+    // Email/Password bays, including Wally, cannot write study progress.
     match /families/{familyId}/study/{uid} {
       allow get: if isParent() || isSamOwn(uid);
       allow list: if isParent();
-      allow create, update: if isSamOwn(uid)
-        && request.resource.data.email == 'sambrookhouser@gmail.com';
+      allow create, update: if isGoogleOwner(uid)
+        && request.auth.token.email.lower() in [
+          'sambrookhouser@gmail.com',
+          'brookhouser@gmail.com',
+          'bbrookhouser@gmail.com'
+        ];
       allow delete: if false;
     }
   }

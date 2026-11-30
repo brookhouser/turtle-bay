@@ -11,6 +11,8 @@ import { HabitatPage } from './pages/HabitatPage'
 import { HomePage } from './pages/HomePage'
 import { LessonPage } from './pages/LessonPage'
 import { LoginPage } from './pages/LoginPage'
+import { PortalPage } from './pages/PortalPage'
+import { isPortalHost } from './lib/host'
 import { NamePage } from './pages/NamePage'
 import { ParentPage } from './pages/ParentPage'
 import { StudyRoute } from './study/StudyRoute'
@@ -42,7 +44,8 @@ function RoutesView() {
 
   return (
     <Routes>
-      <Route path="/" element={<LoginPage />} />
+      <Route path="/" element={isPortalHost() ? <PortalPage /> : <LoginPage />} />
+      <Route path="/portal" element={<PortalPage />} />
       <Route path="/name" element={<KidGate><NamePage /></KidGate>} />
       <Route path="/home" element={<KidGate named><AppShell><HomePage /></AppShell></KidGate>} />
       <Route path="/chores" element={<KidGate named><AppShell><ChoresPage /></AppShell></KidGate>} />
