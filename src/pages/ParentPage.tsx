@@ -84,12 +84,12 @@ export function ParentPage() {
         <header className="page-head">
           <h1>How the bays are doing</h1>
           <p>Meters, coins, lesson scores, and a place to add the next drill.</p>
-          <p><Link to="/study">Sam's study</Link></p>
+          <p><Link to="/study">Sam's study</Link> · <Link to="/portal">Portal</Link></p>
         </header>
         {kids.length === 0 ? (
-          <p className="empty-card">No kid bays yet. Add one here, or start one from the kid login on this Chromebook.</p>
+          <p className="empty-card" id="bays">No kid bays yet. Add one here, or start one from the kid login on this Chromebook.</p>
         ) : (
-          <div className="parent-grid">
+          <div className="parent-grid" id="bays">
             {kids.map((kid) => (
               <KidCard key={kid.id} kid={kid} />
             ))}
@@ -112,7 +112,7 @@ export function ParentPage() {
           <p className="fine">Use a bay name, not a real name. {mode === 'firebase' ? 'PIN needs 6 to 12 letters or numbers.' : 'PIN needs 4 to 12 letters or numbers.'}</p>
         </section>
 
-        {selected ? <ChoreDesk kid={selected} /> : null}
+        <div id="chores">{selected ? <ChoreDesk kid={selected} /> : null}</div>
 
         <section className="panel">
           <h2>Add a challenge</h2>

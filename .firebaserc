@@ -1,5 +1,13 @@
 {
   "projects": {
     "default": "turtle-bay-wally"
+  },
+  "targets": {
+    "turtle-bay-wally": {
+      "hosting": {
+        "wally": ["turtle-bay-wally"],
+        "portal": ["brookhouser"]
+      }
+    }
   }
 }

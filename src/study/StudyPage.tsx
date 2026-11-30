@@ -31,7 +31,7 @@ const KIND: Record<StudyItem['type'], string> = {
   ordering: 'Ordering',
 }
 
-export function StudyPage({ role, email, name }: { role: 'sam' | 'parent'; email: string; name: string }) {
+export function StudyPage({ role, email, name, readOnly = false }: { role: 'sam' | 'parent'; email: string; name: string; readOnly?: boolean }) {
   const [rows, setRows] = useState<StudyState[]>(() => (firebaseMode() ? [] : readLocalStudy()))
   const [error, setError] = useState<string | null>(null)
 
@@ -43,10 +43,10 @@ export function StudyPage({ role, email, name }: { role: 'sam' | 'parent'; email
   if (role === 'parent') {
     return <ParentDesk rows={rows.filter((row) => row.email === SAM_EMAIL)} error={error} />
   }
-  return <SamDesk email={email} name={name} remote={rows.find((row) => row.email === email) ?? null} />
+  return <SamDesk email={email} name={name} readOnly={readOnly} remote={rows.find((row) => row.email === email) ?? null} />
 }
 
-function SamDesk({ email, name, remote }: { email: string; name: string; remote: StudyState | null }) {
+function SamDesk({ email, name, remote, readOnly = false }: { email: string; name: string; remote: StudyState | null; readOnly?: boolean }) {
   const [study, setStudy] = useState<StudyState>(() => localStudyFor(email, name))
   const [view, setView] = useState<'desk' | 'session' | 'extras' | 'written'>('desk')
   const [subjectId, setSubjectId] = useState(SUBJECTS.find((subject) => subject.items.length > 0)?.id ?? SUBJECTS[0].id)
@@ -54,10 +54,13 @@ function SamDesk({ email, name, remote }: { email: string; name: string; remote:
   const current = remote && remote.updatedAt > study.updatedAt ? remote : study
 
   function commit(next: StudyState) {
+    if (readOnly || next.email.toLowerCase() !== email.toLowerCase()) return
     setStudy(next)
     void persistStudy(next)
       .then((where) => {
-        setSaveNote(where === 'local' && firebaseMode() ? 'Saved on this phone. Sign in with Google as Sam to sync it.' : null)
+        if (where === 'skipped') setSaveNote('Not saved. This sign-in cannot write that progress.')
+        else if (where === 'local' && firebaseMode()) setSaveNote('Saved on this phone. Firestore has not accepted it yet.')
+        else setSaveNote(null)
       })
       .catch(() => setSaveNote('Saved on this phone. Firestore has not accepted it yet.'))
   }
@@ -78,13 +81,15 @@ function SamDesk({ email, name, remote }: { email: string; name: string; remote:
       <div className="study-wrap">
         {view === 'desk' ? (
           <>
+            {readOnly ? <p className="study-note">Viewing as Sam. Nothing here is saved to his progress.</p> : null}
+            {!readOnly && email !== SAM_EMAIL ? <p className="study-note">This is your progress. Sam’s record stays as it is.</p> : null}
             <header className="study-top">
               <div>
-                <p className="study-kicker">{name} · 7th grade</p>
+                <p className="study-kicker">{readOnly || email === SAM_EMAIL ? `${name} · 7th grade` : name}</p>
                 <h1>Study</h1>
                 <div className="study-rule" />
               </div>
-              <Link className="study-text-btn" to="/home">Chores</Link>
+              <Link className="study-text-btn" to={email === SAM_EMAIL && !readOnly ? '/home' : '/study'}>{email === SAM_EMAIL && !readOnly ? 'Chores' : 'Parent view'}</Link>
             </header>
             <section className="study-stats" aria-label="Progress">
               <div className="study-stat"><strong>{levelFor(totals.points)}</strong><span>Level</span></div>
@@ -585,9 +590,13 @@ function ParentDesk({ rows, error }: { rows: StudyState[]; error: string | null 
             <h1>Study</h1>
             <div className="study-rule" />
           </div>
-          <Link className="study-text-btn" to="/parent">Dock</Link>
+          <Link className="study-text-btn" to="/portal">Portal</Link>
         </header>
         {error ? <p className="study-note" role="alert">{error}</p> : null}
+        <div className="study-actions">
+          <Link className="study-btn" to="/study?as=sam">View as Sam</Link>
+          <Link className="study-btn primary" to="/study?as=me">Study myself</Link>
+        </div>
         {people.map((person) => (
           <section key={person.email} className="study-parent-grid">
             {SUBJECTS.map((pack) => {
