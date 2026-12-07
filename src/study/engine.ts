@@ -39,6 +39,7 @@ export type SubjectState = {
   timeMs: number
   items: Record<string, ItemRecord>
   recent: SessionRecord[]
+  learned: string[]
 }
 
 export type StudyState = {
@@ -59,6 +60,7 @@ export function emptySubject(): SubjectState {
     timeMs: 0,
     items: {},
     recent: [],
+    learned: [],
   }
 }
 
@@ -67,7 +69,15 @@ export function emptyStudy(email: string, name: string, now = Date.now()): Study
 }
 
 export function subjectState(study: StudyState, subjectId: string): SubjectState {
-  return study.subjects[subjectId] ?? emptySubject()
+  const found = study.subjects[subjectId]
+  if (!found) return emptySubject()
+  return {
+    ...emptySubject(),
+    ...found,
+    items: found.items ?? {},
+    recent: found.recent ?? [],
+    learned: found.learned ?? [],
+  }
 }
 
 export function levelFor(points: number): number {

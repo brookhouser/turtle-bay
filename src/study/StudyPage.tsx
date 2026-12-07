@@ -20,6 +20,8 @@ import {
   type SubjectState,
 } from './engine'
 import { gradeItem } from './grade'
+import { LearnView } from './LearnView'
+import { topicSummary } from './learn'
 import { localStudyFor, persistStudy, readLocalStudy, SAM_EMAIL, watchStudy } from './store'
 import './study.css'
 
@@ -31,7 +33,7 @@ const KIND: Record<StudyItem['type'], string> = {
   ordering: 'Ordering',
 }
 
-export function StudyPage({ role, email, name }: { role: 'sam' | 'parent'; email: string; name: string }) {
+export function StudyPage({ role, email, name, readOnly = false }: { role: 'sam' | 'parent'; email: string; name: string; readOnly?: boolean }) {
   const [rows, setRows] = useState<StudyState[]>(() => (firebaseMode() ? [] : readLocalStudy()))
   const [error, setError] = useState<string | null>(null)
 
@@ -43,21 +45,24 @@ export function StudyPage({ role, email, name }: { role: 'sam' | 'parent'; email
   if (role === 'parent') {
     return <ParentDesk rows={rows.filter((row) => row.email === SAM_EMAIL)} error={error} />
   }
-  return <SamDesk email={email} name={name} remote={rows.find((row) => row.email === email) ?? null} />
+  return <SamDesk email={email} name={name} readOnly={readOnly} remote={rows.find((row) => row.email === email) ?? null} />
 }
 
-function SamDesk({ email, name, remote }: { email: string; name: string; remote: StudyState | null }) {
+function SamDesk({ email, name, remote, readOnly = false }: { email: string; name: string; remote: StudyState | null; readOnly?: boolean }) {
   const [study, setStudy] = useState<StudyState>(() => localStudyFor(email, name))
-  const [view, setView] = useState<'desk' | 'session' | 'extras' | 'written'>('desk')
+  const [view, setView] = useState<'desk' | 'learn' | 'session' | 'extras' | 'written'>('desk')
   const [subjectId, setSubjectId] = useState(SUBJECTS.find((subject) => subject.items.length > 0)?.id ?? SUBJECTS[0].id)
   const [saveNote, setSaveNote] = useState<string | null>(null)
   const current = remote && remote.updatedAt > study.updatedAt ? remote : study
 
   function commit(next: StudyState) {
+    if (readOnly || next.email.toLowerCase() !== email.toLowerCase()) return
     setStudy(next)
     void persistStudy(next)
       .then((where) => {
-        setSaveNote(where === 'local' && firebaseMode() ? 'Saved on this phone. Sign in with Google as Sam to sync it.' : null)
+        if (where === 'skipped') setSaveNote('Not saved. This sign-in cannot write that progress.')
+        else if (where === 'local' && firebaseMode()) setSaveNote('Saved on this phone. Firestore has not accepted it yet.')
+        else setSaveNote(null)
       })
       .catch(() => setSaveNote('Saved on this phone. Firestore has not accepted it yet.'))
   }
@@ -78,13 +83,15 @@ function SamDesk({ email, name, remote }: { email: string; name: string; remote:
       <div className="study-wrap">
         {view === 'desk' ? (
           <>
+            {readOnly ? <p className="study-note">Viewing as Sam. Nothing here is saved to his progress.</p> : null}
+            {!readOnly && email !== SAM_EMAIL ? <p className="study-note">This is your progress. Sam’s record stays as it is.</p> : null}
             <header className="study-top">
               <div>
-                <p className="study-kicker">{name} · 7th grade</p>
+                <p className="study-kicker">{readOnly || email === SAM_EMAIL ? `${name} · 7th grade` : name}</p>
                 <h1>Study</h1>
                 <div className="study-rule" />
               </div>
-              <Link className="study-text-btn" to="/home">Chores</Link>
+              <Link className="study-text-btn" to={email === SAM_EMAIL && !readOnly ? '/home' : '/study'}>{email === SAM_EMAIL && !readOnly ? 'Chores' : 'Parent view'}</Link>
             </header>
             <section className="study-stats" aria-label="Progress">
               <div className="study-stat"><strong>{levelFor(totals.points)}</strong><span>Level</span></div>
@@ -107,8 +114,11 @@ function SamDesk({ email, name, remote }: { email: string; name: string; remote:
                       {pack.written.length > 0 ? <p>The test is 3 short answers, about 3 sentences each, and 1 longer answer.</p> : null}
                       <p>{packReport.mastered} mastered · {pack.items.length} in the session{due > 0 ? ` · ${due} to review` : ''}</p>
                       <div className="study-actions">
-                        <button type="button" className="study-btn primary" onClick={() => { setSubjectId(pack.id); setView('session') }}>
-                          Start session
+                        <button type="button" className="study-btn primary" onClick={() => { setSubjectId(pack.id); setView('learn') }}>
+                          Learn
+                        </button>
+                        <button type="button" className="study-btn" onClick={() => { setSubjectId(pack.id); setView('session') }}>
+                          Test practice
                         </button>
                         {pack.written.length > 0 ? (
                           <button type="button" className="study-btn" onClick={() => { setSubjectId(pack.id); setView('written') }}>
@@ -129,6 +139,9 @@ function SamDesk({ email, name, remote }: { email: string; name: string; remote:
             {saveNote ? <p className="study-note" role="status">{saveNote}</p> : null}
             <p className="study-quiet">Sessions use on-test items. Missed ones come back first.</p>
           </>
+        ) : null}
+        {view === 'learn' ? (
+          <LearnView pack={subject} study={current} onStudy={commit} onExit={() => setView('desk')} readOnly={readOnly} />
         ) : null}
         {view === 'extras' ? <Extras pack={subject} onBack={() => setView('desk')} /> : null}
         {view === 'written' ? (
@@ -196,6 +209,7 @@ function Session({
   const [draft, setDraft] = useState('')
   const [order, setOrder] = useState<string[]>([])
   const [picked, setPicked] = useState<string | null>(null)
+  const [hintOn, setHintOn] = useState(false)
   const [hit, setHit] = useState(false)
   const [gained, setGained] = useState(0)
   const [log, setLog] = useState<{ hit: boolean; gained: number; boss: boolean }[]>([])
@@ -212,6 +226,7 @@ function Session({
     setDraft('')
     setOrder([])
     setPicked(null)
+    setHintOn(false)
     setPhase('ask')
   }
 
@@ -378,9 +393,12 @@ function Session({
           </label>
         ) : null}
         {phase === 'ask' ? (
-          <button type="button" className="study-btn primary" disabled={!canCheck} onClick={() => reveal(item.type === 'ordering' ? order : item.type === 'multiple_choice' ? picked ?? '' : draft)}>
-            Check
-          </button>
+          <div className="study-actions">
+            {item.hint ? <button type="button" className="study-btn" onClick={() => setHintOn(true)}>Hint</button> : null}
+            <button type="button" className="study-btn primary" disabled={!canCheck} onClick={() => reveal(item.type === 'ordering' ? order : item.type === 'multiple_choice' ? picked ?? '' : draft)}>
+              Check
+            </button>
+          </div>
         ) : (
           <div aria-live="polite">
             <p className={hit ? 'study-result is-hit' : 'study-result is-miss'}>{hit ? `Correct${gained ? ` · +${gained}` : ''}` : 'Not yet'}</p>
@@ -391,9 +409,20 @@ function Session({
             <button type="button" className="study-btn primary" onClick={next}>Next</button>
           </div>
         )}
+        {hintOn && item.hint ? <p className="study-note">{item.hint}</p> : null}
       </article>
       <p className="study-quiet">{mastered} mastered before this session</p>
     </>
+  )
+}
+
+function TopicLine({ subjectId, study }: { subjectId: string; study: StudyState }) {
+  const topics = topicSummary(subjectId, study)
+  return (
+    <p>
+      Topics {topics.mastered} mastered · {topics.practicing} practicing · {topics.learned} learned
+      {topics.names.length > 0 ? ` · still practicing ${topics.names.join(', ')}` : ''}
+    </p>
   )
 }
 
@@ -585,9 +614,13 @@ function ParentDesk({ rows, error }: { rows: StudyState[]; error: string | null 
             <h1>Study</h1>
             <div className="study-rule" />
           </div>
-          <Link className="study-text-btn" to="/parent">Dock</Link>
+          <Link className="study-text-btn" to="/portal">Portal</Link>
         </header>
         {error ? <p className="study-note" role="alert">{error}</p> : null}
+        <div className="study-actions">
+          <Link className="study-btn" to="/study?as=sam">View as Sam</Link>
+          <Link className="study-btn primary" to="/study?as=me">Study myself</Link>
+        </div>
         {people.map((person) => (
           <section key={person.email} className="study-parent-grid">
             {SUBJECTS.map((pack) => {
@@ -605,6 +638,7 @@ function ParentDesk({ rows, error }: { rows: StudyState[]; error: string | null 
                       <p>{report.mastered} mastered · {report.missed} still missed · {report.total} practice items</p>
                       {pack.written.length > 0 ? <WrittenLine pack={pack} state={state} /> : null}
                       {pack.extras.length > 0 ? <p>{pack.extras.length} off the test, kept out of practice.</p> : null}
+                      <TopicLine subjectId={pack.id} study={person} />
                       <p>{state.sessions} sessions · {formatDuration(state.timeMs)} · day streak {state.dayStreak} · best run {state.bestStreak}</p>
                       <p>Level {levelFor(state.points)} · {state.points} points</p>
                       <div className="study-bars">

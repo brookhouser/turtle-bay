@@ -43,14 +43,26 @@ The real web app config for `turtle-bay-wally` is committed in `.env.production`
 - A signed-in parent (those two emails, lowercased) can list, read, create, update, and delete every kid document in the family.
 - A signed-in kid can get, create, and update only the document whose id is their Auth uid.
 - A kid cannot list other kids and cannot delete.
-- Study progress lives at `families/{familyId}/study/{uid}`. Sam (`sambrookhouser@gmail.com`, Google, verified email) can create and update only the document whose id is his Auth uid. Parents can read and list that collection. Nobody can delete it. Email/Password bays, including Wally, cannot write it.
+- Study progress lives at `families/{familyId}/study/{uid}`. The document id is the Auth uid, and `email` on the document must match the Google account. Sam writes only his document. Kevin and Beth write only their own documents, which is how a parent can study without changing Sam's progress. Parents can read and list the collection. Nobody can delete a study document. Email/Password bays, including Wally, cannot write one.
 - Everything else is denied.
 
 A parent must sign in with Google (`sign_in_provider == 'google.com'`) and Google must mark the email verified. Email/Password is on for kid bays, so a password account that only claims a parent address is not a parent. The app makes the same check before it opens the parent dock. The rules do not use custom claims. Coin totals are still written by the client. That is fine for this family app. Move awards into Cloud Functions before a public launch.
 
 ## Hosting
 
-`firebase.json` publishes the `dist/` folder and rewrites every path to `index.html`.
+`firebase.json` publishes the same `dist/` folder to two Hosting sites in `turtle-bay-wally`.
+
+- Target `wally` is site `turtle-bay-wally` (`turtle-bay-wally.web.app`). `/` is the existing sign-in.
+- Target `portal` is site `brookhouser` (`brookhouser.web.app`). `/` is the family portal. The same app routes (`/study`, `/parent`, `/home`) work on both sites. `/portal` opens the portal on either site.
+
+Preview a target without touching live:
+
+```
+firebase hosting:channel:deploy family-portal --only portal --expires 30d
+firebase hosting:channel:deploy family-portal --only wally --expires 30d
+```
+
+Add `brookhouser.web.app`, and each preview channel domain, under Authentication → Settings → Authorized domains. A rules deploy is project-wide (`firebase deploy --only firestore:rules`), not limited to a preview channel.
 
 - `npm run build` writes a GitHub Pages build whose asset URLs start with `/turtle-bay/`.
 - `npm run build:hosting` writes a Firebase Hosting build at the site root (`vite build --base /`). Hosting runs this before deploy.
@@ -65,7 +77,7 @@ Suggested Firebase project id: `turtle-bay-wally`. The console may adjust that i
 
 1. Firebase console, Add project, name suggestion `turtle-bay-wally`.
 2. Build, Authentication, Sign-in method. Enable Google. Enable Email/Password (kids need it; Wally's PIN is the password).
-3. Authentication, Settings, Authorized domains. Keep `localhost`. Add `brookhouser.github.io`. After Hosting exists, add the `web.app` and `firebaseapp.com` domains the console shows.
+3. Authentication, Settings, Authorized domains. Keep `localhost`. Add `brookhouser.github.io`, `turtle-bay-wally.web.app`, and `brookhouser.web.app`. After a preview channel exists, add that channel's domain too.
 4. Build, Firestore Database, Create database.
 5. Project settings, Your apps, Add web app. Copy the config. You do not need Analytics.
 6. Put these into `.env.local` (and into Hosting or GitHub Actions env only if you add a deploy workflow later):

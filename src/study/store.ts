@@ -2,6 +2,7 @@ import { getApps, initializeApp } from 'firebase/app'
 import { getAuth } from 'firebase/auth'
 import { collection, doc, getFirestore, onSnapshot, setDoc } from 'firebase/firestore'
 import { getFamilyId, getFirebaseConfig, firebaseMode } from '../lib/env'
+import { maySaveStudy } from './access'
 import { emptyStudy, type StudyState } from './engine'
 
 const KEY = 'turtlebay.study.v1'
@@ -45,12 +46,15 @@ export function localStudyFor(email: string, name: string): StudyState {
   return readLocalStudy().find((row) => row.email === email) ?? emptyStudy(email, name)
 }
 
-export async function persistStudy(state: StudyState): Promise<'remote' | 'local'> {
-  writeLocalStudy(state)
+export async function persistStudy(state: StudyState): Promise<'remote' | 'local' | 'skipped'> {
+  const actor = firebaseMode() ? getAuth(app()).currentUser?.email : state.email
+  if (!maySaveStudy(state.email, actor)) return 'skipped'
+  const saved = { ...state, email: state.email.trim().toLowerCase() }
+  writeLocalStudy(saved)
   if (!firebaseMode()) return 'local'
   const user = getAuth(app()).currentUser
-  if (!user || user.email?.toLowerCase() !== SAM_EMAIL) return 'local'
-  await setDoc(doc(getFirestore(app()), 'families', getFamilyId(), 'study', user.uid), state)
+  if (!user) return 'local'
+  await setDoc(doc(getFirestore(app()), 'families', getFamilyId(), 'study', user.uid), saved)
   return 'remote'
 }
 
@@ -58,6 +62,18 @@ export function watchStudy(onData: (rows: StudyState[]) => void, onError: (messa
   if (!firebaseMode()) {
     onData(readLocalStudy())
     return () => {}
+  }
+  const user = getAuth(app()).currentUser
+  const email = user?.email?.toLowerCase() ?? ''
+  if (user && email === SAM_EMAIL) {
+    return onSnapshot(
+      doc(getFirestore(app()), 'families', getFamilyId(), 'study', user.uid),
+      (snap) => {
+        const row = snap.exists() ? asStudy(snap.data()) : null
+        onData(row ? [row] : [])
+      },
+      () => onError('Could not load study progress. Firestore rules may still need a deploy.'),
+    )
   }
   const rows = collection(getFirestore(app()), 'families', getFamilyId(), 'study')
   return onSnapshot(
