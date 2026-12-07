@@ -875,6 +875,7 @@ body[data-sleeve="sam"] { background: #141311; color: #e7e1d6; }
 .liner-icon { width: 28px; height: 28px; fill: none; stroke: #d7c08a; stroke-width: 1.4; grid-row: span 2; }
 .liner p { color: #d7c08a; letter-spacing: 0.12em; }
 .liner small { color: #f3efe6; font-size: 0.95rem; }
+a.liner { text-decoration: none; color: inherit; }
 .liner button {
   grid-column: 1 / -1;
   justify-self: start;
@@ -895,12 +896,12 @@ body[data-sleeve="sam"] .toast { bottom: 96px; }
   bottom: 0;
   z-index: 5;
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   background: rgba(20, 19, 17, 0.96);
   border-top: 1px solid rgba(215, 192, 138, 0.28);
   padding: 8px 6px calc(8px + env(safe-area-inset-bottom));
 }
-.sleeve-tabs button {
+.sleeve-tabs button, .sleeve-tabs a {
   border: 0;
   background: transparent;
   color: #8d887e;
@@ -913,7 +914,8 @@ body[data-sleeve="sam"] .toast { bottom: 96px; }
   justify-items: center;
   gap: 4px;
 }
-.sleeve-tabs button.on { color: #d7c08a; }
+.sleeve-tabs button.on, .sleeve-tabs a:hover { color: #d7c08a; }
+.sleeve-tabs a { text-decoration: none; }
 .sleeve-tabs svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.4; }
 .sam-sleeve .page::before {
   content: "";

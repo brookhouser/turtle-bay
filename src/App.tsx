@@ -13,6 +13,7 @@ import { LessonPage } from './pages/LessonPage'
 import { LoginPage } from './pages/LoginPage'
 import { NamePage } from './pages/NamePage'
 import { ParentPage } from './pages/ParentPage'
+import { StudyRoute } from './study/StudyRoute'
 import { ShopPage } from './pages/ShopPage'
 import { SpellingPage } from './pages/SpellingPage'
 import type { ReactNode } from 'react'
@@ -54,6 +55,7 @@ function RoutesView() {
       <Route path="/care" element={<KidGate named><AppShell><CarePage /></AppShell></KidGate>} />
       <Route path="/habitat" element={<KidGate named><AppShell><HabitatPage /></AppShell></KidGate>} />
       <Route path="/parent" element={<ParentGate><ParentPage /></ParentGate>} />
+      <Route path="/study" element={<StudyRoute />} />
       <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>
   )
