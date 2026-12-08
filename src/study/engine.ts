@@ -93,13 +93,20 @@ export function topicFor(item: StudyItem): string {
         ? 'fill in the blank'
         : item.type === 'ordering'
           ? 'ordering'
-          : 'vocabulary'
+          : item.type === 'diagram'
+            ? 'diagram'
+            : 'vocabulary'
   const lesson = item.source.match(/Lesson \d+/)?.[0]
   if (lesson) return `${lesson} · ${kindLabel}`
   const page = item.source.match(/4A-\d+/)?.[0]
   if (page || item.id.startsWith('sp4a')) return `Capítulo 4A${page ? ` · ${page}` : ''} · ${kindLabel}`
   if (item.source.toLowerCase().includes('unit introduction')) return `Unit introduction · ${kindLabel}`
   if (item.source.toLowerCase().includes('study guide')) return `Study guide · ${kindLabel}`
+  if (item.id.startsWith('sci-') || item.emphasis) {
+    if (item.emphasis === 'star') return `Most important · ${kindLabel}`
+    if (item.emphasis === 'vocab') return `Vocabulary · ${kindLabel}`
+    if (item.emphasis === 'check') return `Also on the sheet · ${kindLabel}`
+  }
   return `History · ${kindLabel}`
 }
 
@@ -150,8 +157,14 @@ export function buildQueue(items: StudyItem[], state: SubjectState, now: number,
   }
   dueMiss.sort(byNeed(state))
   dueOther.sort(byNeed(state))
-  const fresh = [...unseen].sort(() => rng() - 0.5)
-  return [...dueMiss, ...fresh, ...dueOther, ...later].slice(0, Math.min(size, items.length))
+  const mix = (group: StudyItem[]) => [...group].sort(() => rng() - 0.5)
+  const starsFirst = (group: StudyItem[], shuffle: boolean) => {
+    const stars = group.filter((item) => item.emphasis === 'star')
+    const rest = group.filter((item) => item.emphasis !== 'star')
+    if (stars.length === 0) return shuffle ? mix(group) : group
+    return [...(shuffle ? mix(stars) : stars), ...(shuffle ? mix(rest) : rest)]
+  }
+  return [...starsFirst(dueMiss, false), ...starsFirst(unseen, true), ...starsFirst(dueOther, false), ...starsFirst(later, false)].slice(0, Math.min(size, items.length))
 }
 
 export function buildBoss(items: StudyItem[], state: SubjectState, size = BOSS_SIZE): StudyItem[] {

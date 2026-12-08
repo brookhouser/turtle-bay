@@ -192,6 +192,25 @@ a.study-text-btn { text-decoration: none; display: inline-grid; align-content: c
 
 .study-topics .study-choice { width: 100%; display: grid; gap: 4px; }
 
+.diagram-wrap { display: grid; gap: 12px; }
+.diagram { position: relative; }
+.diagram svg { width: 100%; height: auto; display: block; }
+.diagram-pin {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  max-width: 42%;
+  min-height: 32px;
+  padding: 4px 8px;
+  border: 1px solid rgba(215, 192, 138, 0.7);
+  background: #141311;
+  color: #f3efe6;
+  font: inherit;
+  font-size: 0.72rem;
+  line-height: 1.2;
+}
+.diagram-pin.is-next { border-color: #f3efe6; }
+.diagram-pin.is-on { color: #d7c08a; }
+
 .study-progress {
   height: 2px;
   background: #3c362e;

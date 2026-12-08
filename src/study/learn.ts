@@ -1,5 +1,6 @@
 import type { StudyItem, SubjectPack } from './catalog'
 import { subjectState, type StudyState } from './engine'
+import { SCIENCE_TOPICS } from './scienceTopics'
 
 export type WorkedExample = { spanish: string; english: string }
 
@@ -12,9 +13,10 @@ export type LessonTopic = {
   examples: WorkedExample[]
   hook: string
   checkIds: string[]
+  badge?: string
 }
 
-export const TOPICS: LessonTopic[] = [
+const LESSON_TOPICS: LessonTopic[] = [
   {
     id: 'h-vocab-15',
     subjectId: 'history_ch15_16',
@@ -372,6 +374,8 @@ export const TOPICS: LessonTopic[] = [
     checkIds: ['sp4a-fb-digas', 'sp4a-fb-libre', 'sp4a-fb-despues', 'sp4a-mc-calor'],
   },
 ]
+
+export const TOPICS: LessonTopic[] = [...LESSON_TOPICS, ...SCIENCE_TOPICS]
 
 export function topicsFor(subjectId: string): LessonTopic[] {
   return TOPICS.filter((topic) => topic.subjectId === subjectId)

@@ -44,7 +44,7 @@ export function gradeItem(item: StudyItem, input: string | string[]): boolean {
   const given = (Array.isArray(input) ? input : [input]).map(normalizeAnswer).filter(Boolean).join(' ')
   if (!given) return false
   const options = accepted(item)
-  if (item.type === 'ordering' || item.type === 'multiple_choice') return options.includes(given)
+  if (item.type === 'ordering' || item.type === 'multiple_choice' || item.type === 'diagram') return options.includes(given)
   if (options.some((option) => phraseHit(given, option))) return true
   if (item.type === 'short_answer' || item.type === 'vocab') return options.some((option) => overlapHit(given, option))
   return false
