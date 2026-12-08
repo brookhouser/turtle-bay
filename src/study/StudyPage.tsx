@@ -20,6 +20,7 @@ import {
   type SubjectState,
 } from './engine'
 import { gradeItem } from './grade'
+import { DiagramBoard } from './DiagramBoard'
 import { LearnView } from './LearnView'
 import { topicSummary } from './learn'
 import { localStudyFor, persistStudy, readLocalStudy, SAM_EMAIL, watchStudy } from './store'
@@ -31,6 +32,7 @@ const KIND: Record<StudyItem['type'], string> = {
   multiple_choice: 'Multiple choice',
   fill_blank: 'Fill in the blank',
   ordering: 'Ordering',
+  diagram: 'Label the diagram',
 }
 
 export function StudyPage({ role, email, name, readOnly = false }: { role: 'sam' | 'parent'; email: string; name: string; readOnly?: boolean }) {
@@ -50,7 +52,8 @@ export function StudyPage({ role, email, name, readOnly = false }: { role: 'sam'
 
 function SamDesk({ email, name, remote, readOnly = false }: { email: string; name: string; remote: StudyState | null; readOnly?: boolean }) {
   const [study, setStudy] = useState<StudyState>(() => localStudyFor(email, name))
-  const [view, setView] = useState<'desk' | 'learn' | 'session' | 'extras' | 'written'>('desk')
+  const [view, setView] = useState<'desk' | 'learn' | 'session' | 'extras' | 'written' | 'cards'>('desk')
+  const [sessionPool, setSessionPool] = useState<'all' | 'vocab'>('all')
   const [subjectId, setSubjectId] = useState(SUBJECTS.find((subject) => subject.items.length > 0)?.id ?? SUBJECTS[0].id)
   const [saveNote, setSaveNote] = useState<string | null>(null)
   const current = remote && remote.updatedAt > study.updatedAt ? remote : study
@@ -111,15 +114,26 @@ function SamDesk({ email, name, remote, readOnly = false }: { email: string; nam
                     <p>{pack.note || 'Waiting on the unit pages.'}</p>
                   ) : (
                     <>
-                      {pack.written.length > 0 ? <p>The test is 3 short answers, about 3 sentences each, and 1 longer answer.</p> : null}
+                      {pack.id === 'history_ch15_16' && pack.written.length > 0 ? <p>The test is 3 short answers, about 3 sentences each, and 1 longer answer.</p> : null}
+                      {pack.id === 'science_bio' ? <p>Most important topics come first. The test is Thursday, December 10.</p> : null}
                       <p>{packReport.mastered} mastered · {pack.items.length} in the session{due > 0 ? ` · ${due} to review` : ''}</p>
                       <div className="study-actions">
                         <button type="button" className="study-btn primary" onClick={() => { setSubjectId(pack.id); setView('learn') }}>
                           Learn
                         </button>
-                        <button type="button" className="study-btn" onClick={() => { setSubjectId(pack.id); setView('session') }}>
+                        <button type="button" className="study-btn" onClick={() => { setSubjectId(pack.id); setSessionPool('all'); setView('session') }}>
                           Test practice
                         </button>
+                        {pack.id === 'science_bio' ? (
+                          <>
+                            <button type="button" className="study-btn" onClick={() => { setSubjectId(pack.id); setView('cards') }}>
+                              Vocab cards · {pack.items.filter((item) => item.type === 'vocab').length}
+                            </button>
+                            <button type="button" className="study-btn" onClick={() => { setSubjectId(pack.id); setSessionPool('vocab'); setView('session') }}>
+                              Vocab quiz
+                            </button>
+                          </>
+                        ) : null}
                         {pack.written.length > 0 ? (
                           <button type="button" className="study-btn" onClick={() => { setSubjectId(pack.id); setView('written') }}>
                             Written practice · {pack.written.length}
@@ -147,10 +161,14 @@ function SamDesk({ email, name, remote, readOnly = false }: { email: string; nam
         {view === 'written' ? (
           <Written key={subject.id} pack={subject} study={current} onStudy={commit} onExit={() => setView('desk')} />
         ) : null}
+        {view === 'cards' ? (
+          <VocabCards items={subject.items.filter((item) => item.type === 'vocab')} onExit={() => setView('desk')} />
+        ) : null}
         {view === 'session' ? (
           <Session
-            key={subject.id}
+            key={`${subject.id}-${sessionPool}`}
             pack={subject}
+            pool={sessionPool === 'vocab' ? subject.items.filter((item) => item.type === 'vocab') : subject.items}
             study={current}
             mastered={report.mastered}
             onStudy={commit}
@@ -187,14 +205,43 @@ function Extras({ pack, onBack }: { pack: SubjectPack; onBack: () => void }) {
   )
 }
 
+function VocabCards({ items, onExit }: { items: StudyItem[]; onExit: () => void }) {
+  const [index, setIndex] = useState(0)
+  const [shown, setShown] = useState(false)
+  const card = items[index]
+  if (!card) return <button type="button" className="study-btn" onClick={onExit}>Back</button>
+  const word = card.prompt.replace(/^Define:\s*/, '')
+  return (
+    <>
+      <header className="study-top">
+        <div>
+          <p className="study-kicker">{index + 1} / {items.length}</p>
+          <h1>Cards</h1>
+        </div>
+        <button type="button" className="study-text-btn" onClick={onExit}>Desk</button>
+      </header>
+      <article className="study-sheet">
+        <p className="study-prompt">{word}</p>
+        {shown ? <p>{card.answer}</p> : <p className="study-quiet">Tap to show the meaning.</p>}
+        <div className="study-actions">
+          <button type="button" className="study-btn" onClick={() => setShown((value) => !value)}>{shown ? 'Hide' : 'Show'}</button>
+          <button type="button" className="study-btn primary" onClick={() => { setIndex((value) => (value + 1) % items.length); setShown(false) }}>Next</button>
+        </div>
+      </article>
+    </>
+  )
+}
+
 function Session({
   pack,
+  pool,
   study,
   mastered,
   onStudy,
   onExit,
 }: {
   pack: SubjectPack
+  pool: StudyItem[]
   study: StudyState
   mastered: number
   onStudy: (next: StudyState) => void
@@ -202,7 +249,7 @@ function Session({
 }) {
   const studyRef = useRef(study)
   const [startedAt] = useState(() => Date.now())
-  const [queue, setQueue] = useState(() => buildQueue(pack.items, subjectState(study, pack.id), startedAt))
+  const [queue, setQueue] = useState(() => buildQueue(pool, subjectState(study, pack.id), startedAt))
   const [index, setIndex] = useState(0)
   const [boss, setBoss] = useState(false)
   const [phase, setPhase] = useState<'ask' | 'reveal' | 'offer' | 'recap'>('ask')
@@ -210,6 +257,7 @@ function Session({
   const [order, setOrder] = useState<string[]>([])
   const [picked, setPicked] = useState<string | null>(null)
   const [hintOn, setHintOn] = useState(false)
+  const [labels, setLabels] = useState<string[]>([])
   const [hit, setHit] = useState(false)
   const [gained, setGained] = useState(0)
   const [log, setLog] = useState<{ hit: boolean; gained: number; boss: boolean }[]>([])
@@ -227,6 +275,7 @@ function Session({
     setOrder([])
     setPicked(null)
     setHintOn(false)
+    setLabels([])
     setPhase('ask')
   }
 
@@ -269,7 +318,7 @@ function Session({
       resetEntry()
       return
     }
-    const misses = buildBoss(pack.items, subjectState(studyRef.current, pack.id))
+    const misses = buildBoss(pool, subjectState(studyRef.current, pack.id))
     if (!boss && misses.length > 0) {
       setBossCount(misses.length)
       setPhase('offer')
@@ -279,7 +328,7 @@ function Session({
   }
 
   function startBoss() {
-    const upcoming = buildBoss(pack.items, subjectState(studyRef.current, pack.id))
+    const upcoming = buildBoss(pool, subjectState(studyRef.current, pack.id))
     setQueue(upcoming)
     setIndex(0)
     setBoss(true)
@@ -302,7 +351,7 @@ function Session({
         <h2>Session</h2>
         <p>{correct} of {entries.length} · +{points} points</p>
         <p>Level {levelFor(latest.points)} · day streak {latest.dayStreak} · best run {latest.bestStreak}</p>
-        <p>{subjectReport(pack.items, latest).mastered} of {pack.items.length} mastered.</p>
+        <p>{subjectReport(pool, latest).mastered} of {pool.length} mastered.</p>
         <p className="study-quiet">Missed items come back first next time.</p>
         <button type="button" className="study-btn primary" onClick={onExit}>Back to the desk</button>
       </section>
@@ -332,7 +381,16 @@ function Session({
     )
   }
 
-  const canCheck = item.type === 'ordering' ? order.length === choices.length : item.type === 'multiple_choice' ? Boolean(picked) : draft.trim().length > 0
+  const slotValues = item.type === 'diagram'
+    ? (labels.length === (item.slots?.length ?? 0) ? labels : Array(item.slots?.length ?? 0).fill(''))
+    : []
+  const canCheck = item.type === 'diagram'
+    ? slotValues.length > 0 && slotValues.every(Boolean)
+    : item.type === 'ordering'
+      ? order.length === choices.length
+      : item.type === 'multiple_choice'
+        ? Boolean(picked)
+        : draft.trim().length > 0
 
   return (
     <>
@@ -381,7 +439,10 @@ function Session({
             </div>
           </>
         ) : null}
-        {phase === 'ask' && item.type !== 'multiple_choice' && item.type !== 'ordering' ? (
+        {phase === 'ask' && item.type === 'diagram' ? (
+          <DiagramBoard item={item} value={slotValues} onChange={setLabels} />
+        ) : null}
+        {phase === 'ask' && item.type !== 'multiple_choice' && item.type !== 'ordering' && item.type !== 'diagram' ? (
           <label className="study-quiet">
             Your answer
             <textarea
@@ -395,7 +456,7 @@ function Session({
         {phase === 'ask' ? (
           <div className="study-actions">
             {item.hint ? <button type="button" className="study-btn" onClick={() => setHintOn(true)}>Hint</button> : null}
-            <button type="button" className="study-btn primary" disabled={!canCheck} onClick={() => reveal(item.type === 'ordering' ? order : item.type === 'multiple_choice' ? picked ?? '' : draft)}>
+            <button type="button" className="study-btn primary" disabled={!canCheck} onClick={() => reveal(item.type === 'diagram' ? slotValues : item.type === 'ordering' ? order : item.type === 'multiple_choice' ? picked ?? '' : draft)}>
               Check
             </button>
           </div>
@@ -544,7 +605,7 @@ function Written({
         </div>
         <button type="button" className="study-text-btn" onClick={finish}>End</button>
       </header>
-      <p className="study-meta">{index + 1} / {questions.length} · about 3 sentences, except the longer one on the test</p>
+      <p className="study-meta">{index + 1} / {questions.length}{pack.id === 'history_ch15_16' ? ' · about 3 sentences, except the longer one on the test' : ''}</p>
       <article className="study-sheet">
         <p className="study-prompt">{item.prompt}</p>
         {pending ? (

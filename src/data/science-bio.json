@@ -1,0 +1,1323 @@
+{
+  "note": "7 Biological Processes expectations sheet. Starred topics are emphasis star and come first. Checkbox topics are emphasis check. The sheet names the vocab and the questions. Definitions, the four parts of every cell, the five biotic criteria, microscope steps, and symbiosis examples are standard 7th grade life science where the sheet does not spell them out. Equations and the seasonal carbon-absorption meaning were set for this unit.",
+  "items": [
+    {
+      "id": "sci-v-abiotic",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: abiotic",
+      "answer": "A nonliving part of the environment, such as a rock, water, or sunlight.",
+      "accepted_alternates": [],
+      "explanation": "A nonliving part of the environment, such as a rock, water, or sunlight.",
+      "explain": "A nonliving part of the environment, such as a rock, water, or sunlight.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-atp",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: ATP",
+      "answer": "The molecule cells use to store and carry usable energy.",
+      "accepted_alternates": [],
+      "explanation": "The molecule cells use to store and carry usable energy.",
+      "explain": "The molecule cells use to store and carry usable energy.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-autotroph",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: autotroph",
+      "answer": "An organism that makes its own food. Plants are autotrophs.",
+      "accepted_alternates": [],
+      "explanation": "An organism that makes its own food. Plants are autotrophs.",
+      "explain": "An organism that makes its own food. Plants are autotrophs.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-biotic",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: biotic",
+      "answer": "Living, or something that came from a living thing.",
+      "accepted_alternates": [],
+      "explanation": "Living, or something that came from a living thing.",
+      "explain": "Living, or something that came from a living thing.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-carbon-absorption",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: carbon absorption",
+      "answer": "Plants taking carbon dioxide out of the air during photosynthesis.",
+      "accepted_alternates": [],
+      "explanation": "Plants taking carbon dioxide out of the air during photosynthesis.",
+      "explain": "Plants taking carbon dioxide out of the air during photosynthesis.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-carbon-dioxide-co2",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: carbon dioxide (CO2)",
+      "answer": "The gas plants take in for photosynthesis and cells give off during cellular respiration.",
+      "accepted_alternates": [],
+      "explanation": "The gas plants take in for photosynthesis and cells give off during cellular respiration.",
+      "explain": "The gas plants take in for photosynthesis and cells give off during cellular respiration.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-cell",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: cell",
+      "answer": "The basic unit of life, and the simplest level of biological organization.",
+      "accepted_alternates": [],
+      "explanation": "The basic unit of life, and the simplest level of biological organization.",
+      "explain": "The basic unit of life, and the simplest level of biological organization.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-cell-membrane",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: cell membrane",
+      "answer": "The thin boundary of a cell that controls what enters and leaves.",
+      "accepted_alternates": [],
+      "explanation": "The thin boundary of a cell that controls what enters and leaves.",
+      "explain": "The thin boundary of a cell that controls what enters and leaves.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-cell-wall",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: cell wall",
+      "answer": "The stiff layer outside the cell membrane in plant cells. It supports the cell. Animal cells do not have one.",
+      "accepted_alternates": [],
+      "explanation": "The stiff layer outside the cell membrane in plant cells. It supports the cell. Animal cells do not have one.",
+      "explain": "The stiff layer outside the cell membrane in plant cells. It supports the cell. Animal cells do not have one.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-cellular-respiration",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: cellular respiration",
+      "answer": "The process that releases usable energy (ATP) from glucose. It happens in mitochondria and uses oxygen.",
+      "accepted_alternates": [],
+      "explanation": "The process that releases usable energy (ATP) from glucose. It happens in mitochondria and uses oxygen.",
+      "explain": "The process that releases usable energy (ATP) from glucose. It happens in mitochondria and uses oxygen.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-chloroplasts",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: chloroplasts",
+      "answer": "Organelles in plant cells where photosynthesis happens.",
+      "accepted_alternates": [],
+      "explanation": "Organelles in plant cells where photosynthesis happens.",
+      "explain": "Organelles in plant cells where photosynthesis happens.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-chlorophyll",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: chlorophyll",
+      "answer": "The green pigment inside chloroplasts that absorbs light.",
+      "accepted_alternates": [],
+      "explanation": "The green pigment inside chloroplasts that absorbs light.",
+      "explain": "The green pigment inside chloroplasts that absorbs light.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-commensalism",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: commensalism",
+      "answer": "A symbiosis in which one organism benefits and the other is not helped or harmed.",
+      "accepted_alternates": [],
+      "explanation": "A symbiosis in which one organism benefits and the other is not helped or harmed.",
+      "explain": "A symbiosis in which one organism benefits and the other is not helped or harmed.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-cytoplasm",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: cytoplasm",
+      "answer": "The jelly-like material inside the cell membrane.",
+      "accepted_alternates": [],
+      "explanation": "The jelly-like material inside the cell membrane.",
+      "explain": "The jelly-like material inside the cell membrane.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-develop",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: develop",
+      "answer": "To change and become more complex as a living thing grows.",
+      "accepted_alternates": [],
+      "explanation": "To change and become more complex as a living thing grows.",
+      "explain": "To change and become more complex as a living thing grows.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-dna",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: DNA",
+      "answer": "The molecule that carries the cell’s genetic instructions. In plant and animal cells it is in the nucleus.",
+      "accepted_alternates": [],
+      "explanation": "The molecule that carries the cell’s genetic instructions. In plant and animal cells it is in the nucleus.",
+      "explain": "The molecule that carries the cell’s genetic instructions. In plant and animal cells it is in the nucleus.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-eukaryotic",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: eukaryotic",
+      "answer": "A cell that has a nucleus. Plant cells and animal cells are eukaryotic.",
+      "accepted_alternates": [],
+      "explanation": "A cell that has a nucleus. Plant cells and animal cells are eukaryotic.",
+      "explain": "A cell that has a nucleus. Plant cells and animal cells are eukaryotic.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-glucose",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: glucose",
+      "answer": "The sugar made by photosynthesis and broken down in cellular respiration. Its formula is C6H12O6.",
+      "accepted_alternates": [],
+      "explanation": "The sugar made by photosynthesis and broken down in cellular respiration. Its formula is C6H12O6.",
+      "explain": "The sugar made by photosynthesis and broken down in cellular respiration. Its formula is C6H12O6.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-grow",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: grow",
+      "answer": "To increase in size.",
+      "accepted_alternates": [],
+      "explanation": "To increase in size.",
+      "explain": "To increase in size.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-heterotroph",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: heterotroph",
+      "answer": "An organism that gets food by eating other organisms. Animals are heterotrophs.",
+      "accepted_alternates": [],
+      "explanation": "An organism that gets food by eating other organisms. Animals are heterotrophs.",
+      "explain": "An organism that gets food by eating other organisms. Animals are heterotrophs.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-large-central-vacuole",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: large central vacuole",
+      "answer": "The big storage sac in a plant cell. It holds water and helps the cell keep its shape.",
+      "accepted_alternates": [],
+      "explanation": "The big storage sac in a plant cell. It holds water and helps the cell keep its shape.",
+      "explain": "The big storage sac in a plant cell. It holds water and helps the cell keep its shape.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-mitochondria",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: mitochondria",
+      "answer": "Organelles where cellular respiration happens. Plant cells and animal cells both have them.",
+      "accepted_alternates": [],
+      "explanation": "Organelles where cellular respiration happens. Plant cells and animal cells both have them.",
+      "explain": "Organelles where cellular respiration happens. Plant cells and animal cells both have them.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-multicellular",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: multicellular",
+      "answer": "Made of many cells.",
+      "accepted_alternates": [],
+      "explanation": "Made of many cells.",
+      "explain": "Made of many cells.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-mutualism",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: mutualism",
+      "answer": "A symbiosis in which both organisms benefit.",
+      "accepted_alternates": [],
+      "explanation": "A symbiosis in which both organisms benefit.",
+      "explain": "A symbiosis in which both organisms benefit.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-nucleus",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: nucleus",
+      "answer": "The organelle that holds the DNA and directs a eukaryotic cell.",
+      "accepted_alternates": [],
+      "explanation": "The organelle that holds the DNA and directs a eukaryotic cell.",
+      "explain": "The organelle that holds the DNA and directs a eukaryotic cell.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-organ",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: organ",
+      "answer": "A structure made of different tissues working together, such as a leaf or a heart.",
+      "accepted_alternates": [],
+      "explanation": "A structure made of different tissues working together, such as a leaf or a heart.",
+      "explain": "A structure made of different tissues working together, such as a leaf or a heart.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-organ-system",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: organ system",
+      "answer": "A group of organs working together, such as the digestive system.",
+      "accepted_alternates": [],
+      "explanation": "A group of organs working together, such as the digestive system.",
+      "explain": "A group of organs working together, such as the digestive system.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-organelle",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: organelle",
+      "answer": "A structure inside a cell with a specific job, such as the nucleus, a mitochondrion, or a chloroplast.",
+      "accepted_alternates": [],
+      "explanation": "A structure inside a cell with a specific job, such as the nucleus, a mitochondrion, or a chloroplast.",
+      "explain": "A structure inside a cell with a specific job, such as the nucleus, a mitochondrion, or a chloroplast.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-organism",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: organism",
+      "answer": "One complete living thing.",
+      "accepted_alternates": [],
+      "explanation": "One complete living thing.",
+      "explain": "One complete living thing.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-oxygen",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: oxygen",
+      "answer": "The gas photosynthesis releases and cellular respiration uses. Its formula is O2.",
+      "accepted_alternates": [],
+      "explanation": "The gas photosynthesis releases and cellular respiration uses. Its formula is O2.",
+      "explain": "The gas photosynthesis releases and cellular respiration uses. Its formula is O2.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-parasitism",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: parasitism",
+      "answer": "A symbiosis in which one organism benefits and the other is harmed.",
+      "accepted_alternates": [],
+      "explanation": "A symbiosis in which one organism benefits and the other is harmed.",
+      "explain": "A symbiosis in which one organism benefits and the other is harmed.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-photosynthesis",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: photosynthesis",
+      "answer": "The process that uses light energy to make glucose from carbon dioxide and water. It happens in chloroplasts.",
+      "accepted_alternates": [],
+      "explanation": "The process that uses light energy to make glucose from carbon dioxide and water. It happens in chloroplasts.",
+      "explain": "The process that uses light energy to make glucose from carbon dioxide and water. It happens in chloroplasts.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-producer",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: producer",
+      "answer": "An organism that makes its own food. Producers are autotrophs.",
+      "accepted_alternates": [],
+      "explanation": "An organism that makes its own food. Producers are autotrophs.",
+      "explain": "An organism that makes its own food. Producers are autotrophs.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-prokaryotic",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: prokaryotic",
+      "answer": "A cell with no nucleus. Bacteria are prokaryotic.",
+      "accepted_alternates": [],
+      "explanation": "A cell with no nucleus. Bacteria are prokaryotic.",
+      "explain": "A cell with no nucleus. Bacteria are prokaryotic.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-reproduce",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: reproduce",
+      "answer": "To make more organisms of the same kind.",
+      "accepted_alternates": [],
+      "explanation": "To make more organisms of the same kind.",
+      "explain": "To make more organisms of the same kind.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-respiration",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: respiration",
+      "answer": "In this unit, the cell process that releases energy from food. It is cellular respiration, not the same thing as breathing.",
+      "accepted_alternates": [],
+      "explanation": "In this unit, the cell process that releases energy from food. It is cellular respiration, not the same thing as breathing.",
+      "explain": "In this unit, the cell process that releases energy from food. It is cellular respiration, not the same thing as breathing.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-respond",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: respond",
+      "answer": "To react to a stimulus.",
+      "accepted_alternates": [],
+      "explanation": "To react to a stimulus.",
+      "explain": "To react to a stimulus.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-ribosomes",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: ribosomes",
+      "answer": "Tiny structures that build proteins. Every cell has them. A school microscope cannot show them.",
+      "accepted_alternates": [],
+      "explanation": "Tiny structures that build proteins. Every cell has them. A school microscope cannot show them.",
+      "explain": "Tiny structures that build proteins. Every cell has them. A school microscope cannot show them.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-stimulus",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: stimulus",
+      "answer": "A change in the environment, such as light or touch, that a living thing can respond to.",
+      "accepted_alternates": [],
+      "explanation": "A change in the environment, such as light or touch, that a living thing can respond to.",
+      "explain": "A change in the environment, such as light or touch, that a living thing can respond to.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-stomata",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: stomata",
+      "answer": "Tiny openings in a leaf that let carbon dioxide in and let oxygen and water vapor out.",
+      "accepted_alternates": [],
+      "explanation": "Tiny openings in a leaf that let carbon dioxide in and let oxygen and water vapor out.",
+      "explain": "Tiny openings in a leaf that let carbon dioxide in and let oxygen and water vapor out.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-symbiosis",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: symbiosis",
+      "answer": "A close, long-term relationship between two different kinds of organisms.",
+      "accepted_alternates": [],
+      "explanation": "A close, long-term relationship between two different kinds of organisms.",
+      "explain": "A close, long-term relationship between two different kinds of organisms.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-tissue",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: tissue",
+      "answer": "A group of similar cells working together.",
+      "accepted_alternates": [],
+      "explanation": "A group of similar cells working together.",
+      "explain": "A group of similar cells working together.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-unicellular",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: unicellular",
+      "answer": "Made of one cell.",
+      "accepted_alternates": [],
+      "explanation": "Made of one cell.",
+      "explain": "Made of one cell.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "id": "sci-v-vacuole",
+      "type": "vocab",
+      "emphasis": "vocab",
+      "prompt": "Define: vacuole",
+      "answer": "A storage sac in a cell. Plant cells have one large central vacuole.",
+      "accepted_alternates": [],
+      "explanation": "A storage sac in a cell. Plant cells have one large central vacuole.",
+      "explain": "A storage sac in a cell. Plant cells have one large central vacuole.",
+      "hint": "Use the class meaning of the word, not an example by itself.",
+      "source": "Vocabulary list on the 7 Biological Processes expectations sheet. The definition is standard 7th grade life science for that word.",
+      "on_test": true
+    },
+    {
+      "accepted_alternates": [],
+      "on_test": true,
+      "explain": "The starred section is Cellular Respiration and Photosynthesis. Those are the two processes to know first.",
+      "id": "sci-s-names",
+      "type": "multiple_choice",
+      "emphasis": "star",
+      "prompt": "Which two processes is this unit mainly about?",
+      "answer": "Photosynthesis and cellular respiration",
+      "explanation": "The starred section is Cellular Respiration and Photosynthesis. Those are the two processes to know first.",
+      "hint": "The title of the starred section names both processes.",
+      "source": "Expectations sheet, starred: Biological Processes: Cellular Respiration & Photosynthesis.",
+      "choices": [
+        "Photosynthesis and cellular respiration",
+        "Symbiosis and reproduction",
+        "Digestion and circulation",
+        "Mitosis and meiosis"
+      ]
+    },
+    {
+      "accepted_alternates": [
+        "Photosynthesis makes food from light. Cellular respiration releases energy from food as ATP."
+      ],
+      "on_test": true,
+      "explain": "Photosynthesis builds glucose. Cellular respiration breaks glucose down to release usable energy.",
+      "id": "sci-s-purpose",
+      "type": "short_answer",
+      "emphasis": "star",
+      "prompt": "What is the purpose of photosynthesis, and what is the purpose of cellular respiration?",
+      "answer": "Photosynthesis stores light energy in glucose, a food. Cellular respiration releases that energy so the cell can use it as ATP.",
+      "explanation": "Photosynthesis builds glucose. Cellular respiration breaks glucose down to release usable energy.",
+      "hint": "One process stores energy in food. The other releases energy from food.",
+      "source": "Expectations sheet, starred: purpose of each process. Standard 7th grade description of the two processes."
+    },
+    {
+      "accepted_alternates": [],
+      "on_test": true,
+      "explain": "Chloroplasts are the photosynthesis organelles. Mitochondria are the cellular respiration organelles.",
+      "id": "sci-s-where",
+      "type": "multiple_choice",
+      "emphasis": "star",
+      "prompt": "Where does photosynthesis happen, and where does cellular respiration happen?",
+      "answer": "Photosynthesis in chloroplasts, cellular respiration in mitochondria",
+      "explanation": "Chloroplasts are the photosynthesis organelles. Mitochondria are the cellular respiration organelles.",
+      "hint": "Each process has its own organelle. One is green. One is in both plant and animal cells.",
+      "source": "Expectations sheet, starred: where the processes take place, and which organelles are involved.",
+      "choices": [
+        "Photosynthesis in chloroplasts, cellular respiration in mitochondria",
+        "Both processes in the nucleus",
+        "Photosynthesis in mitochondria, cellular respiration in chloroplasts",
+        "Both processes in the cell wall"
+      ]
+    },
+    {
+      "accepted_alternates": [
+        "glucose",
+        "C6H12O6 (glucose)",
+        "sugar"
+      ],
+      "on_test": true,
+      "explain": "Photosynthesis uses six carbon dioxide, six water, and light energy to make glucose and six oxygen.",
+      "id": "sci-s-eq-photo",
+      "type": "fill_blank",
+      "emphasis": "star",
+      "prompt": "Finish the photosynthesis equation: 6CO2 + 6H2O + light energy → ______ + 6O2.",
+      "answer": "C6H12O6",
+      "explanation": "Photosynthesis uses six carbon dioxide, six water, and light energy to make glucose and six oxygen.",
+      "hint": "The missing product is the sugar, not the gas.",
+      "source": "Equations set for this unit: 6CO2 + 6H2O + light energy → C6H12O6 + 6O2."
+    },
+    {
+      "accepted_alternates": [
+        "ATP energy",
+        "energy",
+        "ATP energy (usable energy)"
+      ],
+      "on_test": true,
+      "explain": "Cellular respiration uses glucose and oxygen and releases carbon dioxide, water, and ATP.",
+      "id": "sci-s-eq-resp",
+      "type": "fill_blank",
+      "emphasis": "star",
+      "prompt": "Finish the cellular respiration equation: C6H12O6 + 6O2 → 6CO2 + 6H2O + ______.",
+      "answer": "ATP",
+      "explanation": "Cellular respiration uses glucose and oxygen and releases carbon dioxide, water, and ATP.",
+      "hint": "The missing product is the usable energy molecule, not another gas.",
+      "source": "Equations set for this unit: C6H12O6 + 6O2 → 6CO2 + 6H2O + ATP energy."
+    },
+    {
+      "accepted_alternates": [
+        "CO2 comes in through stomata, water comes from the roots, light is absorbed by chlorophyll, glucose is food for the plant, and oxygen is released."
+      ],
+      "on_test": true,
+      "explain": "Stomata let gases in and out of the leaf. Roots supply water. The sugar is the plant’s food.",
+      "id": "sci-s-materials",
+      "type": "short_answer",
+      "emphasis": "star",
+      "prompt": "Where do the materials for photosynthesis come from, and where do the products go?",
+      "answer": "Carbon dioxide enters the leaf through stomata. Water comes up from the roots. Chlorophyll absorbs light. Glucose stays in the plant as food, and oxygen leaves through the stomata.",
+      "explanation": "Stomata let gases in and out of the leaf. Roots supply water. The sugar is the plant’s food.",
+      "hint": "Think about the leaf openings, the roots, and what happens to the sugar and the gas that is made.",
+      "source": "Expectations sheet, starred: where materials come from and where they go. Standard plant structure for stomata and roots."
+    },
+    {
+      "accepted_alternates": [
+        "They form a cycle. Photosynthesis stores energy in glucose, and respiration releases that energy as ATP."
+      ],
+      "on_test": true,
+      "explain": "Glucose and oxygen move from photosynthesis to respiration. Carbon dioxide and water move back the other way.",
+      "id": "sci-s-connect",
+      "type": "short_answer",
+      "emphasis": "star",
+      "prompt": "How do photosynthesis and cellular respiration connect?",
+      "answer": "The products of one are the reactants of the other. Photosynthesis makes glucose and oxygen. Cellular respiration uses glucose and oxygen and returns carbon dioxide and water.",
+      "explanation": "Glucose and oxygen move from photosynthesis to respiration. Carbon dioxide and water move back the other way.",
+      "hint": "Look at what one process makes and what the other one uses.",
+      "source": "Expectations sheet, starred: how the processes connect."
+    },
+    {
+      "accepted_alternates": [],
+      "on_test": true,
+      "explain": "Chloroplasts hold chlorophyll and make glucose. Mitochondria release energy from glucose as ATP.",
+      "id": "sci-s-organelles",
+      "type": "multiple_choice",
+      "emphasis": "star",
+      "prompt": "Which organelles do photosynthesis and cellular respiration?",
+      "answer": "Chloroplasts do photosynthesis. Mitochondria do cellular respiration.",
+      "explanation": "Chloroplasts hold chlorophyll and make glucose. Mitochondria release energy from glucose as ATP.",
+      "hint": "One organelle is only in plants and other photosynthesizers. The other is in plant cells and animal cells.",
+      "source": "Expectations sheet, starred: what organelles are involved.",
+      "choices": [
+        "Chloroplasts do photosynthesis. Mitochondria do cellular respiration.",
+        "The nucleus does both.",
+        "Ribosomes do photosynthesis. The cell wall does respiration.",
+        "The large central vacuole does both."
+      ]
+    },
+    {
+      "accepted_alternates": [],
+      "on_test": true,
+      "explain": "Autotrophs make food by photosynthesis. Every organism, including plants, uses cellular respiration to release energy from food.",
+      "id": "sci-s-who",
+      "type": "multiple_choice",
+      "emphasis": "star",
+      "prompt": "Which organisms do each process?",
+      "answer": "Photosynthesis: plants and other autotrophs. Cellular respiration: all organisms, including plants.",
+      "explanation": "Autotrophs make food by photosynthesis. Every organism, including plants, uses cellular respiration to release energy from food.",
+      "hint": "Plants do not stop after they make food. They also need to release that energy.",
+      "source": "Expectations sheet, starred: what organisms are involved with each process.",
+      "choices": [
+        "Photosynthesis: plants and other autotrophs. Cellular respiration: all organisms, including plants.",
+        "Only animals do both.",
+        "Only plants do cellular respiration.",
+        "Photosynthesis happens in every animal cell."
+      ]
+    },
+    {
+      "accepted_alternates": [
+        "Photosynthesis takes CO2 in. Respiration puts CO2 back out."
+      ],
+      "on_test": true,
+      "explain": "Carbon absorption in this unit means plants taking CO2 out of the air. Respiration returns CO2.",
+      "id": "sci-s-carbon",
+      "type": "short_answer",
+      "emphasis": "star",
+      "prompt": "How do these processes affect carbon absorption?",
+      "answer": "Photosynthesis absorbs carbon dioxide from the air and builds it into glucose. Cellular respiration releases carbon dioxide back into the air.",
+      "explanation": "Carbon absorption in this unit means plants taking CO2 out of the air. Respiration returns CO2.",
+      "hint": "One process pulls carbon dioxide in. The other lets it back out.",
+      "source": "Expectations sheet, starred: how the processes affect the amount of carbon absorption. Vocabulary: carbon absorption, carbon dioxide."
+    },
+    {
+      "accepted_alternates": [
+        "More photosynthesis and CO2 uptake in the spring and summer growing season, and less in fall and winter."
+      ],
+      "on_test": true,
+      "explain": "Carbon absorption follows the growing season because photosynthesis is what takes CO2 out of the air.",
+      "id": "sci-s-year",
+      "type": "short_answer",
+      "emphasis": "star",
+      "prompt": "How and why does carbon absorption change throughout the year?",
+      "answer": "In spring and summer, plants grow and photosynthesize more, so they take in more carbon dioxide. In fall and winter, growth slows and many plants lose leaves, so photosynthesis and carbon dioxide uptake drop.",
+      "explanation": "Carbon absorption follows the growing season because photosynthesis is what takes CO2 out of the air.",
+      "hint": "Think about when plants have the most leaves and are growing fastest.",
+      "source": "Expectations sheet, starred: how and why carbon absorption changes throughout the year. Seasonal meaning set for this unit: more photosynthesis and CO2 uptake in spring and summer, less in fall and winter."
+    },
+    {
+      "accepted_alternates": [],
+      "on_test": true,
+      "explain": "The sheet asks for four characteristics all cells have but does not name them. In 7th grade life science, all cells have a cell membrane, cytoplasm, DNA, and ribosomes. A nucleus, chloroplast, and cell wall are not in every cell.",
+      "id": "sci-s-four",
+      "type": "multiple_choice",
+      "emphasis": "star",
+      "prompt": "Which four structures or materials do all cells have?",
+      "answer": "Cell membrane, cytoplasm, DNA, and ribosomes",
+      "explanation": "The sheet asks for four characteristics all cells have but does not name them. In 7th grade life science, all cells have a cell membrane, cytoplasm, DNA, and ribosomes. A nucleus, chloroplast, and cell wall are not in every cell.",
+      "hint": "Skip parts that only plants have, and skip the nucleus, because bacteria do not have one.",
+      "source": "Expectations sheet, starred: four characteristics that all cells have. The four names are the standard middle-school set; the sheet does not list them.",
+      "choices": [
+        "Cell membrane, cytoplasm, DNA, and ribosomes",
+        "Cell wall, chloroplast, large central vacuole, and nucleus",
+        "Mitochondria, chloroplast, nucleus, and cell wall",
+        "Stomata, chlorophyll, glucose, and oxygen"
+      ]
+    },
+    {
+      "accepted_alternates": [],
+      "on_test": true,
+      "explain": "Chloroplasts are for photosynthesis, so they are in plant cells, not animal cells. Mitochondria are for cellular respiration, so both plant and animal cells have them.",
+      "id": "sci-s-find",
+      "type": "multiple_choice",
+      "emphasis": "star",
+      "prompt": "Where would you find chloroplasts, and where would you find mitochondria?",
+      "answer": "Chloroplasts in plant cells. Mitochondria in plant cells and animal cells.",
+      "explanation": "Chloroplasts are for photosynthesis, so they are in plant cells, not animal cells. Mitochondria are for cellular respiration, so both plant and animal cells have them.",
+      "hint": "One of these organelles is only in cells that photosynthesize.",
+      "source": "Expectations sheet, starred: where you would find the organelles in different types of cells.",
+      "choices": [
+        "Chloroplasts in plant cells. Mitochondria in plant cells and animal cells.",
+        "Both only in animal cells.",
+        "Chloroplasts in every cell. Mitochondria only in plants.",
+        "Both only in prokaryotic cells."
+      ]
+    },
+    {
+      "accepted_alternates": [
+        "Both are eukaryotic cells with a membrane, nucleus, cytoplasm, mitochondria, and ribosomes. Only plant cells have a cell wall, chloroplasts, and a large central vacuole."
+      ],
+      "on_test": true,
+      "explain": "The shared parts are the ones both kinds of eukaryotic cells use. The plant-only parts are the wall, chloroplasts, and the large central vacuole.",
+      "id": "sci-s-compare",
+      "type": "short_answer",
+      "emphasis": "star",
+      "prompt": "What do plant and animal cells have in common, and what is different?",
+      "answer": "Both have a cell membrane, cytoplasm, a nucleus with DNA, mitochondria, and ribosomes. Plant cells also have a cell wall, chloroplasts, and a large central vacuole. Animal cells do not.",
+      "explanation": "The shared parts are the ones both kinds of eukaryotic cells use. The plant-only parts are the wall, chloroplasts, and the large central vacuole.",
+      "hint": "Start with the parts both cells use for energy and instructions. Then add the three parts only plants have.",
+      "source": "Expectations sheet, starred: differences and similarities between plant and animal cells."
+    },
+    {
+      "accepted_alternates": [],
+      "on_test": true,
+      "explain": "A plant cell has a cell wall, a cell membrane, a nucleus, chloroplasts, a large central vacuole, mitochondria, and cytoplasm.",
+      "id": "sci-d-plant",
+      "type": "diagram",
+      "emphasis": "star",
+      "prompt": "Label this plant cell.",
+      "answer": "cell wall, cell membrane, nucleus, chloroplast, large central vacuole, mitochondrion, cytoplasm",
+      "explanation": "A plant cell has a cell wall, a cell membrane, a nucleus, chloroplasts, a large central vacuole, mitochondria, and cytoplasm.",
+      "hint": "The stiff outer layer is not the thin membrane just inside it. The green organelle is only in plant cells.",
+      "source": "Expectations sheet, starred sketch-and-label items, drawn as a label-the-diagram check.",
+      "choices": [
+        "cell wall",
+        "cell membrane",
+        "nucleus",
+        "chloroplast",
+        "large central vacuole",
+        "mitochondrion",
+        "cytoplasm"
+      ],
+      "diagram": "plant",
+      "slots": [
+        {
+          "answer": "cell wall",
+          "x": 50,
+          "y": 8
+        },
+        {
+          "answer": "cell membrane",
+          "x": 50,
+          "y": 20
+        },
+        {
+          "answer": "nucleus",
+          "x": 28,
+          "y": 40
+        },
+        {
+          "answer": "chloroplast",
+          "x": 74,
+          "y": 36
+        },
+        {
+          "answer": "large central vacuole",
+          "x": 52,
+          "y": 56
+        },
+        {
+          "answer": "mitochondrion",
+          "x": 28,
+          "y": 74
+        },
+        {
+          "answer": "cytoplasm",
+          "x": 74,
+          "y": 76
+        }
+      ]
+    },
+    {
+      "accepted_alternates": [],
+      "on_test": true,
+      "explain": "An animal cell has a cell membrane, cytoplasm, a nucleus, and mitochondria. It has no cell wall, no chloroplasts, and no large central vacuole.",
+      "id": "sci-d-animal",
+      "type": "diagram",
+      "emphasis": "star",
+      "prompt": "Label this animal cell.",
+      "answer": "cell membrane, nucleus, mitochondrion, cytoplasm",
+      "explanation": "An animal cell has a cell membrane, cytoplasm, a nucleus, and mitochondria. It has no cell wall, no chloroplasts, and no large central vacuole.",
+      "hint": "There is no stiff outer wall and no green organelle on this cell.",
+      "source": "Expectations sheet, starred sketch-and-label items, drawn as a label-the-diagram check.",
+      "choices": [
+        "cell membrane",
+        "nucleus",
+        "mitochondrion",
+        "cytoplasm"
+      ],
+      "diagram": "animal",
+      "slots": [
+        {
+          "answer": "cell membrane",
+          "x": 50,
+          "y": 12
+        },
+        {
+          "answer": "nucleus",
+          "x": 40,
+          "y": 42
+        },
+        {
+          "answer": "mitochondrion",
+          "x": 68,
+          "y": 64
+        },
+        {
+          "answer": "cytoplasm",
+          "x": 30,
+          "y": 72
+        }
+      ]
+    },
+    {
+      "accepted_alternates": [],
+      "on_test": true,
+      "explain": "Photosynthesis takes in light energy, carbon dioxide, and water and makes glucose and oxygen. Cellular respiration uses the glucose and oxygen and releases ATP.",
+      "id": "sci-d-cycle",
+      "type": "diagram",
+      "emphasis": "star",
+      "prompt": "Label the materials on the photosynthesis and respiration cycle.",
+      "answer": "light energy, carbon dioxide, water, glucose, oxygen, ATP",
+      "explanation": "Photosynthesis takes in light energy, carbon dioxide, and water and makes glucose and oxygen. Cellular respiration uses the glucose and oxygen and releases ATP.",
+      "hint": "Light, carbon dioxide, and water go into photosynthesis. The sugar and the gas it makes go into respiration. Respiration’s energy product is the last label.",
+      "source": "Expectations sheet, starred sketch-and-label items, drawn as a label-the-diagram check.",
+      "choices": [
+        "light energy",
+        "carbon dioxide",
+        "water",
+        "glucose",
+        "oxygen",
+        "ATP"
+      ],
+      "diagram": "cycle",
+      "slots": [
+        {
+          "answer": "light energy",
+          "x": 22,
+          "y": 14
+        },
+        {
+          "answer": "carbon dioxide",
+          "x": 18,
+          "y": 36
+        },
+        {
+          "answer": "water",
+          "x": 18,
+          "y": 58
+        },
+        {
+          "answer": "glucose",
+          "x": 50,
+          "y": 34
+        },
+        {
+          "answer": "oxygen",
+          "x": 50,
+          "y": 62
+        },
+        {
+          "answer": "ATP",
+          "x": 84,
+          "y": 28
+        }
+      ]
+    },
+    {
+      "accepted_alternates": [],
+      "on_test": true,
+      "explain": "A cell is simplest. Similar cells make a tissue. Tissues make an organ. Organs make an organ system. The organism is the whole living thing.",
+      "id": "sci-c-order",
+      "type": "ordering",
+      "emphasis": "check",
+      "prompt": "Put the five levels of biological organization in order from simplest to most complex.",
+      "answer": "cell, tissue, organ, organ system, organism",
+      "explanation": "A cell is simplest. Similar cells make a tissue. Tissues make an organ. Organs make an organ system. The organism is the whole living thing.",
+      "hint": "Start with one cell. End with the whole living thing.",
+      "source": "Expectations sheet, checkbox: five levels of biological organization (cell, tissue, organ, organ system, organism).",
+      "choices": [
+        "cell",
+        "tissue",
+        "organ",
+        "organ system",
+        "organism"
+      ]
+    },
+    {
+      "accepted_alternates": [],
+      "on_test": true,
+      "explain": "The cell is the basic unit of life and the first of the five levels.",
+      "id": "sci-c-simple",
+      "type": "multiple_choice",
+      "emphasis": "check",
+      "prompt": "Which level of biological organization is the simplest?",
+      "answer": "cell",
+      "explanation": "The cell is the basic unit of life and the first of the five levels.",
+      "hint": "It is the level every tissue is made of.",
+      "source": "Expectations sheet, checkbox: which level is simplest?",
+      "choices": [
+        "cell",
+        "tissue",
+        "organ",
+        "organism"
+      ]
+    },
+    {
+      "accepted_alternates": [
+        "They are all parts of a living thing, built from the level below. A cell is simplest and an organism is the most complex."
+      ],
+      "on_test": true,
+      "explain": "Alike: each level builds the next and serves the organism. Different: each step includes more parts.",
+      "id": "sci-c-alike",
+      "type": "short_answer",
+      "emphasis": "check",
+      "prompt": "How are the five levels alike, and how are they different?",
+      "answer": "Each level is made of the level below it and does a job for the living thing. They differ in complexity: a cell is simplest, and an organism is the whole body.",
+      "explanation": "Alike: each level builds the next and serves the organism. Different: each step includes more parts.",
+      "hint": "Say what they share, then say which end is simplest.",
+      "source": "Expectations sheet, checkbox: compare and contrast how the levels are alike and different."
+    },
+    {
+      "accepted_alternates": [],
+      "on_test": true,
+      "explain": "A leaf is a plant organ made of tissues. A heart is an animal organ. One muscle cell is only a cell, and the whole dog is an organism.",
+      "id": "sci-c-organ-ex",
+      "type": "multiple_choice",
+      "emphasis": "check",
+      "prompt": "Which example is an organ?",
+      "answer": "A leaf",
+      "explanation": "A leaf is a plant organ made of tissues. A heart is an animal organ. One muscle cell is only a cell, and the whole dog is an organism.",
+      "hint": "An organ is tissues working together, not a single cell and not the whole body.",
+      "source": "Expectations sheet, checkbox: identify and give examples of each level.",
+      "choices": [
+        "A leaf",
+        "One muscle cell",
+        "A whole dog",
+        "A single water molecule"
+      ]
+    },
+    {
+      "accepted_alternates": [
+        "Made of cells, uses energy, grows and develops, responds to stimuli, and reproduces."
+      ],
+      "on_test": true,
+      "explain": "The sheet asks for five criteria but does not name them. These five match the living-thing words on the vocab list: cell, grow, develop, respond, stimulus, and reproduce, plus the need for energy.",
+      "id": "sci-c-criteria",
+      "type": "short_answer",
+      "emphasis": "check",
+      "prompt": "What five criteria does this class use for something to be considered biotic?",
+      "answer": "It is made of one or more cells, it uses energy, it grows and develops, it responds to stimuli, and it reproduces.",
+      "explanation": "The sheet asks for five criteria but does not name them. These five match the living-thing words on the vocab list: cell, grow, develop, respond, stimulus, and reproduce, plus the need for energy.",
+      "hint": "Use the living-thing words from the vocab list: cells, energy, growth, a response, and making more of its kind.",
+      "source": "Expectations sheet, checkbox: five criteria to be considered biotic. The five names are not printed on the sheet."
+    },
+    {
+      "accepted_alternates": [],
+      "on_test": true,
+      "explain": "A tree is living. Sunlight, a rock, and water are abiotic.",
+      "id": "sci-c-biotic",
+      "type": "multiple_choice",
+      "emphasis": "check",
+      "prompt": "Which of these is biotic?",
+      "answer": "A tree",
+      "explanation": "A tree is living. Sunlight, a rock, and water are abiotic.",
+      "hint": "Biotic means living or from a living thing.",
+      "source": "Expectations sheet, checkbox: identify examples of biotic. Vocabulary: biotic and abiotic.",
+      "choices": [
+        "A tree",
+        "Sunlight",
+        "A rock",
+        "Water"
+      ]
+    },
+    {
+      "accepted_alternates": [],
+      "on_test": true,
+      "explain": "A rock is nonliving. A bird, a mushroom, and a fallen leaf came from living things, so they are biotic.",
+      "id": "sci-c-abiotic",
+      "type": "multiple_choice",
+      "emphasis": "check",
+      "prompt": "Which of these is abiotic?",
+      "answer": "A rock",
+      "explanation": "A rock is nonliving. A bird, a mushroom, and a fallen leaf came from living things, so they are biotic.",
+      "hint": "Abiotic means nonliving, and not made by a living thing.",
+      "source": "Expectations sheet, checkbox: identify examples. Vocabulary: abiotic.",
+      "choices": [
+        "A rock",
+        "A bird",
+        "A mushroom",
+        "A fallen leaf"
+      ]
+    },
+    {
+      "accepted_alternates": [
+        "A close relationship between two different species that lasts over time."
+      ],
+      "on_test": true,
+      "explain": "Symbiosis is not just two organisms in the same place. They live in a close relationship over time.",
+      "id": "sci-c-sym-def",
+      "type": "short_answer",
+      "emphasis": "check",
+      "prompt": "What is symbiosis?",
+      "answer": "A close, long-term relationship between two different kinds of organisms.",
+      "explanation": "Symbiosis is not just two organisms in the same place. They live in a close relationship over time.",
+      "hint": "It takes two different kinds of organisms, and the relationship lasts.",
+      "source": "Expectations sheet, checkbox: What is symbiosis? Vocabulary: symbiosis."
+    },
+    {
+      "accepted_alternates": [],
+      "on_test": true,
+      "explain": "Hunting is predation, a one-time feeding, not a close long-term partnership. Mutualism, commensalism, and parasitism are the three kinds of symbiosis on the vocab list.",
+      "id": "sci-c-sym-not",
+      "type": "multiple_choice",
+      "emphasis": "check",
+      "prompt": "Which of these is not symbiosis?",
+      "answer": "A lion hunting and eating a zebra",
+      "explanation": "Hunting is predation, a one-time feeding, not a close long-term partnership. Mutualism, commensalism, and parasitism are the three kinds of symbiosis on the vocab list.",
+      "hint": "Symbiosis is a lasting partnership, not one animal eating another and leaving.",
+      "source": "Expectations sheet, checkbox: What is not symbiosis?",
+      "choices": [
+        "A lion hunting and eating a zebra",
+        "A bee pollinating a flower it feeds from",
+        "A tick feeding on a dog",
+        "A barnacle riding on a whale"
+      ]
+    },
+    {
+      "accepted_alternates": [],
+      "on_test": true,
+      "explain": "Both organisms benefit, so it is mutualism. Parasitism harms one partner. Commensalism helps only one and does not harm the other.",
+      "id": "sci-c-sym-type",
+      "type": "multiple_choice",
+      "emphasis": "check",
+      "prompt": "A bee gets food from a flower, and the flower gets pollinated. What kind of symbiosis is that?",
+      "answer": "Mutualism",
+      "explanation": "Both organisms benefit, so it is mutualism. Parasitism harms one partner. Commensalism helps only one and does not harm the other.",
+      "hint": "Count who benefits. Here both do.",
+      "source": "Vocabulary: mutualism, commensalism, parasitism. The bee and flower example is a standard illustration, not printed on the sheet.",
+      "choices": [
+        "Mutualism",
+        "Commensalism",
+        "Parasitism",
+        "Predation"
+      ]
+    },
+    {
+      "accepted_alternates": [
+        "Partners can share food made by photosynthesis, and both organisms still use cellular respiration for ATP."
+      ],
+      "on_test": true,
+      "explain": "Photosynthesis makes the food. Cellular respiration releases the energy. A symbiotic partnership can depend on that food.",
+      "id": "sci-c-sym-link",
+      "type": "short_answer",
+      "emphasis": "check",
+      "prompt": "How can symbiosis connect to photosynthesis and cellular respiration?",
+      "answer": "A flower makes sugar by photosynthesis, and a bee eats some of that food. Both the flower and the bee still use cellular respiration to release energy from food as ATP.",
+      "explanation": "Photosynthesis makes the food. Cellular respiration releases the energy. A symbiotic partnership can depend on that food.",
+      "hint": "One partner may make the sugar. Both still need to release energy from food.",
+      "source": "Expectations sheet, checkbox: connection between cellular respiration and photosynthesis, in the symbiosis section."
+    },
+    {
+      "accepted_alternates": [
+        "Boxy green cells with a cell wall and chloroplasts. You cannot see ribosomes."
+      ],
+      "on_test": true,
+      "explain": "A light microscope shows the wall, the green chloroplasts, and sometimes the vacuole or a stained nucleus. It does not show ribosomes.",
+      "id": "sci-c-scope-look",
+      "type": "short_answer",
+      "emphasis": "check",
+      "prompt": "What do plant cells look like under a school microscope?",
+      "answer": "They look like small boxes or rectangles, often green, with a visible cell wall. Chloroplasts may show as green spots. A large vacuole can show as a clear space. Ribosomes and DNA strands are too small to see.",
+      "explanation": "A light microscope shows the wall, the green chloroplasts, and sometimes the vacuole or a stained nucleus. It does not show ribosomes.",
+      "hint": "Think about the shape of a plant cell and the green organelles.",
+      "source": "Expectations sheet, checkbox: What do plant cells look like under a microscope?"
+    },
+    {
+      "accepted_alternates": [],
+      "on_test": true,
+      "explain": "The wall and chloroplasts are large enough to see. Ribosomes and individual DNA strands are not.",
+      "id": "sci-c-scope-see",
+      "type": "multiple_choice",
+      "emphasis": "check",
+      "prompt": "Which plant cell parts can you see with a school light microscope?",
+      "answer": "Cell wall and chloroplasts",
+      "explanation": "The wall and chloroplasts are large enough to see. Ribosomes and individual DNA strands are not.",
+      "hint": "Choose the large parts, not the ones that build proteins.",
+      "source": "Expectations sheet, checkbox: What parts of a plant cell can you see under a microscope?",
+      "choices": [
+        "Cell wall and chloroplasts",
+        "Ribosomes and DNA strands",
+        "Individual protein molecules",
+        "Electrons"
+      ]
+    },
+    {
+      "accepted_alternates": [
+        "Start on low power, center it, switch objectives, and focus with the fine knob."
+      ],
+      "on_test": true,
+      "explain": "The fine focus makes small movements. The coarse focus is for low power because it moves the lens a lot.",
+      "id": "sci-c-scope-power",
+      "type": "short_answer",
+      "emphasis": "check",
+      "prompt": "How do you go to higher power on a microscope?",
+      "answer": "Focus on low power first and center the specimen. Switch to the higher objective. Then use the fine focus knob, not the coarse knob, so the lens does not hit the slide.",
+      "explanation": "The fine focus makes small movements. The coarse focus is for low power because it moves the lens a lot.",
+      "hint": "Do not start on the highest lens, and do not use the large focus knob once you are on high power.",
+      "source": "Expectations sheet, checkbox: How to use a microscope to go to higher power. These are the usual school steps. The sheet does not list them."
+    },
+    {
+      "accepted_alternates": [],
+      "on_test": true,
+      "explain": "The fine focus sharpens the image with a small movement. The coarse focus moves the stage or lens a lot and is for low power. The stage holds the slide. The diaphragm controls light.",
+      "id": "sci-c-scope-part",
+      "type": "multiple_choice",
+      "emphasis": "check",
+      "prompt": "What is the job of the fine focus knob?",
+      "answer": "It makes small focus changes, used on high power.",
+      "explanation": "The fine focus sharpens the image with a small movement. The coarse focus moves the stage or lens a lot and is for low power. The stage holds the slide. The diaphragm controls light.",
+      "hint": "High power needs the knob that moves only a little.",
+      "source": "Expectations sheet, checkbox: form and function of microscope parts. The sheet does not name the parts. These are the usual school parts.",
+      "choices": [
+        "It makes small focus changes, used on high power.",
+        "It holds the slide on the stage.",
+        "It is the lens you look through.",
+        "It switches the light off."
+      ]
+    },
+    {
+      "accepted_alternates": [
+        "Photosynthesis makes food and stores light energy in glucose. Cellular respiration releases that energy as ATP."
+      ],
+      "on_test": true,
+      "explain": "Purpose is the starred question. Photosynthesis stores energy in glucose. Respiration releases it as ATP.",
+      "id": "sci-w-1",
+      "type": "short_answer",
+      "emphasis": "star",
+      "prompt": "What are photosynthesis and cellular respiration, and what is the purpose of each?",
+      "answer": "Photosynthesis is how plants and other autotrophs make glucose from carbon dioxide and water, using light energy. Its purpose is to store energy in food and release oxygen. Cellular respiration is how cells break glucose down with oxygen. Its purpose is to release that energy as ATP, which the cell can use.",
+      "explanation": "Purpose is the starred question. Photosynthesis stores energy in glucose. Respiration releases it as ATP.",
+      "hint": "Name both processes, then say what each one is for.",
+      "source": "Expectations sheet, starred: What are the following processes? What is the purpose of each process?"
+    },
+    {
+      "accepted_alternates": [
+        "Chloroplasts and autotrophs for photosynthesis. Mitochondria and all organisms for cellular respiration."
+      ],
+      "on_test": true,
+      "explain": "Place, organelle, and organism are three starred questions. Plants do both processes.",
+      "id": "sci-w-2",
+      "type": "short_answer",
+      "emphasis": "star",
+      "prompt": "Where does each process happen, which organelles do the work, and which organisms do each one?",
+      "answer": "Photosynthesis happens in chloroplasts. Plants and other autotrophs do it. Cellular respiration happens in mitochondria. All organisms do it, including plants.",
+      "explanation": "Place, organelle, and organism are three starred questions. Plants do both processes.",
+      "hint": "Pair each process with one organelle and say who does it.",
+      "source": "Expectations sheet, starred: where the processes take place, organelles, and organisms."
+    },
+    {
+      "accepted_alternates": [
+        "6CO2 + 6H2O + light → C6H12O6 + 6O2 in chloroplasts. C6H12O6 + 6O2 → 6CO2 + 6H2O + ATP in mitochondria."
+      ],
+      "on_test": true,
+      "explain": "The equations for this unit are the ones above. Stomata and roots are how the gases and water move in a plant.",
+      "id": "sci-w-3",
+      "type": "short_answer",
+      "emphasis": "star",
+      "prompt": "Write both chemical equations and say where the materials come from or go.",
+      "answer": "Photosynthesis is 6CO2 + 6H2O + light energy → C6H12O6 + 6O2. Carbon dioxide enters through stomata, water comes from the roots, and chlorophyll absorbs the light. Glucose stays as food and oxygen leaves the leaf. Cellular respiration is C6H12O6 + 6O2 → 6CO2 + 6H2O + ATP. The cell uses the ATP, and carbon dioxide and water are released.",
+      "explanation": "The equations for this unit are the ones above. Stomata and roots are how the gases and water move in a plant.",
+      "hint": "Write the sugar on the right of the photosynthesis equation and ATP on the right of the respiration equation.",
+      "source": "Equations set for this unit, and the starred question about where materials come from or go."
+    },
+    {
+      "accepted_alternates": [
+        "The products of one are the reactants of the other. Energy stored in glucose is released as ATP."
+      ],
+      "on_test": true,
+      "explain": "The connection is a cycle of materials and a handoff of energy from sunlight to ATP.",
+      "id": "sci-w-4",
+      "type": "short_answer",
+      "emphasis": "star",
+      "prompt": "How do photosynthesis and cellular respiration connect?",
+      "answer": "They form a cycle. Photosynthesis makes glucose and oxygen. Cellular respiration uses that glucose and oxygen and returns carbon dioxide and water. Photosynthesis stores light energy in glucose, and respiration releases it as ATP.",
+      "explanation": "The connection is a cycle of materials and a handoff of energy from sunlight to ATP.",
+      "hint": "Say which products become the other process’s ingredients.",
+      "source": "Expectations sheet, starred: How do the processes connect?"
+    },
+    {
+      "accepted_alternates": [
+        "More photosynthesis and CO2 uptake in the spring and summer growing season, and less in fall and winter."
+      ],
+      "on_test": true,
+      "explain": "The change follows the growing season because photosynthesis is what absorbs the carbon dioxide.",
+      "id": "sci-w-5",
+      "type": "short_answer",
+      "emphasis": "star",
+      "prompt": "How and why does the amount of carbon absorption change throughout the year?",
+      "answer": "Carbon absorption means plants taking carbon dioxide out of the air by photosynthesis. In spring and summer, plants grow and have more leaves, so photosynthesis and carbon dioxide uptake rise. In fall and winter, growth slows and many plants lose leaves, so photosynthesis and carbon dioxide uptake fall.",
+      "explanation": "The change follows the growing season because photosynthesis is what absorbs the carbon dioxide.",
+      "hint": "Tie the seasons to how much photosynthesis is happening.",
+      "source": "Expectations sheet, starred: carbon absorption through the year. Seasonal meaning set for this unit."
+    },
+    {
+      "accepted_alternates": [
+        "Both are eukaryotic. Only plant cells have a wall, chloroplasts, and a large central vacuole."
+      ],
+      "on_test": true,
+      "explain": "Similarities are the shared eukaryotic parts. Differences are the three plant-only structures.",
+      "id": "sci-w-6",
+      "type": "short_answer",
+      "emphasis": "star",
+      "prompt": "How are plant cells and animal cells the same, and how are they different?",
+      "answer": "Both have a cell membrane, cytoplasm, a nucleus with DNA, mitochondria, and ribosomes. Plant cells also have a cell wall, chloroplasts, and a large central vacuole. Animal cells do not have those three.",
+      "explanation": "Similarities are the shared eukaryotic parts. Differences are the three plant-only structures.",
+      "hint": "Name shared parts first, then the three parts only plants have.",
+      "source": "Expectations sheet, starred: differences and similarities between plant and animal cells."
+    }
+  ]
+}

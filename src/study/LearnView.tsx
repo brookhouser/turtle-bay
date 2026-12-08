@@ -13,6 +13,7 @@ import {
   type LessonTopic,
 } from './learn'
 import { shuffledChoices } from './engine'
+import { DiagramBoard } from './DiagramBoard'
 
 const KIND: Record<StudyItem['type'], string> = {
   vocab: 'Vocabulary',
@@ -20,6 +21,7 @@ const KIND: Record<StudyItem['type'], string> = {
   multiple_choice: 'Multiple choice',
   fill_blank: 'Fill in the blank',
   ordering: 'Ordering',
+  diagram: 'Label the diagram',
 }
 
 export function LearnView({
@@ -131,7 +133,7 @@ export function LearnView({
         {topics.map((entry, index) => (
           <li key={entry.id}>
             <button type="button" className="study-choice" onClick={() => openTopic(entry)}>
-              <span className="study-source">{String(index + 1).padStart(2, '0')} · {standingLabel(topicStanding(entry, study))}</span>
+              <span className="study-source">{String(index + 1).padStart(2, '0')} · {entry.badge ? `${entry.badge} · ` : ''}{standingLabel(topicStanding(entry, study))}</span>
               {entry.title}
             </button>
           </li>
@@ -166,6 +168,7 @@ function Check({
   const [picked, setPicked] = useState<string | null>(null)
   const [hintOn, setHintOn] = useState(false)
   const [hit, setHit] = useState(false)
+  const [labels, setLabels] = useState<string[]>([])
   const item = queue[index]
   const choices = item ? shuffledChoices(item) : []
 
@@ -174,6 +177,7 @@ function Check({
     setOrder([])
     setPicked(null)
     setHintOn(false)
+    setLabels([])
     setPhase('ask')
   }
 
@@ -220,11 +224,16 @@ function Check({
     )
   }
 
-  const canCheck = item.type === 'ordering'
-    ? order.length === choices.length
-    : item.type === 'multiple_choice'
-      ? Boolean(picked)
-      : draft.trim().length > 0
+  const slotValues = item.type === 'diagram'
+    ? (labels.length === (item.slots?.length ?? 0) ? labels : Array(item.slots?.length ?? 0).fill(''))
+    : []
+  const canCheck = item.type === 'diagram'
+    ? slotValues.length > 0 && slotValues.every(Boolean)
+    : item.type === 'ordering'
+      ? order.length === choices.length
+      : item.type === 'multiple_choice'
+        ? Boolean(picked)
+        : draft.trim().length > 0
 
   return (
     <>
@@ -266,7 +275,10 @@ function Check({
             </div>
           </>
         ) : null}
-        {phase === 'ask' && item.type !== 'multiple_choice' && item.type !== 'ordering' ? (
+        {phase === 'ask' && item.type === 'diagram' ? (
+          <DiagramBoard item={item} value={slotValues} onChange={setLabels} />
+        ) : null}
+        {phase === 'ask' && item.type !== 'multiple_choice' && item.type !== 'ordering' && item.type !== 'diagram' ? (
           <label className="study-quiet">
             Your answer
             <textarea className="study-field" rows={item.type === 'fill_blank' ? 2 : 4} value={draft} onChange={(event) => setDraft(event.target.value)} />
@@ -275,7 +287,7 @@ function Check({
         {phase === 'ask' ? (
           <div className="study-actions">
             <button type="button" className="study-btn" onClick={() => setHintOn(true)}>Hint</button>
-            <button type="button" className="study-btn primary" disabled={!canCheck} onClick={() => reveal(item.type === 'ordering' ? order : item.type === 'multiple_choice' ? picked ?? '' : draft)}>
+            <button type="button" className="study-btn primary" disabled={!canCheck} onClick={() => reveal(item.type === 'diagram' ? slotValues : item.type === 'ordering' ? order : item.type === 'multiple_choice' ? picked ?? '' : draft)}>
               Check
             </button>
           </div>
