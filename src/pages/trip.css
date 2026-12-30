@@ -127,6 +127,7 @@
 .trip-check { display: flex; gap: 8px; align-items: center; margin-top: 8px; }
 .trip-check.done { text-decoration: line-through; color: #3d5a73; }
 .trip-check input { width: auto; min-height: 0; }
+.trip-approve { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 8px; }
 .trip-states { display: flex; flex-wrap: wrap; gap: 6px; }
 .trip-states span { background: #17324d; color: white; border-radius: 999px; padding: 6px 10px; font-weight: 800; }
 .trip-import { display: grid; gap: 6px; background: #17324d; }

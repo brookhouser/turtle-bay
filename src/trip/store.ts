@@ -6,6 +6,7 @@ import {
   getFirestore,
   onSnapshot,
   runTransaction,
+  setDoc,
   writeBatch,
   type Firestore,
 } from 'firebase/firestore'
@@ -195,6 +196,45 @@ export async function replaceRemoteStops(stops: TripStop[], person: PersonKey) {
   const stamp = Date.now()
   for (const stop of stops) batch.set(doc(col('stops'), stop.id), { ...stop, updatedAt: stamp, updatedBy: person })
   await batch.commit()
+}
+
+const ACCESS_KEY = 'brookhouser-trip-access'
+
+function accessRef() {
+  return doc(db(), 'families', getFamilyId(), 'tripAccess', TRIP_ID)
+}
+
+export function loadDemoAccess(): string[] {
+  try {
+    const raw = localStorage.getItem(ACCESS_KEY)
+    const parsed = raw ? JSON.parse(raw) as unknown : []
+    return Array.isArray(parsed) ? parsed.filter((item) => typeof item === 'string') : []
+  } catch {
+    return []
+  }
+}
+
+export function saveDemoAccess(kidUids: string[]) {
+  localStorage.setItem(ACCESS_KEY, JSON.stringify(kidUids))
+}
+
+export function watchTripAccess(onData: (kidUids: string[]) => void, onError: (message: string) => void): () => void {
+  if (!firebaseMode()) {
+    onData(loadDemoAccess())
+    return () => {}
+  }
+  return onSnapshot(accessRef(), (snap) => {
+    const uids = snap.exists() && Array.isArray(snap.data().kidUids) ? snap.data().kidUids.filter((item: unknown) => typeof item === 'string') : []
+    onData(uids)
+  }, () => onError('Could not load the trip approval list.'))
+}
+
+export async function saveTripAccess(kidUids: string[]) {
+  if (!firebaseMode()) {
+    saveDemoAccess(kidUids)
+    return
+  }
+  await setDoc(accessRef(), { kidUids })
 }
 
 export function tripUsesFirebase(): boolean {

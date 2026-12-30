@@ -66,26 +66,34 @@ service cloud.firestore {
         && request.auth.token.email.lower() == 'wilsonbrookhouser@gmail.com';
     }
 
-    function kidBay() {
-      return get(/databases/$(database)/documents/families/turtlebay/kids/$(request.auth.uid)).data;
+    function tripAccessPath() {
+      return /databases/$(database)/documents/families/turtlebay/tripAccess/road2027;
     }
 
-    // Wally's existing login is a bay name and PIN, so his Auth email is not his Gmail.
-    // The bay document id is the Auth uid. Sam's Google login is matched by email above.
-    function isFamilyKidBay() {
+    // Kid bay fields can be edited by the kid, so they cannot grant trip access.
+    // A parent writes the Auth uid allowlist. A missing allowlist denies the kid.
+    function isApprovedKid() {
       return signedIn()
-        && request.auth.token.email is string
-        && request.auth.token.email.lower().matches('.*@kid[.]turtlebay[.]app')
-        && exists(/databases/$(database)/documents/families/turtlebay/kids/$(request.auth.uid))
-        && (
-          kidBay().googleEmail in ['sambrookhouser@gmail.com', 'wilsonbrookhouser@gmail.com']
-          || (kidBay().nickname is string && kidBay().nickname.lower() in ['sam', 'chumabagog', 'wally'])
-          || (kidBay().turtle is map && kidBay().turtle.name is string && kidBay().turtle.name.lower() == 'jeff')
-        );
+        && exists(tripAccessPath())
+        && get(tripAccessPath()).data.keys().hasAll(['kidUids'])
+        && get(tripAccessPath()).data.kidUids is list
+        && request.auth.uid in get(tripAccessPath()).data.kidUids;
     }
 
     function canPlanTrip() {
-      return isParent() || isSamGoogle() || isWallyGoogle() || isFamilyKidBay();
+      return isParent() || isSamGoogle() || isWallyGoogle() || isApprovedKid();
+    }
+
+    // Only parents can change who is approved. Kids can read the list, not edit it.
+    match /families/{familyId}/tripAccess/{tripId} {
+      allow read: if familyId == 'turtlebay' && tripId == 'road2027' && canPlanTrip();
+      allow create, update: if familyId == 'turtlebay'
+        && tripId == 'road2027'
+        && isParent()
+        && request.resource.data.keys().hasOnly(['kidUids'])
+        && request.resource.data.kidUids is list
+        && request.resource.data.kidUids.size() <= 8;
+      allow delete: if familyId == 'turtlebay' && tripId == 'road2027' && isParent();
     }
 
     // Shared 2027 road trip. Current deployed rules do not allow this path.

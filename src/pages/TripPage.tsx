@@ -14,7 +14,9 @@ import {
   saveDemoTrip,
   saveRemoteDoc,
   saveRemoteMeta,
+  saveTripAccess,
   tripUsesFirebase,
+  watchTripAccess,
   watchDemoTrip,
   watchRemoteTrip,
 } from '../trip/store'
@@ -73,7 +75,7 @@ function Avatar({ person }: { person: PersonKey }) {
 }
 
 export function TripPage() {
-  const { ready, session, kid } = useBay()
+  const { ready, session, kid, kids } = useBay()
   const person = tripPerson(session, kid)
   const parent = person === 'kevin' || person === 'beth'
   const [state, setState] = useState<TripState | null>(null)
@@ -91,6 +93,7 @@ export function TripPage() {
   const [checkDraft, setCheckDraft] = useState('')
   const [notesOpen, setNotesOpen] = useState(false)
   const [picked, setPicked] = useState<string | null>(null)
+  const [approved, setApproved] = useState<string[]>([])
 
   useEffect(() => {
     if (!person) return
@@ -100,6 +103,11 @@ export function TripPage() {
       setMissing(false)
       setState(next)
     }, setError)
+  }, [person])
+
+  useEffect(() => {
+    if (!person) return
+    return watchTripAccess(setApproved, setError)
   }, [person])
 
   const shownStops = preview ?? state?.stops ?? []
@@ -519,6 +527,24 @@ export function TripPage() {
               <h2>States we cross</h2>
               <div className="trip-states">{statesCrossed(state.stops).map((code) => <span key={code}>{code}</span>)}</div>
             </section>
+            {parent ? (
+              <section className="trip-game">
+                <h2>Approve a kid bay</h2>
+                <p>Wally’s PIN login only opens the trip after a parent approves that bay. A kid cannot approve their own bay.</p>
+                {kids.length === 0 ? <p>No kid bays are loaded yet.</p> : kids.map((bay) => {
+                  const on = approved.includes(bay.id)
+                  return (
+                    <div key={bay.id} className="trip-approve">
+                      <span>{bay.nickname || 'Kid bay'}</span>
+                      <button type="button" onClick={() => {
+                        const next = on ? approved.filter((id) => id !== bay.id) : [...approved, bay.id]
+                        void saveTripAccess(next).then(() => setApproved(next)).catch(() => setError('Could not save that approval.'))
+                      }}>{on ? 'Approved' : 'Approve'}</button>
+                    </div>
+                  )
+                })}
+              </section>
+            ) : null}
             {parent ? (
               <label className="trip-import">
                 Replace with a trip file
