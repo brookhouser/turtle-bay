@@ -50,6 +50,62 @@ service cloud.firestore {
         && request.resource.data.email == request.auth.token.email.lower();
     }
 
+    function isSamGoogle() {
+      return signedIn()
+        && request.auth.token.firebase.sign_in_provider == 'google.com'
+        && request.auth.token.email_verified == true
+        && request.auth.token.email is string
+        && request.auth.token.email.lower() == 'sambrookhouser@gmail.com';
+    }
+
+    function isWallyGoogle() {
+      return signedIn()
+        && request.auth.token.firebase.sign_in_provider == 'google.com'
+        && request.auth.token.email_verified == true
+        && request.auth.token.email is string
+        && request.auth.token.email.lower() == 'wilsonbrookhouser@gmail.com';
+    }
+
+    function tripAccessPath() {
+      return /databases/$(database)/documents/families/turtlebay/tripAccess/road2027;
+    }
+
+    // Kid bay fields can be edited by the kid, so they cannot grant trip access.
+    // A parent writes the Auth uid allowlist. A missing allowlist denies the kid.
+    function isApprovedKid() {
+      return signedIn()
+        && exists(tripAccessPath())
+        && get(tripAccessPath()).data.keys().hasAll(['kidUids'])
+        && get(tripAccessPath()).data.kidUids is list
+        && request.auth.uid in get(tripAccessPath()).data.kidUids;
+    }
+
+    function canPlanTrip() {
+      return isParent() || isSamGoogle() || isWallyGoogle() || isApprovedKid();
+    }
+
+    // Only parents can change who is approved. Kids can read the list, not edit it.
+    match /families/{familyId}/tripAccess/{tripId} {
+      allow read: if familyId == 'turtlebay' && tripId == 'road2027' && canPlanTrip();
+      allow create, update: if familyId == 'turtlebay'
+        && tripId == 'road2027'
+        && isParent()
+        && request.resource.data.keys().hasOnly(['kidUids'])
+        && request.resource.data.kidUids is list
+        && request.resource.data.kidUids.size() <= 8;
+      allow delete: if familyId == 'turtlebay' && tripId == 'road2027' && isParent();
+    }
+
+    // Shared 2027 road trip. Current deployed rules do not allow this path.
+    // Only the four Brookhouser family members can read or write it.
+    match /families/{familyId}/trips/{tripId} {
+      allow read, write: if familyId == 'turtlebay' && tripId == 'road2027' && canPlanTrip();
+
+      match /{sub}/{docId} {
+        allow read, write: if familyId == 'turtlebay' && tripId == 'road2027' && canPlanTrip();
+      }
+    }
+
     // Study progress is one document per Google user. Sam writes only his.
     // A parent writes only their own document, so a parent session cannot
     // change Sam's progress. Parents may read every study document.

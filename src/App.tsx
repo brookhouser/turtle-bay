@@ -16,6 +16,7 @@ import { isPortalHost } from './lib/host'
 import { NamePage } from './pages/NamePage'
 import { ParentPage } from './pages/ParentPage'
 import { StudyRoute } from './study/StudyRoute'
+import { TripPage } from './pages/TripPage'
 import { ShopPage } from './pages/ShopPage'
 import { SpellingPage } from './pages/SpellingPage'
 import type { ReactNode } from 'react'
@@ -59,6 +60,7 @@ function RoutesView() {
       <Route path="/habitat" element={<KidGate named><AppShell><HabitatPage /></AppShell></KidGate>} />
       <Route path="/parent" element={<ParentGate><ParentPage /></ParentGate>} />
       <Route path="/study" element={<StudyRoute />} />
+      <Route path="/trip" element={<TripPage />} />
       <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>
   )
