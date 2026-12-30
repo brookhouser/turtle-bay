@@ -95,19 +95,22 @@ async function readRemote(): Promise<TripState | null> {
   }
 }
 
-export async function seedRemoteOnce(person: PersonKey): Promise<void> {
-  const firestore = db()
-  await runTransaction(firestore, async (tx) => {
-    const metaSnap = await tx.get(tripRef())
-    if (metaSnap.exists()) return
-    const seeded = seedState()
-    const stamp = Date.now()
-    tx.set(tripRef(), { ...seeded.meta, updatedAt: stamp, updatedBy: person })
-    for (const stop of seeded.stops) tx.set(doc(col('stops'), stop.id), { ...stop, updatedAt: stamp, updatedBy: person })
-    for (const idea of seeded.ideas) tx.set(doc(col('ideas'), idea.id), { ...idea, updatedAt: stamp, updatedBy: person })
-    for (const item of seeded.checks) tx.set(doc(col('checks'), item.id), { ...item, updatedAt: stamp, updatedBy: person })
-    for (const item of seeded.bingo) tx.set(doc(col('bingo'), item.id), { ...item, updatedAt: stamp, updatedBy: person })
-  })
+export async function importRemoteTrip(state: TripState, person: PersonKey): Promise<void> {
+  const existing = await readRemote()
+  const batch = writeBatch(db())
+  const stamp = Date.now()
+  for (const stop of existing?.stops ?? []) batch.delete(doc(col('stops'), stop.id))
+  for (const idea of existing?.ideas ?? []) batch.delete(doc(col('ideas'), idea.id))
+  for (const comment of existing?.comments ?? []) batch.delete(doc(col('comments'), comment.id))
+  for (const item of existing?.checks ?? []) batch.delete(doc(col('checks'), item.id))
+  for (const item of existing?.bingo ?? []) batch.delete(doc(col('bingo'), item.id))
+  batch.set(tripRef(), { ...state.meta, seeded: true, updatedAt: stamp, updatedBy: person })
+  for (const stop of state.stops) batch.set(doc(col('stops'), stop.id), { ...stop, updatedAt: stamp, updatedBy: person })
+  for (const idea of state.ideas) batch.set(doc(col('ideas'), idea.id), { ...idea, updatedAt: stamp, updatedBy: person })
+  for (const comment of state.comments) batch.set(doc(col('comments'), comment.id), comment)
+  for (const item of state.checks) batch.set(doc(col('checks'), item.id), { ...item, updatedAt: stamp, updatedBy: person })
+  for (const item of state.bingo) batch.set(doc(col('bingo'), item.id), { ...item, updatedAt: stamp, updatedBy: person })
+  await batch.commit()
 }
 
 export function watchRemoteTrip(onData: (state: TripState) => void, onError: (message: string) => void): () => void {

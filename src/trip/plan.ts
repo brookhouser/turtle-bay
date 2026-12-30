@@ -54,16 +54,17 @@ export function statesCrossed(stops: TripStop[]): string[] {
   return seen
 }
 
-export function chargeEstimate(miles: number): number {
-  if (miles <= CHARGE_RANGE_MILES) return 0
-  return Math.ceil(miles / CHARGE_RANGE_MILES) - 1
+export function chargeEstimate(miles: number, rangeMiles = CHARGE_RANGE_MILES): number {
+  const range = rangeMiles > 0 ? rangeMiles : CHARGE_RANGE_MILES
+  if (miles <= range) return 0
+  return Math.ceil(miles / range) - 1
 }
 
 export function legKey(fromId: string, toId: string): string {
   return `${fromId}>${toId}`
 }
 
-export function buildDays(scheduled: ScheduledStop[], legs: Map<string, Leg>): DayPlan[] {
+export function buildDays(scheduled: ScheduledStop[], legs: Map<string, Leg>, rangeMiles = CHARGE_RANGE_MILES): DayPlan[] {
   const byDate = new Map<string, ScheduledStop[]>()
   for (const stop of scheduled) {
     const list = byDate.get(stop.arrive) ?? []
@@ -101,7 +102,7 @@ export function buildDays(scheduled: ScheduledStop[], legs: Map<string, Leg>): D
       miles: Math.round(miles),
       hours: Math.round(hours * 10) / 10,
       source,
-      charges: chargeEstimate(miles),
+      charges: chargeEstimate(miles, rangeMiles),
       longDay: miles >= LONG_DAY_MILES || hours >= LONG_DAY_HOURS,
       closed,
     }

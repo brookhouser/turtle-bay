@@ -1,61 +1,59 @@
+import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import { tripPerson } from './access'
 import { nightTotal, schedule, statesCrossed, targetCompare } from './plan'
-import { seedState } from './seed'
-import { insertIdea, previewLongerPlan, suggestions } from './suggest'
+import { parseTripImport, seedState } from './seed'
+import { insertIdea, previewSketch, suggestions } from './suggest'
 import type { KidProfile } from '../types'
 
 describe('road trip plan', () => {
-  it('seeds Kevin’s route with the fixed stays and leaves Nashville optional', () => {
+  it('uses a fictional sample trip in demo mode', () => {
     const state = seedState()
-    const nights = nightTotal(state.stops)
-    expect(nights).toBe(11)
-    expect(state.stops.find((stop) => stop.id === 'brunswick')?.nights).toBe(2)
-    expect(state.stops.find((stop) => stop.id === 'tilghman')?.nights).toBe(2)
-    expect(state.stops.find((stop) => stop.id === 'cary')?.nights).toBe(2)
-    expect(state.stops.find((stop) => stop.id === 'nashville')?.included).toBe(false)
-    expect(state.stops.find((stop) => stop.id === 'home')?.location).toBe('Salinas, CA')
-    expect(state.stops.find((stop) => stop.id === 'truckee')?.location).toBe('Truckee, CA')
-    expect(JSON.stringify(state)).not.toMatch(/\d{2,5}\s+\w+\s+(Street|St|Avenue|Ave|Road|Rd)/)
+    expect(state.meta.title).toBe('Sample lake loop')
+    expect(nightTotal(state.stops)).toBe(3)
+    expect(state.stops.find((stop) => stop.id === 'sample-harbor')?.fixedNights).toBe(2)
+    expect(state.stops.find((stop) => stop.id === 'sample-finish')?.included).toBe(false)
+    expect(state.stops.every((stop) => stop.location.includes('Sample') || stop.location.includes('Pine') || stop.location.includes('Ridge') || stop.location.includes('Harbor') || stop.location.includes('Finish'))).toBe(true)
   })
 
-  it('dates the seed from Saturday May 29, 2027', () => {
-    const planned = schedule(seedState().stops, '2027-05-29')
-    expect(planned[0]?.arrive).toBe('2027-05-29')
-    expect(planned.find((stop) => stop.id === 'truckee')?.arrive).toBe('2027-05-29')
-    expect(planned.find((stop) => stop.id === 'tonopah')?.arrive).toBe('2027-05-30')
-    expect(planned.find((stop) => stop.id === 'brunswick')?.arrive).toBe('2027-06-01')
-    expect(planned.find((stop) => stop.id === 'sac')?.arrive).toBe('2027-06-03')
-    expect(planned.find((stop) => stop.id === 'fallingwater')?.arrive).toBe('2027-06-05')
-    expect(planned.find((stop) => stop.id === 'cary')?.leave).toBe('2027-06-09')
-    expect(statesCrossed(seedState().stops)).toContain('NE')
+  it('dates the sample from its own start day', () => {
+    const planned = schedule(seedState().stops, '2026-07-10')
+    expect(planned[0]?.arrive).toBe('2026-07-10')
+    expect(planned.find((stop) => stop.id === 'sample-pine')?.leave).toBe('2026-07-11')
+    expect(planned.find((stop) => stop.id === 'sample-harbor')?.arrive).toBe('2026-07-11')
+    expect(statesCrossed(seedState().stops)).toEqual(['CA', 'NV'])
   })
 
-  it('compares nights with the editable target and previews extra nights without changing the seed', () => {
+  it('compares nights with the target and previews sketch ideas without changing the saved route', () => {
     const state = seedState()
-    expect(targetCompare(11, 14, 16)).toContain('3 short')
-    const preview = previewLongerPlan(state.stops, state.ideas)
-    expect(nightTotal(preview)).toBe(15)
-    expect(nightTotal(state.stops)).toBe(11)
+    expect(targetCompare(3, 4, 6)).toContain('1 short')
+    const preview = previewSketch(state.stops, state.ideas, state.meta.sketchIdeaIds)
+    expect(nightTotal(preview)).toBe(4)
+    expect(nightTotal(state.stops)).toBe(3)
     const withIdea = insertIdea(state.stops, state.ideas[0]!)
-    expect(withIdea.some((stop) => stop.id === 'from-idea-park-city')).toBe(true)
+    expect(withIdea.some((stop) => stop.id === 'from-idea-berry-farm')).toBe(true)
   })
 
-  it('surfaces the known long drives and unverified hours', () => {
+  it('builds planning notes from the stored trip, not from hardcoded places', () => {
     const state = seedState()
     const legs = new Map([
-      ['tonopah>bonneville', { fromId: 'tonopah', toId: 'bonneville', miles: 298, hours: 5.6, source: 'road' as const }],
-      ['bonneville>denver', { fromId: 'bonneville', toId: 'denver', miles: 641, hours: 11, source: 'road' as const }],
-      ['brunswick>sac', { fromId: 'brunswick', toId: 'sac', miles: 158, hours: 3.2, source: 'road' as const }],
-      ['sac>chicago', { fromId: 'sac', toId: 'chicago', miles: 496, hours: 9.1, source: 'road' as const }],
-      ['chicago>cedar-point', { fromId: 'chicago', toId: 'cedar-point', miles: 296, hours: 5.7, source: 'road' as const }],
+      ['sample-home>sample-pine', { fromId: 'sample-home', toId: 'sample-pine', miles: 80, hours: 1.5, source: 'road' as const }],
+      ['sample-pine>sample-ridge', { fromId: 'sample-pine', toId: 'sample-ridge', miles: 400, hours: 7, source: 'road' as const }],
+      ['sample-ridge>sample-harbor', { fromId: 'sample-ridge', toId: 'sample-harbor', miles: 40, hours: 1, source: 'road' as const }],
     ])
     const found = suggestions(state, legs)
-    expect(found.some((item) => item.id === 'bonneville-pull' && item.detail.includes('939'))).toBe(true)
-    expect(found.some((item) => item.id === 'brunswick-chicago' && item.detail.includes('654'))).toBe(true)
-    expect(found.some((item) => item.id === 'chicago-cedar' && item.detail.includes('296'))).toBe(true)
-    expect(found.some((item) => item.id === 'sac-summer-hours')).toBe(true)
-    expect(found.some((item) => item.id === 'ashfall-hours' && item.verified === false)).toBe(true)
+    expect(found.some((item) => item.id === 'nights-target')).toBe(true)
+    expect(found.some((item) => item.id.startsWith('long-') && item.title === 'Long driving day')).toBe(true)
+    expect(found.some((item) => item.id.startsWith('closed-sample-ridge'))).toBe(true)
+    expect(found.some((item) => item.id === 'maybe-sample-finish')).toBe(true)
+  })
+
+  it('accepts a parent import file and keeps demo source free of a real route', () => {
+    const sample = parseTripImport(seedState())
+    expect(sample.stops).toHaveLength(5)
+    const source = readFileSync(new URL('./seed.ts', import.meta.url), 'utf8')
+    expect(source).toContain('Sample lake loop')
+    expect(source).toContain('2026-07-10')
   })
 
   it('lets only the four family members open the planner', () => {

@@ -74,6 +74,8 @@ export type TripMeta = {
   vehicle: string
   targetMin: number
   targetMax: number
+  chargeRangeMiles: number
+  sketchIdeaIds: string[]
   seeded: boolean
   dismissed: string[]
   updatedAt: number

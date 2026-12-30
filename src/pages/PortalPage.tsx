@@ -10,7 +10,7 @@ type Tile = { href: string; title: string; detail: string }
 function tilesFor(role: 'parent' | 'kid', email: string, focus: string | undefined): Tile[] {
   if (role === 'parent') {
     return [
-      { href: '/trip', title: 'Road trip', detail: 'Plan the 2027 drive together. Route, ideas, and the packing list.' },
+      { href: '/trip', title: 'Road trip', detail: 'Plan the family drive together. Route, ideas, and the packing list.' },
       { href: '/study', title: 'Study', detail: 'Sam’s desk, a read-only look at his progress, or your own copy.' },
       { href: '/parent#bays', title: 'Turtle Bay', detail: 'Wally’s pet, coins, and the bays.' },
       { href: '/parent#chores', title: 'Chores', detail: 'Routines, tasks, and rewards.' },
