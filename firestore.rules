@@ -50,6 +50,54 @@ service cloud.firestore {
         && request.resource.data.email == request.auth.token.email.lower();
     }
 
+    function isSamGoogle() {
+      return signedIn()
+        && request.auth.token.firebase.sign_in_provider == 'google.com'
+        && request.auth.token.email_verified == true
+        && request.auth.token.email is string
+        && request.auth.token.email.lower() == 'sambrookhouser@gmail.com';
+    }
+
+    function isWallyGoogle() {
+      return signedIn()
+        && request.auth.token.firebase.sign_in_provider == 'google.com'
+        && request.auth.token.email_verified == true
+        && request.auth.token.email is string
+        && request.auth.token.email.lower() == 'wilsonbrookhouser@gmail.com';
+    }
+
+    function kidBay() {
+      return get(/databases/$(database)/documents/families/turtlebay/kids/$(request.auth.uid)).data;
+    }
+
+    // Wally's existing login is a bay name and PIN, so his Auth email is not his Gmail.
+    // The bay document id is the Auth uid. Sam's Google login is matched by email above.
+    function isFamilyKidBay() {
+      return signedIn()
+        && request.auth.token.email is string
+        && request.auth.token.email.lower().matches('.*@kid[.]turtlebay[.]app')
+        && exists(/databases/$(database)/documents/families/turtlebay/kids/$(request.auth.uid))
+        && (
+          kidBay().googleEmail in ['sambrookhouser@gmail.com', 'wilsonbrookhouser@gmail.com']
+          || (kidBay().nickname is string && kidBay().nickname.lower() in ['sam', 'chumabagog', 'wally'])
+          || (kidBay().turtle is map && kidBay().turtle.name is string && kidBay().turtle.name.lower() == 'jeff')
+        );
+    }
+
+    function canPlanTrip() {
+      return isParent() || isSamGoogle() || isWallyGoogle() || isFamilyKidBay();
+    }
+
+    // Shared 2027 road trip. Current deployed rules do not allow this path.
+    // Only the four Brookhouser family members can read or write it.
+    match /families/{familyId}/trips/{tripId} {
+      allow read, write: if familyId == 'turtlebay' && tripId == 'road2027' && canPlanTrip();
+
+      match /{sub}/{docId} {
+        allow read, write: if familyId == 'turtlebay' && tripId == 'road2027' && canPlanTrip();
+      }
+    }
+
     // Study progress is one document per Google user. Sam writes only his.
     // A parent writes only their own document, so a parent session cannot
     // change Sam's progress. Parents may read every study document.

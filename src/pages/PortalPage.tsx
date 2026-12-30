@@ -10,6 +10,7 @@ type Tile = { href: string; title: string; detail: string }
 function tilesFor(role: 'parent' | 'kid', email: string, focus: string | undefined): Tile[] {
   if (role === 'parent') {
     return [
+      { href: '/trip', title: 'Road trip', detail: 'Plan the 2027 drive together. Route, ideas, and the packing list.' },
       { href: '/study', title: 'Study', detail: 'Sam’s desk, a read-only look at his progress, or your own copy.' },
       { href: '/parent#bays', title: 'Turtle Bay', detail: 'Wally’s pet, coins, and the bays.' },
       { href: '/parent#chores', title: 'Chores', detail: 'Routines, tasks, and rewards.' },
@@ -18,11 +19,13 @@ function tilesFor(role: 'parent' | 'kid', email: string, focus: string | undefin
   }
   if (email === SAM_EMAIL || focus === 'rewards') {
     return [
+      { href: '/trip', title: 'Road trip', detail: 'The family route, ideas, and bingo.' },
       { href: '/study', title: 'Study', detail: 'History for Friday, and Spanish 4A.' },
       { href: '/home', title: 'Chores', detail: 'Today, rewards, and assignments.' },
     ]
   }
   return [
+    { href: '/trip', title: 'Road trip', detail: 'Stops, ideas, and the countdown.' },
     { href: '/home', title: 'Turtle Bay', detail: 'Your turtle, coins, and the bay.' },
     { href: '/chores', title: 'Chores', detail: 'What is checked off today.' },
   ]

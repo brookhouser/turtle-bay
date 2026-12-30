@@ -1,0 +1,105 @@
+.trip {
+  min-height: 100vh;
+  background: #f3efe6;
+  color: #1c1915;
+  font-family: "Courier Prime", "Courier New", monospace;
+}
+
+.trip-wrap {
+  width: min(980px, 100%);
+  margin: 0 auto;
+  padding: 20px 16px 64px;
+  display: grid;
+  gap: 14px;
+}
+
+.trip-top, .trip-row, .trip-day header, .trip-stop, .trip-actions, .trip-inline, .trip-target {
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.trip h1, .trip h2 {
+  font-family: "Libre Bodoni", "Times New Roman", serif;
+  margin: 0;
+}
+
+.trip h1 { font-size: clamp(2.4rem, 8vw, 4rem); line-height: 0.9; }
+.trip h2 { font-size: 1.5rem; }
+
+.trip-kicker, .trip-quiet, .trip-back {
+  color: #6e5b3e;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+}
+
+.trip-sub, .trip-note p, .trip-stop p { margin: 6px 0 0; line-height: 1.4; }
+
+.trip-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.trip-stats article, .trip-card, .trip-day, .trip-note {
+  background: #faf7f1;
+  border: 1px solid rgba(28, 25, 21, 0.18);
+  padding: 14px;
+}
+
+.trip-stats strong { display: block; font-family: "Libre Bodoni", "Times New Roman", serif; font-size: 2rem; }
+.trip-stats span { color: #5c5346; font-size: 0.85rem; }
+
+.trip-card, .trip-day, .trip-note { display: grid; gap: 8px; }
+
+.trip-map { width: 100%; height: auto; border: 1px solid rgba(28, 25, 21, 0.12); }
+
+.trip-tabs { display: flex; gap: 8px; }
+.trip button, .trip-back {
+  font: inherit;
+  min-height: 44px;
+  border: 1px solid rgba(28, 25, 21, 0.35);
+  background: #fff;
+  color: inherit;
+  padding: 8px 12px;
+}
+.trip-tabs button[aria-selected="true"] { background: #1c1915; color: #faf7f1; }
+
+.trip-flag { margin: 0; color: #6e2430; font-weight: 700; }
+.trip-error { color: #6e2430; }
+.trip-stop { border-top: 1px solid rgba(28, 25, 21, 0.12); padding-top: 10px; }
+.trip-stop span { display: block; color: #5c5346; }
+.trip-stop-actions, .trip-actions { display: flex; flex-wrap: wrap; gap: 6px; }
+.trip-comments form, .trip-inline { width: 100%; }
+.trip input, .trip textarea, .trip select {
+  font: inherit;
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid rgba(28, 25, 21, 0.28);
+  background: #fff;
+  padding: 8px;
+}
+.trip-target label, .trip-card label { display: grid; gap: 4px; flex: 1; }
+.trip-bingo { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.trip-bingo button.done { background: #1c1915; color: #faf7f1; }
+.trip-check { display: flex; gap: 8px; align-items: center; }
+.trip-check input { width: auto; min-height: 0; }
+.trip-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(28, 25, 21, 0.45);
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  overflow: auto;
+}
+.trip-modal form { width: min(520px, 100%); }
+.trip a { color: #6e2430; }
+
+@media (max-width: 640px) {
+  .trip-stats, .trip-bingo { grid-template-columns: 1fr; }
+  .trip-stop { display: grid; }
+}
